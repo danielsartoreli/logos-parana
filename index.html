@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore marcas presentes no Paraná, consulte fontes oficiais e acompanhe a disponibilidade de logotipos.">
+  <meta name="theme-color" content="#103c2c">
+  <title>Logos Paraná — catálogo de marcas</title>
+  <link rel="stylesheet" href="./gallery.css">
+  <script type="module" src="./gallery.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <nav class="wrap nav" aria-label="Navegação principal">
+      <a class="wordmark" href="./" aria-label="Logos Paraná, início"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Logos Paraná</a>
+      <a class="nav-link" href="https://github.com/danielsartoreli/logos-parana">GitHub ↗</a>
+    </nav>
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">CATÁLOGO DE MARCAS · PARANÁ, BRASIL</p>
+        <h1>Identidade local.<br><span>Dados conectados.</span></h1>
+        <p class="intro">Encontre as marcas do cotidiano, suas fontes oficiais e a situação de disponibilidade dos logotipos para suas aplicações.</p>
+        <a class="download" href="./logos-parana.json" download="logos-parana.json">↓ Baixar catálogo JSON</a>
+      </div>
+      <aside class="flag-card">
+        <img src="./assets/bandeira-parana.png" width="120" alt="Bandeira do Estado do Paraná">
+        <div><strong>Paraná</strong><small>Projeto independente · Brasil</small></div>
+        <a href="https://www.casamilitar.pr.gov.br/Pagina/Bandeira-e-Hino-do-Parana">Fonte da bandeira ↗</a>
+      </aside>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="stats" aria-label="Resumo do catálogo">
+      <div><strong id="total">—</strong><span>marcas catalogadas</span></div>
+      <div><strong id="category-total">—</strong><span>categorias</span></div>
+      <div><strong id="approved-total">—</strong><span>logotipos disponíveis</span></div>
+    </section>
+    <section class="directory" aria-labelledby="directory-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORAR</p><h2 id="directory-title">O catálogo</h2></div>
+        <p id="version" class="version">Carregando…</p>
+      </div>
+      <p class="notice">As iniciais são marcadores neutros, não logotipos oficiais. Imagens só aparecem quando a redistribuição está documentada. Links e fontes não concedem permissão de uso.</p>
+      <div class="filters" role="search">
+        <label for="search">Pesquisar marca<input type="search" id="search" placeholder="Ex.: Copel, mercado, CNPJ…"></label>
+        <label for="category">Categoria<select id="category"><option value="">Todas as categorias</option></select></label>
+        <label for="status">Logotipos<select id="status"><option value="">Todos os estados</option><option value="available">Disponíveis para redistribuição</option><option value="pending">Não disponibilizados</option></select></label>
+        <button id="reset" type="button">Limpar</button>
+      </div>
+      <div class="results-line">
+        <p id="results-count" role="status" aria-live="polite">Carregando catálogo…</p>
+        <a href="./logos-parana.json">Ver JSON ↗</a>
+      </div>
+      <div id="results" class="cards" aria-label="Marcas encontradas"></div>
+      <p id="empty" class="empty" hidden>Nenhuma marca encontrada. Tente outro nome ou limpe os filtros.</p>
+      <p id="error" role="alert" class="empty" hidden>Não foi possível carregar o catálogo. <a href="./logos-parana.json">Abra o JSON</a> ou atualize a página.</p>
+      <noscript><p class="empty">Ative o JavaScript para pesquisar ou consulte o <a href="./logos-parana.json">catálogo JSON</a>.</p></noscript>
+    </section>
+    <details class="legal">
+      <summary>Sobre o projeto e direitos de marca</summary>
+      <p>Logos Paraná é um projeto independente e colaborativo. O catálogo é uma seleção editorial de marcas com atuação ou vínculo regional; não é um ranking econômico nem um cadastro fiscal. Marcas pertencem aos seus respectivos titulares. A presença de uma instituição no catálogo não significa endosso, autorização ou parceria. Consulte a documentação de cada marca antes de reutilizar qualquer imagem.</p>
+      <p><a href="https://github.com/danielsartoreli/logos-parana#direitos-de-marca">Direitos e documentação ↗</a></p>
+    </details>
+  </main>
+  <footer class="wrap footer"><span>Logos Paraná · desenvolvido por <a href="https://github.com/danielsartoreli">Daniel Araya</a></span><a href="https://github.com/danielsartoreli/logos-parana/issues">Sugerir uma marca ↗</a></footer>
+</body>
+</html>
