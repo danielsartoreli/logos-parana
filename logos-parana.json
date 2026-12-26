@@ -1,8 +1,8 @@
 {
   "name": "Logos Paraná",
-  "version": "0.1.0-draft",
+  "version": "0.2.0",
   "scope": "Seleção editorial de 50 marcas com atuação ou vínculo regional relevante para despesas cotidianas no Paraná. Não é ranking de faturamento nem lista de 50 CNPJs distintos.",
-  "note": "Os sites foram localizados em pesquisa pública. CNPJs, logotipos e licenças ainda não foram validados individualmente. Não inclui arquivos de marcas.",
+  "note": "Catálogo referencial de marcas. Sites conferidos em 26/12/2026. Referências externas identificadas em páginas institucionais são candidatos para revisão, não uma autorização de exibição ou redistribuição. Nenhum arquivo de marca distribuído; CNPJs não validados.",
   "brands": [
     {
       "id": "copel",
@@ -10,16 +10,24 @@
       "category": "Serviços essenciais",
       "website": "https://www.copel.com/site/",
       "source": "https://www.copel.com/site/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": "https://www.copel.com/site/institucional/identidade-visual/",
       "logo": {
-        "url": null,
+        "url": "https://www.copel.com/site/wp-content/uploads/2021/12/logo-copel-branco.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.copel.com/site/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.copel.com/site/institucional/identidade-visual/",
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Manual identificado; permissões de redistribuição para bibliotecas públicas não confirmadas."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "sanepar",
@@ -27,16 +35,24 @@
       "category": "Serviços essenciais",
       "website": "https://www.sanepar.com.br/",
       "source": "https://www.sanepar.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": "https://www.sanepar.com.br/manual-de-marca-sanepar",
       "logo": {
-        "url": null,
+        "url": "https://www.sanepar.com.br/sites/default/files/header/logo.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.sanepar.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.sanepar.com.br/manual-de-marca-sanepar",
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Manual identificado; permissões de redistribuição para bibliotecas públicas não confirmadas."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://www.sanepar.com.br/imprensa"
     },
     {
       "id": "compagas",
@@ -44,16 +60,23 @@
       "category": "Serviços essenciais",
       "website": "https://www.compagas.com.br/",
       "source": "https://www.compagas.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.compagas.com.br/uploads/5223beecc11ade8a96e3ea1be72ddf4e1747152001.webp?q=90",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.compagas.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador",
+        "permission_note": "Site institucional informa direitos reservados; não há autorização específica confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://www.compagas.com.br/sala-de-imprensa.html"
     },
     {
       "id": "ligga",
@@ -61,16 +84,24 @@
       "category": "Serviços essenciais",
       "website": "https://liggavc.com.br/",
       "source": "https://liggavc.com.br/wp-content/uploads/2022/10/REGULAMENTO-DE-OFERTA-LIGGA-S-JULHO-INTERIOR-N-1-1.pdf",
-      "website_status": "dominio_identificado; acesso_direto_a_confirmar",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://wp.liggavc.com.br/wp-content/uploads/2026/09/logo-ligga-laranja.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://liggavc.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://liggavc.com.br/transparencia/termos-de-uso/",
+        "kind": "json_ld_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml",
+        "permission_note": "Termos institucionais reservam os direitos e restringem a utilização de marcas. Nenhuma autorização de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "sercomtel",
@@ -78,16 +109,23 @@
       "category": "Serviços essenciais",
       "website": "https://www.sercomtel.com.br/",
       "source": "https://www.sercomtel.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.sercomtel.com.br/site/views/_assets/images/logo.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.sercomtel.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "ampernet",
@@ -95,16 +133,23 @@
       "category": "Serviços essenciais",
       "website": "https://site.ampernet.com.br/site/central",
       "source": "https://site.ampernet.com.br/site/central",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://site.ampernet.com.br/site/dev/img/logo/logo.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://site.ampernet.com.br/site/central",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "official_page_asset_reference",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "super-muffato",
@@ -112,16 +157,24 @@
       "category": "Mercados e atacarejo",
       "website": "https://www.supermuffato.com.br/",
       "source": "https://www.supermuffato.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://muffatosupermercados.vtexassets.com/assets/vtex/assets-builder/muffatosupermercados.store-theme/0.0.211/images/header/logo-desktop___09b79027faa6a7802dfbbbdc27227c8e.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.supermuffato.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.supermuffato.com.br/termos-de-uso",
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml",
+        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://www.grupomuffato.com.br/imprensa?type=super"
     },
     {
       "id": "max-atacadista",
@@ -129,16 +182,24 @@
       "category": "Mercados e atacarejo",
       "website": "https://www.maxatacadista.com.br/",
       "source": "https://www.maxatacadista.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.maxatacadista.com.br/assets/svg/logo-muffato-max-atacadista.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.maxatacadista.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.maxatacadista.com.br/termos-de-uso",
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml",
+        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://www.maxatacadista.com.br/imprensa"
     },
     {
       "id": "condor",
@@ -146,16 +207,22 @@
       "category": "Mercados e atacarejo",
       "website": "https://www.condor.com.br/",
       "source": "https://www.condor.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://edge.osuper.com.br/xnhU_BDtlmvHdaCo-VODuSiUNHo=/600x0/smart/https://osuper-ecommerce-condor.s3.sa-east-1.amazonaws.com/0128b0a3-logoredecondor.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.condor.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "festval",
@@ -163,16 +230,22 @@
       "category": "Mercados e atacarejo",
       "website": "https://www.superfestval.com.br/",
       "source": "https://www.superfestval.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://superfestval.com.br/img/logo-curitiba.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.superfestval.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "jacomar",
@@ -180,16 +253,23 @@
       "category": "Mercados e atacarejo",
       "website": "https://www.jacomar.com.br/",
       "source": "https://www.jacomar.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.jacomar.com.br/imagens/header/logo.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.jacomar.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://www.jacomar.com.br/blog/categoria/imprensa"
     },
     {
       "id": "amigao-supermercados",
@@ -197,16 +277,22 @@
       "category": "Mercados e atacarejo",
       "website": "https://www.amigao.com/",
       "source": "https://www.amigao.com/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://amigao.vtexassets.com/assets/vtex.file-manager-graphql/images/34287470-f3ca-4038-91bd-7ceb844ddbc3___0abea6b1ee2a173047fb785f5508ff38.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.amigao.com/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "tozetto",
@@ -214,16 +300,23 @@
       "category": "Mercados e atacarejo",
       "website": "https://www.tozetto.com.br/historia",
       "source": "https://www.tozetto.com.br/historia",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.tozetto.com.br/img/logo.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.tozetto.com.br/historia",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.tozetto.com.br/termos_de_uso",
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador",
+        "permission_note": "Termos descrevem licença limitada para download temporário, não um pacote redistribuível."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "rio-verde-supermercados",
@@ -231,16 +324,23 @@
       "category": "Mercados e atacarejo",
       "website": "https://www.rederioverde.com.br/",
       "source": "https://www.rederioverde.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.rederioverde.com.br/assets/logo-rio-verde.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.rederioverde.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "agricer",
@@ -248,33 +348,45 @@
       "category": "Mercados e atacarejo",
       "website": "https://www.agricer.com.br/",
       "source": "https://www.agricer.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://static.wixstatic.com/media/c4bee6_ae025e813f0b42f5bb60a9faac78c272~mv2.png/v1/fill/w_129,h_92,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Agricer%20Supermercados%202.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.agricer.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "italo-supermercados",
       "name": "Ítalo Supermercados",
       "category": "Mercados e atacarejo",
-      "website": "https://www.superitalo.com.br/",
-      "source": "https://www.superitalo.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website": "https://loja.superitalo.com.br/",
+      "source": "https://loja.superitalo.com.br/",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://cdn-media.big2be.com/media/italo/visual-identity/1792026729676_d37fda6d13f5d07e.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://loja.superitalo.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "nissei",
@@ -282,16 +394,23 @@
       "category": "Farmácias",
       "website": "https://www.farmaciasnissei.com.br/",
       "source": "https://www.farmaciasnissei.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.farmaciasnissei.com.br/media/logo/logo-nissei.webp",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.farmaciasnissei.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "json_ld_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "morifarma",
@@ -299,16 +418,23 @@
       "category": "Farmácias",
       "website": "https://www.morifarma.com.br/",
       "source": "https://www.morifarma.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://io.convertiez.com.br/s/morifarma/img/logo.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.morifarma.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "official_page_asset_reference",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "callfarma",
@@ -316,16 +442,23 @@
       "category": "Farmácias",
       "website": "https://www.callfarma.com.br/",
       "source": "https://www.callfarma.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.callfarma.com.br/_next/image?url=%2Fcallfarma%2Flogo-2024.png&w=640&q=75",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.callfarma.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "farmacias-vale-verde",
@@ -333,16 +466,22 @@
       "category": "Farmácias",
       "website": "https://farmaciasvaleverde.com.br/",
       "source": "https://farmaciasvaleverde.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://cdn.bitrix24.com.br/b28796491/landing/354/354f979c13d42fdc17a484b5df3e13e6/valeverde_1x.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://farmaciasvaleverde.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "farmacias-unipreco",
@@ -350,16 +489,22 @@
       "category": "Farmácias",
       "website": "https://www.farmaciasunipreco.com.br/",
       "source": "https://www.farmaciasunipreco.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://io.convertiez.com.br/s/farmaciasunipreco/img/logo.svg?1cd2113e51e3",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.farmaciasunipreco.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "unimed-curitiba",
@@ -367,16 +512,23 @@
       "category": "Saúde",
       "website": "https://www.unimedcuritiba.com.br/unimed-curitiba",
       "source": "https://www.unimedcuritiba.com.br/unimed-curitiba",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
         "url": null,
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.unimedcuritiba.com.br/unimed-curitiba",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.unimedcuritiba.com.br/termos-de-uso",
+        "kind": "elemento_de_marca_no_site",
+        "reference_status": "pagina_oficial_identificada",
+        "permission_note": "Termos não transferem propriedade ou licença do conteúdo; redistribuição não confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://www.unimedcuritiba.com.br/assessoria-de-imprensa"
     },
     {
       "id": "nossa-saude",
@@ -384,16 +536,22 @@
       "category": "Saúde",
       "website": "https://www.nossasaude.com.br/",
       "source": "https://www.nossasaude.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
         "url": null,
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.nossasaude.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "elemento_de_marca_no_site",
+        "reference_status": "pagina_oficial_identificada"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "parana-clinicas",
@@ -401,16 +559,23 @@
       "category": "Saúde",
       "website": "https://www.paranaclinicas.com.br/",
       "source": "https://www.paranaclinicas.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.paranaclinicas.com.br/wp-content/uploads/2017/07/logo.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.paranaclinicas.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "official_page_asset_reference",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://www.paranaclinicas.com.br/assessoria-de-imprensa/"
     },
     {
       "id": "frischmann-aisengart",
@@ -418,16 +583,23 @@
       "category": "Saúde",
       "website": "https://labfa.com.br/",
       "source": "https://labfa.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://assets-sites.dasa.com.br/strapilabfa/labfa_logo_svg_019067fbb0/labfa_logo_svg_019067fbb0.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://labfa.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://dasa.com.br/imprensa/"
     },
     {
       "id": "hospital-pequeno-principe",
@@ -435,16 +607,23 @@
       "category": "Saúde",
       "website": "https://pequenoprincipe.org.br/",
       "source": "https://pequenoprincipe.org.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://pequenoprincipe.org.br/wp-content/themes/hpp/assets/images/logo_100.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://pequenoprincipe.org.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "json_ld_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://pequenoprincipe.org.br/novidades/imprensa/"
     },
     {
       "id": "hospital-sao-marcelino-champagnat",
@@ -452,16 +631,22 @@
       "category": "Saúde",
       "website": "https://hospitalmarcelino.com.br/",
       "source": "https://hospitalmarcelino.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://hospitalmarcelino.com.br/wp-content/uploads/2022/01/logo_horiz_color-1024x343.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://hospitalmarcelino.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "hospital-santa-cruz",
@@ -469,16 +654,23 @@
       "category": "Saúde",
       "website": "https://www.rededorsaoluiz.com.br/hospital/santa-cruz/o-hospital/sobre/",
       "source": "https://www.rededorsaoluiz.com.br/hospital/santa-cruz/o-hospital/sobre/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://wp.rededorsaoluiz.com.br/wp-content/uploads/sites/73/2025/01/Logo-Santa-Cruz-2024.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.rededorsaoluiz.com.br/hospital/santa-cruz/o-hospital/sobre/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "o-boticario",
@@ -486,16 +678,23 @@
       "category": "Comércio, beleza e casa",
       "website": "https://www.boticario.com.br/",
       "source": "https://www.boticario.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/47/logo.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.boticario.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.boticario.com.br/atendimento/termos-de-uso/",
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador",
+        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "eudora",
@@ -503,16 +702,23 @@
       "category": "Comércio, beleza e casa",
       "website": "https://www.eudora.com.br/",
       "source": "https://www.eudora.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/46/logo.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.eudora.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.eudora.com.br/atendimento/termos-de-uso/",
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador",
+        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "quem-disse-berenice",
@@ -520,16 +726,23 @@
       "category": "Comércio, beleza e casa",
       "website": "https://www.quemdisseberenice.com.br/",
       "source": "https://www.quemdisseberenice.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/45/logo.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.quemdisseberenice.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.quemdisseberenice.com.br/institucional/termos-de-uso/",
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador",
+        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "gazin",
@@ -537,16 +750,23 @@
       "category": "Comércio, beleza e casa",
       "website": "https://www.gazin.com.br/",
       "source": "https://www.gazin.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://ecommerce30032022.blob.core.windows.net/e-commerce/midias/imagens/2024/05/2c05fbca-55c3-419c-9d01-f5c07cc7da38.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.gazin.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "json_ld_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "lojas-mm",
@@ -554,16 +774,22 @@
       "category": "Comércio, beleza e casa",
       "website": "https://www.lojasmm.com/portateis/d",
       "source": "https://www.lojasmm.com/portateis/d",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://lojamm.vtexassets.com/assets/vtex/assets-builder/lojamm.store-theme/10.5.83/icons/header-new-logo___cc29607809fee0d2fdc9fdae175d7b1d.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.lojasmm.com/portateis/d",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "daju",
@@ -571,16 +797,22 @@
       "category": "Comércio, beleza e casa",
       "website": "https://www.daju.com.br/",
       "source": "https://www.daju.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://daju.fbitsstatic.net/sf/img/daju-logo-roxo.png?theme=main&v=202612221702&w=",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.daju.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "balaroti",
@@ -588,16 +820,23 @@
       "category": "Comércio, beleza e casa",
       "website": "https://www.balaroti.com.br/sobre-a-balaroti",
       "source": "https://www.balaroti.com.br/sobre-a-balaroti",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
         "url": null,
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.balaroti.com.br/sobre-a-balaroti",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.balaroti.com.br/suporte-e-seguranca#termos-de-uso",
+        "kind": "elemento_de_marca_no_site",
+        "reference_status": "pagina_oficial_identificada",
+        "permission_note": "Termos restringem reprodução e distribuição não autorizadas."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "nichele",
@@ -605,16 +844,23 @@
       "category": "Comércio, beleza e casa",
       "website": "https://www.nichele.com.br/institucional/sobre",
       "source": "https://www.nichele.com.br/institucional/sobre",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://tfbmsm.vtexassets.com/assets/vtex.file-manager-graphql/images/ed660b3f-db5c-49f4-87c8-084e20c2e6fd___0a59445b2b28ac6c3d1c035814c95350.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.nichele.com.br/institucional/sobre",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "madeiramadeira",
@@ -622,16 +868,23 @@
       "category": "Comércio, beleza e casa",
       "website": "https://www.madeiramadeira.com.br/",
       "source": "https://www.madeiramadeira.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.datocms-assets.com/29255/1678284879-madeiramadeira.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.madeiramadeira.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "json_ld_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "urbs",
@@ -639,16 +892,22 @@
       "category": "Transporte e pedágio",
       "website": "https://www.urbs.curitiba.pr.gov.br/portal/",
       "source": "https://www.urbs.curitiba.pr.gov.br/portal/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
         "url": null,
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.urbs.curitiba.pr.gov.br/portal/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "elemento_de_marca_no_site",
+        "reference_status": "pagina_oficial_identificada"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "viacao-garcia",
@@ -656,16 +915,24 @@
       "category": "Transporte e pedágio",
       "website": "https://www.viacaogarcia.com.br/",
       "source": "https://www.viacaogarcia.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://gbs-strapi.s3.us-east-1.amazonaws.com/LOGO_VG_f6bc6c2ad2.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.viacaogarcia.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.viacaogarcia.com.br/termos-de-uso",
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml",
+        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "epr-litoral-pioneiro",
@@ -673,16 +940,24 @@
       "category": "Transporte e pedágio",
       "website": "https://eprlpioneiro.com.br/",
       "source": "https://eprlpioneiro.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://eprlpioneiro.com.br/wp-content/uploads/2025/07/eprlitoral-logo1.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://eprlpioneiro.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://eprlpioneiro.com.br/termos-de-uso",
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "princesa-dos-campos",
@@ -690,16 +965,24 @@
       "category": "Transporte e pedágio",
       "website": "https://www.princesadoscampos.com.br/passagem-de-onibus",
       "source": "https://www.princesadoscampos.com.br/passagem-de-onibus",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://gbs-strapi.s3.us-east-1.amazonaws.com/logo_princesa_dos_campos_32a76c23ff.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.princesadoscampos.com.br/passagem-de-onibus",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.princesadoscampos.com.br/termos-de-uso",
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml",
+        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "viacao-graciosa",
@@ -707,16 +990,24 @@
       "category": "Transporte e pedágio",
       "website": "https://www.viacaograciosa.com.br/",
       "source": "https://www.viacaograciosa.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://irp.cdn-website.com/3147a3f3/dms3rep/multi/opt/graciosa-logo-verde-384h.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.viacaograciosa.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://viacaograciosa.clickbus.com.br/institucional/termos-de-uso",
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "expresso-nordeste",
@@ -724,16 +1015,23 @@
       "category": "Transporte e pedágio",
       "website": "https://www.expnordeste.com.br/",
       "source": "https://www.expnordeste.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.expnordeste.com.br/img/logo.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.expnordeste.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "madero",
@@ -741,16 +1039,22 @@
       "category": "Alimentação",
       "website": "https://www.restaurantemadero.com.br/pt",
       "source": "https://www.restaurantemadero.com.br/pt",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
         "url": null,
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.restaurantemadero.com.br/pt",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "elemento_de_marca_no_site",
+        "reference_status": "pagina_oficial_identificada"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "jeronimo-burger",
@@ -758,16 +1062,23 @@
       "category": "Alimentação",
       "website": "https://www.jeronimoburger.com.br/home",
       "source": "https://www.jeronimoburger.com.br/home",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
         "url": null,
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.jeronimoburger.com.br/home",
+        "checked_at": "2026-12-26",
+        "permission_source": "https://www.jeronimoburger.com.br/termos-de-uso",
+        "kind": "elemento_de_marca_no_site",
+        "reference_status": "pagina_oficial_identificada",
+        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://www.jeronimoburger.com.br/imprensa"
     },
     {
       "id": "baggio-pizzeria",
@@ -775,16 +1086,22 @@
       "category": "Alimentação",
       "website": "https://pizzariabaggio.com.br/",
       "source": "https://pizzariabaggio.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
         "url": null,
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://pizzariabaggio.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "elemento_de_marca_no_site",
+        "reference_status": "pagina_oficial_identificada"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "cresol",
@@ -792,16 +1109,22 @@
       "category": "Finanças e cooperativas",
       "website": "https://cresol.com.br/",
       "source": "https://www.gov.br/turismo/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/copy2_of_fungetur/instituicoes-financeiras-credenciadas/copy_of_fungetur-agentes-financeiros-crescol-sicoper",
-      "website_status": "dominio_identificado; acesso_direto_a_confirmar",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://cresol.com.br/wp-content/uploads/2022/04/Logo-horizontal-branco.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://cresol.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "sisprime-do-brasil",
@@ -809,16 +1132,22 @@
       "category": "Finanças e cooperativas",
       "website": "https://www.sisprimedobrasil.com.br/a-sisprime/",
       "source": "https://www.sisprimedobrasil.com.br/a-sisprime/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.sisprimedobrasil.com.br/wp-content/themes/skeleton/images/logo.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.sisprimedobrasil.com.br/a-sisprime/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "asset_na_pagina_institucional",
+        "reference_status": "referencia_direta_identificada_no_navegador"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     },
     {
       "id": "banco-bari",
@@ -826,16 +1155,23 @@
       "category": "Finanças e cooperativas",
       "website": "https://bancobari.com.br/",
       "source": "https://bancobari.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://bancobari.com.br/logo-banco-bari.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://bancobari.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "json_ld_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": "https://bancobari.com.br/banco/imprensa"
     },
     {
       "id": "uniprime",
@@ -843,16 +1179,23 @@
       "category": "Finanças e cooperativas",
       "website": "https://www.uniprime.com.br/",
       "source": "https://www.uniprime.com.br/",
-      "website_status": "site_institucional_identificado",
+      "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://uniprime.com.br/themes/oficial/images/logo-uniprime-white.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca"
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.uniprime.com.br/",
+        "checked_at": "2026-12-26",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png"
       },
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "press_page": null
     }
   ]
 }
