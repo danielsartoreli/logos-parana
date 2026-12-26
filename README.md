@@ -2,6 +2,10 @@
 
 ![Logos Paraná](assets/logos-parana.svg)
 
+<a href="https://www.casamilitar.pr.gov.br/Pagina/Bandeira-e-Hino-do-Parana"><img src="assets/bandeira-parana.png" width="120" alt="Bandeira do Estado do Paraná"></a>
+
+<sub>Paraná, Brasil · <a href="https://www.casamilitar.pr.gov.br/Pagina/Bandeira-e-Hino-do-Parana">Fonte da bandeira: Casa Militar do Paraná</a></sub>
+
 ![JSON](https://img.shields.io/badge/JSON-Cat%C3%A1logo-252525?style=for-the-badge&logo=json&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Contribua-1F2328?style=for-the-badge&logo=github) ![Paraná](https://img.shields.io/badge/Paran%C3%A1-Brasil-24794E?style=for-the-badge) ![Marcas](https://img.shields.io/badge/Marcas-50-C89B40?style=for-the-badge)
 
 **Catálogo brasileiro de marcas para sistemas financeiros, aplicações e interfaces.**
