@@ -1,0 +1,858 @@
+{
+  "name": "Logos Paraná",
+  "version": "0.1.0-draft",
+  "scope": "Seleção editorial de 50 marcas com atuação ou vínculo regional relevante para despesas cotidianas no Paraná. Não é ranking de faturamento nem lista de 50 CNPJs distintos.",
+  "note": "Os sites foram localizados em pesquisa pública. CNPJs, logotipos e licenças ainda não foram validados individualmente. Não inclui arquivos de marcas.",
+  "brands": [
+    {
+      "id": "copel",
+      "name": "Copel",
+      "category": "Serviços essenciais",
+      "website": "https://www.copel.com/site/",
+      "source": "https://www.copel.com/site/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": "https://www.copel.com/site/institucional/identidade-visual/",
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "sanepar",
+      "name": "Sanepar",
+      "category": "Serviços essenciais",
+      "website": "https://www.sanepar.com.br/",
+      "source": "https://www.sanepar.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": "https://www.sanepar.com.br/manual-de-marca-sanepar",
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "compagas",
+      "name": "Compagas",
+      "category": "Serviços essenciais",
+      "website": "https://www.compagas.com.br/",
+      "source": "https://www.compagas.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "ligga",
+      "name": "Ligga",
+      "category": "Serviços essenciais",
+      "website": "https://liggavc.com.br/",
+      "source": "https://liggavc.com.br/wp-content/uploads/2022/10/REGULAMENTO-DE-OFERTA-LIGGA-S-JULHO-INTERIOR-N-1-1.pdf",
+      "website_status": "dominio_identificado; acesso_direto_a_confirmar",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "sercomtel",
+      "name": "Sercomtel",
+      "category": "Serviços essenciais",
+      "website": "https://www.sercomtel.com.br/",
+      "source": "https://www.sercomtel.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "ampernet",
+      "name": "Ampernet",
+      "category": "Serviços essenciais",
+      "website": "https://site.ampernet.com.br/site/central",
+      "source": "https://site.ampernet.com.br/site/central",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "super-muffato",
+      "name": "Super Muffato",
+      "category": "Mercados e atacarejo",
+      "website": "https://www.supermuffato.com.br/",
+      "source": "https://www.supermuffato.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "max-atacadista",
+      "name": "Max Atacadista",
+      "category": "Mercados e atacarejo",
+      "website": "https://www.maxatacadista.com.br/",
+      "source": "https://www.maxatacadista.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "condor",
+      "name": "Condor",
+      "category": "Mercados e atacarejo",
+      "website": "https://www.condor.com.br/",
+      "source": "https://www.condor.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "festval",
+      "name": "Festval",
+      "category": "Mercados e atacarejo",
+      "website": "https://www.superfestval.com.br/",
+      "source": "https://www.superfestval.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "jacomar",
+      "name": "Jacomar",
+      "category": "Mercados e atacarejo",
+      "website": "https://www.jacomar.com.br/",
+      "source": "https://www.jacomar.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "amigao-supermercados",
+      "name": "Amigão Supermercados",
+      "category": "Mercados e atacarejo",
+      "website": "https://www.amigao.com/",
+      "source": "https://www.amigao.com/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "tozetto",
+      "name": "Tozetto",
+      "category": "Mercados e atacarejo",
+      "website": "https://www.tozetto.com.br/historia",
+      "source": "https://www.tozetto.com.br/historia",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "rio-verde-supermercados",
+      "name": "Rio Verde Supermercados",
+      "category": "Mercados e atacarejo",
+      "website": "https://www.rederioverde.com.br/",
+      "source": "https://www.rederioverde.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "agricer",
+      "name": "Agricer",
+      "category": "Mercados e atacarejo",
+      "website": "https://www.agricer.com.br/",
+      "source": "https://www.agricer.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "italo-supermercados",
+      "name": "Ítalo Supermercados",
+      "category": "Mercados e atacarejo",
+      "website": "https://www.superitalo.com.br/",
+      "source": "https://www.superitalo.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "nissei",
+      "name": "Nissei",
+      "category": "Farmácias",
+      "website": "https://www.farmaciasnissei.com.br/",
+      "source": "https://www.farmaciasnissei.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "morifarma",
+      "name": "Morifarma",
+      "category": "Farmácias",
+      "website": "https://www.morifarma.com.br/",
+      "source": "https://www.morifarma.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "callfarma",
+      "name": "CallFarma",
+      "category": "Farmácias",
+      "website": "https://www.callfarma.com.br/",
+      "source": "https://www.callfarma.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "farmacias-vale-verde",
+      "name": "Farmácias Vale Verde",
+      "category": "Farmácias",
+      "website": "https://farmaciasvaleverde.com.br/",
+      "source": "https://farmaciasvaleverde.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "farmacias-unipreco",
+      "name": "Farmácias Unipreço",
+      "category": "Farmácias",
+      "website": "https://www.farmaciasunipreco.com.br/",
+      "source": "https://www.farmaciasunipreco.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "unimed-curitiba",
+      "name": "Unimed Curitiba",
+      "category": "Saúde",
+      "website": "https://www.unimedcuritiba.com.br/unimed-curitiba",
+      "source": "https://www.unimedcuritiba.com.br/unimed-curitiba",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "nossa-saude",
+      "name": "Nossa Saúde",
+      "category": "Saúde",
+      "website": "https://www.nossasaude.com.br/",
+      "source": "https://www.nossasaude.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "parana-clinicas",
+      "name": "Paraná Clínicas",
+      "category": "Saúde",
+      "website": "https://www.paranaclinicas.com.br/",
+      "source": "https://www.paranaclinicas.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "frischmann-aisengart",
+      "name": "Frischmann Aisengart",
+      "category": "Saúde",
+      "website": "https://labfa.com.br/",
+      "source": "https://labfa.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "hospital-pequeno-principe",
+      "name": "Hospital Pequeno Príncipe",
+      "category": "Saúde",
+      "website": "https://pequenoprincipe.org.br/",
+      "source": "https://pequenoprincipe.org.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "hospital-sao-marcelino-champagnat",
+      "name": "Hospital São Marcelino Champagnat",
+      "category": "Saúde",
+      "website": "https://hospitalmarcelino.com.br/",
+      "source": "https://hospitalmarcelino.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "hospital-santa-cruz",
+      "name": "Hospital Santa Cruz",
+      "category": "Saúde",
+      "website": "https://www.rededorsaoluiz.com.br/hospital/santa-cruz/o-hospital/sobre/",
+      "source": "https://www.rededorsaoluiz.com.br/hospital/santa-cruz/o-hospital/sobre/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "o-boticario",
+      "name": "O Boticário",
+      "category": "Comércio, beleza e casa",
+      "website": "https://www.boticario.com.br/",
+      "source": "https://www.boticario.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "eudora",
+      "name": "Eudora",
+      "category": "Comércio, beleza e casa",
+      "website": "https://www.eudora.com.br/",
+      "source": "https://www.eudora.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "quem-disse-berenice",
+      "name": "Quem disse, Berenice?",
+      "category": "Comércio, beleza e casa",
+      "website": "https://www.quemdisseberenice.com.br/",
+      "source": "https://www.quemdisseberenice.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "gazin",
+      "name": "Gazin",
+      "category": "Comércio, beleza e casa",
+      "website": "https://www.gazin.com.br/",
+      "source": "https://www.gazin.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "lojas-mm",
+      "name": "Lojas MM",
+      "category": "Comércio, beleza e casa",
+      "website": "https://www.lojasmm.com/portateis/d",
+      "source": "https://www.lojasmm.com/portateis/d",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "daju",
+      "name": "Daju",
+      "category": "Comércio, beleza e casa",
+      "website": "https://www.daju.com.br/",
+      "source": "https://www.daju.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "balaroti",
+      "name": "Balaroti",
+      "category": "Comércio, beleza e casa",
+      "website": "https://www.balaroti.com.br/sobre-a-balaroti",
+      "source": "https://www.balaroti.com.br/sobre-a-balaroti",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "nichele",
+      "name": "Nichele",
+      "category": "Comércio, beleza e casa",
+      "website": "https://www.nichele.com.br/institucional/sobre",
+      "source": "https://www.nichele.com.br/institucional/sobre",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "madeiramadeira",
+      "name": "MadeiraMadeira",
+      "category": "Comércio, beleza e casa",
+      "website": "https://www.madeiramadeira.com.br/",
+      "source": "https://www.madeiramadeira.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "urbs",
+      "name": "URBS",
+      "category": "Transporte e pedágio",
+      "website": "https://www.urbs.curitiba.pr.gov.br/portal/",
+      "source": "https://www.urbs.curitiba.pr.gov.br/portal/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "viacao-garcia",
+      "name": "Viação Garcia",
+      "category": "Transporte e pedágio",
+      "website": "https://www.viacaogarcia.com.br/",
+      "source": "https://www.viacaogarcia.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "epr-litoral-pioneiro",
+      "name": "EPR Litoral Pioneiro",
+      "category": "Transporte e pedágio",
+      "website": "https://eprlpioneiro.com.br/",
+      "source": "https://eprlpioneiro.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "princesa-dos-campos",
+      "name": "Princesa dos Campos",
+      "category": "Transporte e pedágio",
+      "website": "https://www.princesadoscampos.com.br/passagem-de-onibus",
+      "source": "https://www.princesadoscampos.com.br/passagem-de-onibus",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "viacao-graciosa",
+      "name": "Viação Graciosa",
+      "category": "Transporte e pedágio",
+      "website": "https://www.viacaograciosa.com.br/",
+      "source": "https://www.viacaograciosa.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "expresso-nordeste",
+      "name": "Expresso Nordeste",
+      "category": "Transporte e pedágio",
+      "website": "https://www.expnordeste.com.br/",
+      "source": "https://www.expnordeste.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "madero",
+      "name": "Madero",
+      "category": "Alimentação",
+      "website": "https://www.restaurantemadero.com.br/pt",
+      "source": "https://www.restaurantemadero.com.br/pt",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "jeronimo-burger",
+      "name": "Jeronimo Burger",
+      "category": "Alimentação",
+      "website": "https://www.jeronimoburger.com.br/home",
+      "source": "https://www.jeronimoburger.com.br/home",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "baggio-pizzeria",
+      "name": "Baggio Pizzeria",
+      "category": "Alimentação",
+      "website": "https://pizzariabaggio.com.br/",
+      "source": "https://pizzariabaggio.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "cresol",
+      "name": "Cresol",
+      "category": "Finanças e cooperativas",
+      "website": "https://cresol.com.br/",
+      "source": "https://www.gov.br/turismo/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/copy2_of_fungetur/instituicoes-financeiras-credenciadas/copy_of_fungetur-agentes-financeiros-crescol-sicoper",
+      "website_status": "dominio_identificado; acesso_direto_a_confirmar",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "sisprime-do-brasil",
+      "name": "Sisprime do Brasil",
+      "category": "Finanças e cooperativas",
+      "website": "https://www.sisprimedobrasil.com.br/a-sisprime/",
+      "source": "https://www.sisprimedobrasil.com.br/a-sisprime/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "banco-bari",
+      "name": "Banco Bari",
+      "category": "Finanças e cooperativas",
+      "website": "https://bancobari.com.br/",
+      "source": "https://bancobari.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "uniprime",
+      "name": "Uniprime",
+      "category": "Finanças e cooperativas",
+      "website": "https://www.uniprime.com.br/",
+      "source": "https://www.uniprime.com.br/",
+      "website_status": "site_institucional_identificado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca"
+      },
+      "checked_at": "2026-12-26"
+    }
+  ]
+}
