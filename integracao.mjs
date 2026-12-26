@@ -34,7 +34,7 @@ export function findTransactionBrand(catalog, value) {
     candidates.add(description.replace(numericSuffix, ''));
   }
   const matches = catalog.brands.filter(brand => {
-    const names = [brand.name, brand.id, ...(transactionAliases[brand.id] ?? [])].map(normalizeName).filter(Boolean);
+    const names = [brand.name, brand.id, ...(Object.hasOwn(transactionAliases, brand.id) ? transactionAliases[brand.id] : [])].map(normalizeName).filter(Boolean);
     return names.some(name => candidates.has(name));
   });
   return matches.length === 1 ? matches[0] : null;

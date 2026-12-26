@@ -30,3 +30,8 @@ test('rejects substrings, generic or ambiguous terms, and unrelated text', () =>
 test('identifying a transaction does not approve a logo', () => {
   assert.equal(approvedLogo(findTransactionBrand(catalog, 'Fatura Copel')), null);
 });
+test('catalog IDs cannot resolve inherited alias properties', () => {
+  const catalog = { brands: [{ id: 'constructor', name: 'Empresa Demo' }] };
+  assert.equal(findTransactionBrand(catalog, 'Pagamento Empresa Demo')?.id, 'constructor');
+  assert.equal(findTransactionBrand(catalog, 'Pagamento inválido'), null);
+});
