@@ -10,6 +10,10 @@
 
 **Catálogo brasileiro de marcas para sistemas financeiros, aplicações e interfaces.**
 
+[![Abrir galeria](https://img.shields.io/badge/Galeria-Consultar%20marcas-24794E?style=for-the-badge)](https://danielsartoreli.github.io/logos-parana/)
+
+**50 marcas · 43 referências diretas · 7 páginas de origem · 0 imagens de marcas distribuídas**
+
 [Consultar catálogo](#catálogo-inicial) · [Como utilizar](#como-utilizar) · [Direitos de marca](#direitos-de-marca)
 
 </div>
@@ -18,7 +22,7 @@
 
 ## Sobre o projeto
 
-O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A primeira versão reúne **50 marcas em 8 categorias**, com informações de origem e links institucionais. É uma seleção editorial de instituições com atuação ou vínculo regional, não um ranking econômico nem 50 CNPJs distintos.
+O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.2.0** reúne **50 marcas em 8 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de instituições com atuação ou vínculo regional, não um ranking econômico nem 50 CNPJs distintos.
 
 ## Explore o catálogo
 
@@ -54,11 +58,11 @@ const { brands } = await fetch(
 const empresas = brands.filter(marca => marca.category === 'Serviços essenciais');
 ````
 
-Cada registro informa marca, categoria, site, fonte, situação da identificação e condições de redistribuição de imagens. CNPJs não verificados e imagens pendentes permanecem nulos.
+Cada registro informa marca, categoria, site, fonte, situação da identificação e condições de redistribuição de imagens. CNPJs não verificados e caminhos locais de imagens pendentes permanecem nulos. Veja o [guia dos dados](DATA.md) e o [módulo de integração](integracao.mjs).
 
 ## Identidade visual das empresas
 
-As primeiras páginas oficiais de marca identificadas são:
+Os 50 sites foram acessados em 26/12/2026. Foram localizadas **43 referências diretas** candidatas e **7 páginas institucionais** com elementos de marca sem arquivo direto separado. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
 
 | Marca | Material de identidade visual | Imagem no catálogo |
 |:---|:---|:---|
@@ -93,7 +97,7 @@ Os arquivos de marca ainda não foram incorporados ao repositório. A identidade
 - [Tozetto](https://www.tozetto.com.br/historia)
 - [Rio Verde Supermercados](https://www.rederioverde.com.br/)
 - [Agricer](https://www.agricer.com.br/)
-- [Ítalo Supermercados](https://www.superitalo.com.br/)
+- [Ítalo Supermercados](https://loja.superitalo.com.br/)
 
 </details>
 
@@ -172,10 +176,12 @@ Os arquivos de marca ainda não foram incorporados ao repositório. A identidade
 - [x] Seleção editorial de 50 marcas.
 - [x] Catálogo JSON e identidade visual do projeto.
 - [ ] Validar CNPJs na Receita Federal, distinguindo marcas, grupos e filiais.
-- [ ] Confirmar acesso direto aos sites Ligga e Cresol.
-- [ ] Identificar e registrar arquivos oficiais de marca e condições específicas de redistribuição.
+- [x] Confirmar acesso direto aos sites das 50 marcas, inclusive Ligga e Cresol.
+- [x] Registrar as referências de marca e fontes institucionais para revisão.
+- [ ] Confirmar as permissões específicas de redistribuição com os titulares.
 - [ ] Incorporar apenas imagens com base jurídica adequada, sem alterações indevidas.
-- [ ] Criar galeria pesquisável e pacote para integração.
+- [x] Criar galeria pesquisável e módulo de integração JSON.
+- [ ] Preparar distribuição dos arquivos autorizados.
 
 ## Direitos de marca
 
