@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
+<title id="title">Logos Paraná</title><desc id="desc">Identidade visual original do catálogo de marcas do Paraná</desc>
+<defs><linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b362a"/><stop offset="1" stop-color="#145f43"/></linearGradient></defs>
+<rect width="960" height="260" rx="24" fill="url(#background)"/>
+<path d="M665 260L925 0H960V260H665Z" fill="#ffffff" opacity=".04"/>
+<path d="M756 260L960 56V84L784 260Z" fill="#e1b75a" opacity=".36"/>
+<g transform="translate(65 60)">
+<rect x="0" y="0" width="140" height="140" rx="30" fill="#f2f8f2"/>
+<rect x="20" y="22" width="43" height="43" rx="10" fill="#24794e"/><rect x="76" y="22" width="43" height="43" rx="10" fill="#c89b40"/>
+<rect x="20" y="77" width="43" height="43" rx="10" fill="#183e30"/><rect x="76" y="77" width="43" height="43" rx="10" fill="#60a970"/>
+<path d="M98 86c9 0 15 7 15 15 0 8-15 17-15 17s-15-9-15-17c0-8 6-15 15-15z" fill="#ffffff"/><circle cx="98" cy="100" r="4" fill="#60a970"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="246" y="82" font-size="17" font-weight="700" letter-spacing="3.5" fill="#e1b75a">CATÁLOGO ABERTO • BRASIL</text>
+<text x="242" y="143" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="-2">Logos Paraná</text>
+<text x="247" y="181" font-size="21" fill="#d7e8d9">Marcas locais. Fontes confiáveis. Dados organizados.</text>
+<text x="247" y="216" font-size="16" fill="#a9cfb4" letter-spacing="1">50 MARCAS  /  8 CATEGORIAS  /  VERSÃO 0.1</text>
+</g></svg>

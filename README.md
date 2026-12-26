@@ -1,31 +1,72 @@
 <div align="center">
 
-# Logos Paraná
+![Logos Paraná](assets/logos-parana.svg)
 
-**Catálogo brasileiro de marcas úteis no cotidiano paranaense.**
+![JSON](https://img.shields.io/badge/JSON-Cat%C3%A1logo-252525?style=for-the-badge&logo=json&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Contribua-1F2328?style=for-the-badge&logo=github) ![Paraná](https://img.shields.io/badge/Paran%C3%A1-Brasil-24794E?style=for-the-badge) ![Marcas](https://img.shields.io/badge/Marcas-50-C89B40?style=for-the-badge)
 
-![Marcas](https://img.shields.io/badge/marcas-50-177245) ![Formato](https://img.shields.io/badge/dados-JSON-F0DB4F) ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-blue)
+**Catálogo brasileiro de marcas para sistemas financeiros, aplicações e interfaces.**
+
+[Consultar catálogo](#catálogo-inicial) · [Como utilizar](#como-utilizar) · [Direitos de marca](#direitos-de-marca)
 
 </div>
 
-## Sobre
+---
 
-Projeto criado para facilitar a identificação de empresas e serviços em aplicativos financeiros, sistemas de despesas e interfaces de software. A primeira versão reúne **50 marcas em 8 categorias**, com os respectivos sites e metadados para futuras validações. É uma seleção editorial de marcas com atuação ou vínculo regional, não um ranking econômico nem uma lista de CNPJs distintos.
+## Sobre o projeto
+
+O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A primeira versão reúne **50 marcas em 8 categorias**, com informações de origem e links institucionais. É uma seleção editorial de instituições com atuação ou vínculo regional, não um ranking econômico nem 50 CNPJs distintos.
+
+## Explore o catálogo
+
+| Categoria | Marcas | Exemplos |
+|:---|---:|:---|
+| 🔌 Serviços essenciais | **6** | Copel, Sanepar, Compagas |
+| 🛒 Mercados e atacarejo | **10** | Super Muffato, Max Atacadista, Condor |
+| 💊 Farmácias | **5** | Nissei, Morifarma, CallFarma |
+| 🩺 Saúde | **7** | Unimed Curitiba, Nossa Saúde, Paraná Clínicas |
+| 🏠 Comércio, beleza e casa | **9** | O Boticário, Eudora, Quem disse, Berenice? |
+| 🚌 Transporte e pedágio | **6** | URBS, Viação Garcia, EPR Litoral Pioneiro |
+| 🍔 Alimentação | **3** | Madero, Jeronimo Burger, Baggio Pizzeria |
+| 💳 Finanças e cooperativas | **4** | Cresol, Sisprime do Brasil, Banco Bari |
 
 ## Como utilizar
 
-O arquivo [`logos-parana.json`](logos-parana.json) contém o catálogo. É possível clonar o repositório e utilizar os dados localmente:
+Os dados estão em [`logos-parana.json`](logos-parana.json). Para consultar localmente:
 
 ```bash
 git clone https://github.com/danielsartoreli/logos-parana.git
 cd logos-parana
 ````
 
-Cada registro identifica a marca, categoria, site, fonte, CNPJ (quando validado) e status de autorização de redistribuição da imagem. O campo `logo` permanece sem imagem até a verificação.
+Ou consuma o catálogo em uma aplicação JavaScript:
+
+```js
+const { brands } = await fetch(
+  'https://raw.githubusercontent.com/danielsartoreli/logos-parana/main/logos-parana.json'
+).then(response => {
+  if (!response.ok) throw new Error('Catálogo indisponível');
+  return response.json();
+});
+const empresas = brands.filter(marca => marca.category === 'Serviços essenciais');
+````
+
+Cada registro informa marca, categoria, site, fonte, situação da identificação e condições de redistribuição de imagens. CNPJs não verificados e imagens pendentes permanecem nulos.
+
+## Identidade visual das empresas
+
+As primeiras páginas oficiais de marca identificadas são:
+
+| Marca | Material de identidade visual | Imagem no catálogo |
+|:---|:---|:---|
+| Copel | [Identidade visual oficial](https://www.copel.com/site/institucional/identidade-visual/) | Pendente de confirmação da redistribuição |
+| Sanepar | [Manual da marca oficial](https://www.sanepar.com.br/manual-de-marca-sanepar) | Pendente de confirmação da redistribuição |
+
+Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
 
 ## Catálogo inicial
 
-### Serviços essenciais (6)
+<details>
+<summary>🔌 <strong>Serviços essenciais</strong> · 6 marcas</summary>
 
 - [Copel](https://www.copel.com/site/)
 - [Sanepar](https://www.sanepar.com.br/)
@@ -34,7 +75,10 @@ Cada registro identifica a marca, categoria, site, fonte, CNPJ (quando validado)
 - [Sercomtel](https://www.sercomtel.com.br/)
 - [Ampernet](https://site.ampernet.com.br/site/central)
 
-### Mercados e atacarejo (10)
+</details>
+
+<details>
+<summary>🛒 <strong>Mercados e atacarejo</strong> · 10 marcas</summary>
 
 - [Super Muffato](https://www.supermuffato.com.br/)
 - [Max Atacadista](https://www.maxatacadista.com.br/)
@@ -47,7 +91,10 @@ Cada registro identifica a marca, categoria, site, fonte, CNPJ (quando validado)
 - [Agricer](https://www.agricer.com.br/)
 - [Ítalo Supermercados](https://www.superitalo.com.br/)
 
-### Farmácias (5)
+</details>
+
+<details>
+<summary>💊 <strong>Farmácias</strong> · 5 marcas</summary>
 
 - [Nissei](https://www.farmaciasnissei.com.br/)
 - [Morifarma](https://www.morifarma.com.br/)
@@ -55,7 +102,10 @@ Cada registro identifica a marca, categoria, site, fonte, CNPJ (quando validado)
 - [Farmácias Vale Verde](https://farmaciasvaleverde.com.br/)
 - [Farmácias Unipreço](https://www.farmaciasunipreco.com.br/)
 
-### Saúde (7)
+</details>
+
+<details>
+<summary>🩺 <strong>Saúde</strong> · 7 marcas</summary>
 
 - [Unimed Curitiba](https://www.unimedcuritiba.com.br/unimed-curitiba)
 - [Nossa Saúde](https://www.nossasaude.com.br/)
@@ -65,7 +115,10 @@ Cada registro identifica a marca, categoria, site, fonte, CNPJ (quando validado)
 - [Hospital São Marcelino Champagnat](https://hospitalmarcelino.com.br/)
 - [Hospital Santa Cruz](https://www.rededorsaoluiz.com.br/hospital/santa-cruz/o-hospital/sobre/)
 
-### Comércio, beleza e casa (9)
+</details>
+
+<details>
+<summary>🏠 <strong>Comércio, beleza e casa</strong> · 9 marcas</summary>
 
 - [O Boticário](https://www.boticario.com.br/)
 - [Eudora](https://www.eudora.com.br/)
@@ -77,7 +130,10 @@ Cada registro identifica a marca, categoria, site, fonte, CNPJ (quando validado)
 - [Nichele](https://www.nichele.com.br/institucional/sobre)
 - [MadeiraMadeira](https://www.madeiramadeira.com.br/)
 
-### Transporte e pedágio (6)
+</details>
+
+<details>
+<summary>🚌 <strong>Transporte e pedágio</strong> · 6 marcas</summary>
 
 - [URBS](https://www.urbs.curitiba.pr.gov.br/portal/)
 - [Viação Garcia](https://www.viacaogarcia.com.br/)
@@ -86,33 +142,50 @@ Cada registro identifica a marca, categoria, site, fonte, CNPJ (quando validado)
 - [Viação Graciosa](https://www.viacaograciosa.com.br/)
 - [Expresso Nordeste](https://www.expnordeste.com.br/)
 
-### Alimentação (3)
+</details>
+
+<details>
+<summary>🍔 <strong>Alimentação</strong> · 3 marcas</summary>
 
 - [Madero](https://www.restaurantemadero.com.br/pt)
 - [Jeronimo Burger](https://www.jeronimoburger.com.br/home)
 - [Baggio Pizzeria](https://pizzariabaggio.com.br/)
 
-### Finanças e cooperativas (4)
+</details>
+
+<details>
+<summary>💳 <strong>Finanças e cooperativas</strong> · 4 marcas</summary>
 
 - [Cresol](https://cresol.com.br/)
 - [Sisprime do Brasil](https://www.sisprimedobrasil.com.br/a-sisprime/)
 - [Banco Bari](https://bancobari.com.br/)
 - [Uniprime](https://www.uniprime.com.br/)
 
-## Plano de evolução
+</details>
 
-- [x] Selecionar 50 marcas com utilidade no cotidiano.
-- [x] Organizar dados e indicar fontes.
-- [ ] Validar os CNPJs na Receita Federal, distinguindo marcas, grupos e filiais.
-- [ ] Confirmar o acesso direto aos domínios Ligga e Cresol e identificar as páginas oficiais de identidade visual.
-- [ ] Registrar a origem e as condições de uso de cada arquivo gráfico.
-- [ ] Disponibilizar somente os arquivos cuja redistribuição seja permitida.
-- [ ] Implementar pesquisa por categoria, nome e CNPJ validado.
+## Roadmap
+
+- [x] Seleção editorial de 50 marcas.
+- [x] Catálogo JSON e identidade visual do projeto.
+- [ ] Validar CNPJs na Receita Federal, distinguindo marcas, grupos e filiais.
+- [ ] Confirmar acesso direto aos sites Ligga e Cresol.
+- [ ] Identificar e registrar arquivos oficiais de marca e condições específicas de redistribuição.
+- [ ] Incorporar apenas imagens com base jurídica adequada, sem alterações indevidas.
+- [ ] Criar galeria pesquisável e pacote para integração.
 
 ## Direitos de marca
 
-Este projeto é independente e não possui vínculo, endosso ou patrocínio das empresas listadas. Os nomes e as marcas pertencem aos respectivos titulares. O repositório não inclui imagens nem concede licença de uso das marcas. Em futuras contribuições, inclua a fonte oficial e a comprovação de que a redistribuição do arquivo gráfico é permitida. Referências: [Lei nº 9.279/1996](https://www.planalto.gov.br/ccivil_03/leis/l9279.htm) e [Lei nº 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm).
+Projeto independente, sem vínculo, endosso ou patrocínio das instituições listadas. Marcas pertencem aos respectivos titulares. Este repositório não concede direito de uso das marcas ou redistribuição de seus logotipos. Contribuições que adicionarem imagens devem indicar a origem e a comprovação da permissão de redistribuição. Consulte a [Lei nº 9.279/1996](https://www.planalto.gov.br/ccivil_03/leis/l9279.htm) e a [Lei nº 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm).
 
-## Autor
+## Contribua
 
-**[Daniel Araya](https://github.com/danielsartoreli)** · Curitiba, Paraná, Brasil.
+Conhece uma marca relevante que ainda não está na lista? Abra uma issue com nome, categoria, site e fonte verificável. Sugestões são bem-vindas!
+
+---
+
+<div align="center">
+
+**Desenvolvido por [Daniel Araya](https://github.com/danielsartoreli)**  
+Curitiba · Paraná · Brasil 🇧🇷
+
+</div>
