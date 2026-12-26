@@ -6,12 +6,36 @@ export function normalizeName(value) {
   return String(value ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 }
 export function findBrand(catalog, value) {
-  const q = normalizeName(value);
-  if (!q || !Array.isArray(catalog?.brands)) return null;
+  const q=normalizeName(value);
+  if (!q||!Array.isArray(catalog?.brands)) return null;
   return catalog.brands.find(b => normalizeName(b.name) === q || normalizeName(b.id) === q) ?? null;
 }
 export function approvedLogo(brand) {
-  const l = brand?.logo;
-  if (l?.redistribution !== 'autorizada' || !/^https:\/\//i.test(l.permission_source ?? '') || !/^assets\/brands\/[a-z0-9][a-z0-9-]*\.(?:png|webp|jpg|jpeg|svg)$/i.test(l.local_path ?? '')) return null;
+  const l=brand?.logo;
+  if (l?.redistribution !== 'autorizada'|| !/^https:\/\//i.test(l.permission_source ?? '')|| !/^assets\/brands\/[a-z0-9][a-z0-9-]*\.(?:png|webp|jpg|jpeg|svg)$/i.test(l.local_path ?? '')) return null;
   return l.local_path;
+}
+
+const transactionAliases = Object.freeze({
+  copel: ['copel distribuicao'],
+  sanepar: ['companhia de saneamento do parana'],
+  'o-boticario': ['boticario'],
+});
+const transactionPrefix = /^(?:fatura|pagamento|pix|debito|compra|boleto|conta|mensalidade|tarifa)(?: (?:de|da|do|para))? /;
+const numericSuffix = /(?: (?:0?[1-9]|1[0-2]) (?:19|20)\d{2}| (?:19|20)\d{2} (?:0?[1-9]|1[0-2]))$/;
+
+export function findTransactionBrand(catalog, value) {
+  const q = normalizeName(value);
+  if (!q || !Array.isArray(catalog?.brands)) return null;
+  const candidates = new Set([q]);
+  if (transactionPrefix.test(q)) {
+    const description = q.replace(transactionPrefix, '');
+    candidates.add(description);
+    candidates.add(description.replace(numericSuffix, ''));
+  }
+  const matches = catalog.brands.filter(brand => {
+    const names = [brand.name, brand.id, ...(Object.hasOwn(transactionAliases, brand.id) ? transactionAliases[brand.id] : [])].map(normalizeName).filter(Boolean);
+    return names.some(name => candidates.has(name));
+  });
+  return matches.length === 1 ? matches[0] : null;
 }
