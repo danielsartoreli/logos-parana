@@ -1,0 +1,32 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { findBrand, findTransactionBrand, approvedLogo } from '../integracao.mjs';
+
+const catalog = JSON.parse(await readFile(new URL('../logos-parana.json', import.meta.url), 'utf8'));
+test('preserves exact name and ID lookup', () => {
+  assert.equal(findBrand(catalog, 'ÍTALO SUPERMERCADOS').id, 'italo-supermercados');
+  assert.equal(findBrand(catalog, 'Fatura Copel'), null);
+});
+test('recognizes explicit transaction descriptions and aliases', () => {
+  for (const [description, id] of [
+    ['Fatura Copel', 'copel'], ['Pagamento Sanepar', 'sanepar'],
+    ['Débito da Copel Distribuição', 'copel'], ['Conta de Sanepar 12/2026', 'sanepar'],
+    ['PIX: O Boticário', 'o-boticario'], ['Compra Boticário', 'o-boticario'],
+    ['Mensalidade Unimed Curitiba', 'unimed-curitiba'],
+    ['Ítalo Supermercados', 'italo-supermercados'],
+    ['Companhia de Saneamento do Paraná', 'sanepar'],
+  ]) assert.equal(findTransactionBrand(catalog, description)?.id, id, description);
+});
+test('rejects substrings, generic or ambiguous terms, and unrelated text', () => {
+  for (const description of [
+    'copelzinho', 'Pagamento Copelzinho', 'Pagamento de fornecedor da Copel',
+    'Pagamento Copel e Sanepar', 'Pagamento Muffato', 'Pagamento Unimed', 'Sanepar desconto',
+    'Fatura Copel 13/2026', 'Pix para', '', null,
+  ]) assert.equal(findTransactionBrand(catalog, description), null, description);
+  const ambiguous = { brands: [...catalog.brands, { id: 'outro', name: 'Boticario' }] };
+  assert.equal(findTransactionBrand(ambiguous, 'Compra Boticário'), null);
+});
+test('identifying a transaction does not approve a logo', () => {
+  assert.equal(approvedLogo(findTransactionBrand(catalog, 'Fatura Copel')), null);
+});
