@@ -17,15 +17,26 @@ export function localLogo(logo) {
   return path;
 }
 export const isAvailable = (brand) => Boolean(localLogo(brand?.logo));
+export function referenceType(logo) {
+  if (['referencia_direta_respondeu_com_tipo_imagem','referencia_direta_identificada_no_navegador'].includes(logo?.reference_status) && safeExternalUrl(logo.url)) return 'direct';
+  if (logo?.reference_status === 'pagina_oficial_identificada' && safeExternalUrl(logo.source)) return 'page';
+  return 'unknown';
+}
+export function referenceStats(brands) {
+  return brands.reduce((counts, brand) => {
+    counts[referenceType(brand?.logo)]++;
+    return counts;
+  }, { direct:0, page:0, unknown:0 });
+}
 export function categoriesOf(brands) {
   return [...new Set(brands.map(brand => brand.category).filter(Boolean))].sort((a,b) => a.localeCompare(b, 'pt-BR'));
 }
-export function filterBrands(brands, { query = '', category = '', status = '' } = {}) {
+export function filterBrands(brands, { query = '', category = '', status = '', reference = '' } = {}) {
   const search = normalize(query);
   return brands.filter(brand => {
     const matches = [brand.name, brand.id, brand.category, brand.cnpj, brand.cnpj?.replace?.(/\D/g, '')].map(normalize).some(value => value.includes(search));
     const available = isAvailable(brand);
-    return matches && (!category || category === brand.category) && (!status || (status === 'available' ? available : !available));
+    return matches && (!reference || referenceType(brand.logo) === reference) && (!category || category === brand.category) && (!status || (status === 'available' ? available : !available));
   });
 }
 export function parseCatalog(payload) {
