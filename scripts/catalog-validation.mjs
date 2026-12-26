@@ -34,7 +34,8 @@ export function validateCatalog(payload) {
     check(isDate(brand.checked_at), 'checked_at', 'data ISO válida obrigatória');
     const logo = brand.logo;
     if (!logo || typeof logo !== 'object') { check(false, 'logo', 'objeto obrigatório'); continue; }
-    for (const field of ['rights_holder', 'reference_status', 'kind']) check(isText(logo[field]), 'logo.' + field, 'texto obrigatório');
+    for (const field of ['rights_holder', 'reference_status']) check(isText(logo[field]), 'logo.' + field, 'texto obrigatório');
+    check(isText(logo.kind) || (logo.kind === null && logo.redistribution === 'pendente_de_verificacao'), 'logo.kind', 'tipo de referência obrigatório ou null quando pendente');
     check(isHttpsUrl(logo.source), 'logo.source', 'URL HTTPS obrigatória');
     check(isDate(logo.checked_at), 'logo.checked_at', 'data ISO válida obrigatória');
     check(logo.url === null || isHttpsUrl(logo.url), 'logo.url', 'URL HTTPS ou null');

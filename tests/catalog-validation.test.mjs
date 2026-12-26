@@ -52,3 +52,17 @@ test('refuses unknown status, impossible date and duplicate local assets', () =>
   data.brands.push({ ...structuredClone(data.brands[0]), id:'outro' });
   assert.ok(validateCatalog(data).some(e => e.includes('arquivo de imagem duplicado')));
 });
+
+test('a pending brand may have no logo kind but must have source and checked date', () => {
+  const data = fixture(), logo = data.brands[0].logo;
+  logo.kind = null;
+  logo.url = null;
+  logo.reference_status = 'pagina_oficial_identificada';
+  assert.deepEqual(validateCatalog(data), []);
+  authorize(data.brands[0]);
+  assert.ok(validateCatalog(data).some(e => e.includes('logo.kind')));
+  logo.source = null;
+  logo.checked_at = null;
+  assert.ok(validateCatalog(data).some(e => e.includes('logo.source')));
+  assert.ok(validateCatalog(data).some(e => e.includes('logo.checked_at')));
+});
