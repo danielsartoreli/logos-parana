@@ -1,0 +1,101 @@
+import { categoriesOf, filterBrands, initials, isAvailable, localLogo, parseCatalog, safeExternalUrl } from './catalog.js';
+
+const byId = (id) => document.getElementById(id);
+const results = byId('results');
+const search = byId('search');
+const category = byId('category');
+const status = byId('status');
+let brands = [];
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function appendLink(parent, label, value) {
+  const url = safeExternalUrl(value);
+  if (!url) return;
+  const link = element('a', '', label + ' ↗');
+  link.href = url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  parent.append(link);
+}
+function createCard(brand) {
+  const card = element('article', 'card');
+  const upper = element('div','card-top');
+  const logo = element('div','card-logo');
+  const file = localLogo(brand.logo);
+  if (file) {
+    const img = document.createElement('img');
+    img.src = './' + file;
+    img.alt = 'Logotipo de ' + brand.name;
+    img.loading = 'lazy';
+    img.addEventListener('error', () => {
+      logo.textContent = initials(brand.name);
+      logo.setAttribute('aria-label','Marcador neutro para ' + brand.name);
+      badge.className = 'status';
+      badge.textContent = 'Arquivo não encontrado';
+    }, { once: true });
+    logo.append(img);
+  } else {
+    logo.textContent = initials(brand.name);
+    logo.setAttribute('aria-hidden','true');
+  }
+  const heading = element('div');
+  heading.append(element('h3','',brand.name),element('p','card-category',brand.category));
+  upper.append(logo,heading);
+  const badgeText = file ? 'Logotipo disponível' :
+    brand.logo?.redistribution === 'pendente_de_verificacao' ? 'Redistribuição pendente' : 'Logotipo não disponibilizado';
+  const badge = element('span', file ? 'status available' : 'status', badgeText);
+  const meta = element('p', 'card-meta', brand.cnpj ? 'CNPJ: ' + brand.cnpj : 'CNPJ não verificado');
+  const links = element('div','card-links');
+  appendLink(links,'Site oficial',brand.website);
+  appendLink(links,'Fonte',brand.source);
+  appendLink(links,'Manual da marca',brand.brand_guide);
+  appendLink(links,'Imagem candidata',brand.logo?.url);
+  if (brand.logo?.source && brand.logo.source !== brand.source) appendLink(links,'Origem da imagem',brand.logo.source);
+  if (file) appendLink(links,'Permissão',brand.logo.permission_source);
+  card.append(upper,badge,meta,links);
+  return card;
+}
+function render() {
+  const visible = filterBrands(brands, { query: search.value, category: category.value, status:status.value });
+  results.replaceChildren(...visible.map(createCard));
+  byId('results-count').textContent = visible.length + ' de ' + brands.length + ' marcas';
+  byId('empty').hidden = visible.length !== 0;
+}
+async function init() {
+  try {
+    const response = await fetch('./logos-parana.json', { cache:'no-cache' });
+    if (!response.ok) throw new Error('Falha HTTP');
+    const data = await response.json();
+    brands = parseCatalog(data);
+    const categories = categoriesOf(brands);
+    for (const name of categories) {
+      const option = element('option','',name);
+      option.value = name;
+      category.append(option);
+    }
+    byId('total').textContent = brands.length;
+    byId('category-total').textContent = categories.length;
+    byId('approved-total').textContent = brands.filter(isAvailable).length;
+    byId('version').textContent = 'Catálogo v' + String(data.version ?? '—');
+    render();
+  } catch (error) {
+    byId('error').hidden = false;
+    byId('results-count').textContent = 'Catálogo indisponível';
+    byId('version').textContent = 'Versão indisponível';
+    search.disabled = category.disabled = status.disabled = byId('reset').disabled = true;
+  }
+}
+search.addEventListener('input', render);
+category.addEventListener('change', render);
+status.addEventListener('change', render);
+byId('reset').addEventListener('click', () => {
+  search.value = category.value = status.value = '';
+  render();
+  search.focus();
+});
+init();
