@@ -7,7 +7,9 @@
   <meta name="theme-color" content="#103c2c">
   <title>Logos Paraná — catálogo de marcas</title>
   <link rel="stylesheet" href="./gallery.css">
+  <link rel="stylesheet" href="./csv.css">
   <script type="module" src="./gallery.js"></script>
+  <script type="module" src="./csv-download.js"></script>
 </head>
 <body>
   <header class="hero">
@@ -20,7 +22,11 @@
         <p class="eyebrow">CATÁLOGO DE MARCAS · PARANÁ, BRASIL</p>
         <h1>Identidade local.<br><span>Dados conectados.</span></h1>
         <p class="intro">Encontre as marcas do cotidiano, suas fontes oficiais e a situação de disponibilidade dos logotipos para suas aplicações.</p>
-        <a class="download" href="./logos-parana.json" download="logos-parana.json">↓ Baixar catálogo JSON</a>
+        <div class="download-actions">
+          <a class="download" href="./logos-parana.json" download="logos-parana.json">↓ Baixar catálogo JSON</a>
+          <button class="download download-secondary" type="button" id="download-csv" disabled>↓ Baixar catálogo CSV</button>
+        </div>
+        <p id="csv-status" role="status" aria-live="polite" class="csv-status"></p>
       </div>
       <aside class="flag-card">
         <img src="./assets/bandeira-parana.png" width="120" alt="Bandeira do Estado do Paraná">
