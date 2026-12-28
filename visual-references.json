@@ -252,6 +252,60 @@
       "source": "https://www.tim.com.br/para-voce/cobertura-e-roaming/mapa-de-cobertura",
       "checked_at": "2026-12-28",
       "background": "dark"
+    },
+    "mcdonalds": {
+      "url": "https://mcd-landings-q-static.appmcdonalds.com/uploads-quality/48px_86952f326f.svg",
+      "source": "https://www.mcdonalds.com.br/restaurantes/curitiba/curitiba-downtown-drive-cwb-cwb",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "burger-king": {
+      "url": "https://jockeyplaza.com.br/wp-content/uploads/2022/01/BURGUER-KING.jpg",
+      "source": "https://jockeyplaza.com.br/gastronomia/burger-king/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "subway": {
+      "url": "https://newsroom.subway.com/image/Subway+Hi-Res+Logo_asset_thumbnail.png",
+      "source": "https://newsroom.subway.com/Logos",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "kfc": {
+      "url": "https://shoppingmueller.com.br/wp-content/uploads/2021/11/KFC.png",
+      "source": "https://shoppingmueller.com.br/loja/kfc/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "pizza-hut": {
+      "url": "https://www.pizzahut.com.br/assets/images/new-brand/logo-pizzahut.png",
+      "source": "https://www.pizzahut.com.br/guest",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "madero": {
+      "url": "https://master.restaurantemadero.com.br/assets/site/images/app-logo.png",
+      "source": "https://www.restaurantemadero.com.br/pt/arquivo",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "jeronimo-burger": {
+      "url": "https://shoppingmueller.com.br/wp-content/uploads/2021/10/Imagem-34.png",
+      "source": "https://shoppingmueller.com.br/loja/jeronimo/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "vivo": {
+      "url": "https://shoppingmueller.com.br/wp-content/uploads/2021/11/vivo-1.png",
+      "source": "https://shoppingmueller.com.br/loja/vivo/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "urbs": {
+      "url": "https://www.urbs.curitiba.pr.gov.br/portal/wp-content/uploads/2024/03/logo-urbs-cinza.svg",
+      "source": "https://www.urbs.curitiba.pr.gov.br/portal/",
+      "checked_at": "2026-12-28",
+      "background": "light"
     }
   }
 }

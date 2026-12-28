@@ -27,6 +27,8 @@ const transactionAliases = Object.freeze({
   'correios-celular': ['celular correios'],
   nucel: ['nu cel'],
   'inter-cel': ['intercel'],
+  mcdonalds: ['mc donalds', 'mc donald s'],
+  'burger-king': ['burguer king'],
 });
 const transactionPrefix = /^(?:fatura|pagamento|pix|debito|compra|boleto|conta|mensalidade|tarifa|recarga)(?: (?:de|da|do|para))? /;
 const numericSuffix = /(?: (?:0?[1-9]|1[0-2]) (?:19|20)\d{2}| (?:19|20)\d{2} (?:0?[1-9]|1[0-2]))$/;

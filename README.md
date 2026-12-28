@@ -6,13 +6,13 @@
 
 <sub>Paraná, Brasil · <a href="https://www.casamilitar.pr.gov.br/Pagina/Bandeira-e-Hino-do-Parana">Fonte da bandeira: Casa Militar do Paraná</a></sub>
 
-![JSON](https://img.shields.io/badge/JSON-Cat%C3%A1logo-252525?style=for-the-badge&logo=json&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Contribua-1F2328?style=for-the-badge&logo=github) ![Paraná](https://img.shields.io/badge/Paran%C3%A1-Brasil-24794E?style=for-the-badge) ![Marcas](https://img.shields.io/badge/Marcas-56-C89B40?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-Cat%C3%A1logo-252525?style=for-the-badge&logo=json&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Contribua-1F2328?style=for-the-badge&logo=github) ![Paraná](https://img.shields.io/badge/Paran%C3%A1-Brasil-24794E?style=for-the-badge) ![Marcas](https://img.shields.io/badge/Marcas-61-C89B40?style=for-the-badge)
 
 **Catálogo brasileiro de marcas para sistemas financeiros, aplicações e interfaces.**
 
 [![Abrir galeria](https://img.shields.io/badge/Galeria-Consultar%20marcas-24794E?style=for-the-badge)](https://danielsartoreli.github.io/logos-parana/)
 
-**56 marcas · 45 referências diretas · 11 páginas de origem · 0 imagens de marcas distribuídas**
+**61 marcas · 54 referências diretas · 7 páginas de origem · 0 imagens de marcas distribuídas**
 
 **39 bandeiras regionais · 27 UFs e 12 municípios do Paraná**
 
@@ -24,7 +24,7 @@
 
 ## Sobre o projeto
 
-O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.3.0** reúne **56 marcas em 9 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de instituições com atuação ou vínculo regional, não um ranking econômico nem uma lista de CNPJs distintos.
+O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.4.0** reúne **61 marcas em 9 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de instituições com atuação ou vínculo regional, não um ranking econômico nem uma lista de CNPJs distintos.
 
 ## Explore o catálogo
 
@@ -37,7 +37,7 @@ O **Logos Paraná** nasceu para facilitar a identificação de empresas e servi�
 | 🩺 Saúde | **7** | Unimed Curitiba, Nossa Saúde, Paraná Clínicas |
 | 🏠 Comércio, beleza e casa | **9** | O Boticário, Eudora, Quem disse, Berenice? |
 | 🚌 Transporte e pedágio | **6** | URBS, Viação Garcia, EPR Litoral Pioneiro |
-| 🍔 Alimentação | **3** | Madero, Jeronimo Burger, Baggio Pizzeria |
+| 🍔 Alimentação | **8** | Madero, McDonald’s, Burger King, Subway, KFC |
 | 💳 Finanças e cooperativas | **4** | Cresol, Sisprime do Brasil, Banco Bari |
 
 ## Bandeiras do Brasil e do Paraná
@@ -76,14 +76,14 @@ Cada registro informa marca, categoria, site, fonte, situação da identificaç�
 
 ## Identidade visual das empresas
 
-A pesquisa original foi realizada em 26/12/2026; a expansão de telefonia foi conferida em 28/12/2026. O catálogo reúne **45 referências diretas** candidatas e **11 páginas institucionais** sem arquivo direto separado confirmado. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
+A pesquisa original foi realizada em 26/12/2026; as expansões de telefonia e alimentação foram conferidas em 28/12/2026. O catálogo reúne **54 referências diretas** candidatas e **7 páginas institucionais** sem arquivo direto separado confirmado. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
 
 | Marca | Material de identidade visual | Imagem no catálogo |
 |:---|:---|:---|
 | Copel | [Identidade visual oficial](https://www.copel.com/site/institucional/identidade-visual/) | Pendente de confirmação da redistribuição |
 | Sanepar | [Manual da marca oficial](https://www.sanepar.com.br/manual-de-marca-sanepar) | Pendente de confirmação da redistribuição |
 
-A galeria oferece uma opção **Exibir logotipos de referência** para consultar 42 imagens externas conferidas visualmente em 28/12/2026. O navegador consulta a fonte original somente quando a opção é ativada; a imagem pode deixar de responder. O modo não altera o estado de redistribuição, não incorpora os arquivos nem autoriza sua reutilização. As marcas sem prévia exibem um marcador neutro sem iniciais. Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
+A galeria oferece uma opção **Exibir logotipos de referência** para consultar 51 imagens externas conferidas visualmente em 28/12/2026. O navegador consulta a fonte original somente quando a opção é ativada; a imagem pode deixar de responder. O modo não altera o estado de redistribuição, não incorpora os arquivos nem autoriza sua reutilização. As marcas sem prévia exibem um marcador neutro sem iniciais. Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
 
 ## Catálogo
 
@@ -180,11 +180,18 @@ Claro, TIM e Vivo têm atuação móvel no Paraná; Sercomtel informa operação
 </details>
 
 <details>
-<summary>🍔 <strong>Alimentação</strong> · 3 marcas</summary>
+<summary>🍔 <strong>Alimentação</strong> · 8 marcas</summary>
 
 - [Madero](https://www.restaurantemadero.com.br/pt)
 - [Jeronimo Burger](https://www.jeronimoburger.com.br/home)
 - [Baggio Pizzeria](https://pizzariabaggio.com.br/)
+- [McDonald’s](https://www.mcdonalds.com.br/)
+- [Burger King](https://www.burgerking.com.br/)
+- [Subway](https://www.subway.com/pt-br)
+- [KFC](https://kfcbrasil.com.br/)
+- [Pizza Hut](https://www.pizzahut.com.br/)
+
+As cinco redes têm presença regional confirmada por páginas institucionais das marcas ou dos shoppings de Curitiba; as imagens são referências visuais publicadas nessas fontes, não garantia de versão oficial vigente nem direito de redistribuição. Consulte a fonte de cada registro.
 
 </details>
 
