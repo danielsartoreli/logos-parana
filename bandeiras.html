@@ -6,9 +6,10 @@
   <meta name="description" content="Bandeiras dos estados brasileiros e dos municípios do Paraná, fontes e arquivos para consulta.">
   <meta name="theme-color" content="#103c2c">
   <title>Bandeiras — Logos Paraná</title>
-  <link rel="stylesheet" href="./gallery.css?v=20261228-4">
+  <link rel="stylesheet" href="./gallery.css?v=20261228-5">
   <link rel="stylesheet" href="./bandeiras.css">
   <script type="module" src="./bandeiras.js"></script>
+  <script type="module" src="./analytics-page.mjs?v=1"></script>
 </head>
 <body>
   <header class="hero">
@@ -29,6 +30,10 @@
     </div>
   </header>
   <main class="wrap">
+    <aside class="analytics-notice" aria-label="Privacidade das estatísticas">
+      <label for="analytics-consent"><input type="checkbox" id="analytics-consent" disabled> Permitir estatísticas de visita</label>
+      <small>Opcional: o Umami gera métricas de acesso e localização aproximada a partir da conexão, sem cookies de rastreamento, pesquisas ou identificação informada. Você pode desativar aqui. <a href="https://umami.is/privacy-faq" target="_blank" rel="noopener noreferrer">Privacidade do provedor</a>.</small>
+    </aside>
     <section class="stats" aria-label="Resumo de bandeiras">
       <div><strong id="total-uf">—</strong><span>estados e DF</span></div>
       <div><strong id="total-municipios">—</strong><span>municípios do Paraná</span></div>

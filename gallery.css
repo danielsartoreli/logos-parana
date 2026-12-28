@@ -51,3 +51,9 @@
   .nav-card-text small,.nav-card-arrow{display:none}
   .hero-inner{padding-block:30px 58px}
 }
+
+/* Consentimento opcional para estatísticas de acesso. */
+.analytics-notice{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:14px 0;padding:10px 14px;border:1px solid var(--line);border-radius:8px;color:var(--muted);background:var(--surface);font-size:.8rem}
+.analytics-notice label{display:flex;align-items:center;gap:7px;color:var(--ink);font-weight:650;cursor:pointer}
+.analytics-notice input{accent-color:var(--green)}
+.analytics-notice small{font-size:.78rem;line-height:1.45}
