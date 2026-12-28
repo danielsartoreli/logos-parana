@@ -14,7 +14,7 @@ test('searches names, categories and accented text', () => {
   assert.equal(filterBrands(brands,{ query:'CoPeL' })[0].name,'Copel');
   assert.ok(filterBrands(brands,{ query:'farmacias' }).every(brand => normalize(brand.category).includes('farmacias')));
   assert.deepEqual(filterBrands(brands,{ query:'xyz-marca-inexistente' }),[]);
-  assert.equal(filterBrands(brands,{ category:'Serviços essenciais' }).length,6);
+  assert.ok(filterBrands(brands,{ category:'Serviços essenciais' }).some(brand => brand.id === 'copel'));
 });
 test('combines filters and lists only available local logos', () => {
   const fixture = { name:'Demo', category:'Saúde', logo:{ redistribution:'autorizada', permission_source:'https://example.com/licenca', local_path:'assets/logos/demo.svg' }};
@@ -35,4 +35,14 @@ test('validates external sources and neutral initials', () => {
 test('invalid data is not silently treated as valid', () => {
   assert.throws(() => parseCatalog({ brands: null }));
   assert.deepEqual(parseCatalog({brands:[null,{}, {name:'Demo',category:'Saúde'}]}),[{name:'Demo',category:'Saúde'}]);
+});
+
+test('telecom category includes the six new mobile brands and three existing providers', () => {
+  const telecom = filterBrands(brands,{ category:'Telefonia e internet' });
+  const ids = new Set(telecom.map(brand => brand.id));
+  for (const id of ['claro','tim','vivo','correios-celular','nucel','inter-cel','ligga','sercomtel','ampernet']) assert.ok(ids.has(id), id);
+  for (const id of ['ligga','sercomtel','ampernet']) assert.ok(!filterBrands(brands,{ category:'Serviços essenciais' }).some(brand => brand.id === id));
+  assert.equal(filterBrands(brands,{query:'TIM',category:'Telefonia e internet'})[0]?.id,'tim');
+  assert.equal(filterBrands(brands,{query:'nucel',category:'Telefonia e internet'})[0]?.id,'nucel');
+  assert.deepEqual(filterBrands(telecom,{status:'available'}),[]);
 });

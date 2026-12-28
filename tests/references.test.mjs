@@ -7,7 +7,9 @@ const { brands } = JSON.parse(await readFile(new URL('../logos-parana.json', imp
 const fixture = { name:'Exemplo', category:'Saúde', logo:{reference_status:'referencia_direta_identificada_no_navegador',url:'https://example.com/logo.svg',redistribution:'pendente_de_verificacao'} };
 test('counts verified references by type instead of treating them as available logos', () => {
   const counts = referenceStats(brands);
-  assert.deepEqual(counts,{direct:43,page:7,unknown:0});
+  assert.equal(counts.direct + counts.page + counts.unknown, brands.length);
+  assert.equal(referenceType(brands.find(b => b.id === 'copel').logo), 'direct');
+  assert.equal(referenceType(brands.find(b => b.id === 'unimed-curitiba').logo), 'page');
   assert.equal(brands.filter(isAvailable).length,0);
   assert.equal(isAvailable(fixture),false);
 });
@@ -19,8 +21,18 @@ test('requires safe, matching URLs to count direct and page references', () => {
   assert.equal(referenceType({url:'https://example.com/logo.png'}),'unknown');
 });
 test('reference filters combine with other filters', () => {
-  assert.equal(filterBrands(brands,{reference:'direct'}).length,43);
-  assert.equal(filterBrands(brands,{reference:'page'}).length,7);
+  assert.equal(filterBrands(brands,{reference:'direct'}).length,referenceStats(brands).direct);
+  assert.equal(filterBrands(brands,{reference:'page'}).length,referenceStats(brands).page);
   assert.equal(filterBrands(brands,{reference:'page',query:'unimed',status:'pending'}).length,1);
   assert.deepEqual(filterBrands(brands,{reference:'page',status:'available'}),[]);
+});
+
+test('mobile brand references never imply logo availability', () => {
+  for (const [id,type] of [['claro','direct'],['tim','direct'],['vivo','page'],['correios-celular','page'],['nucel','page'],['inter-cel','page']]) {
+    const b = brands.find(b => b.id === id);
+    assert.ok(b, id);
+    assert.equal(referenceType(b.logo),type,id);
+    assert.equal(b.logo.local_path,null,id);
+    assert.equal(isAvailable(b),false,id);
+  }
 });

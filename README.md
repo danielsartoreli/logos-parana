@@ -6,15 +6,17 @@
 
 <sub>Paraná, Brasil · <a href="https://www.casamilitar.pr.gov.br/Pagina/Bandeira-e-Hino-do-Parana">Fonte da bandeira: Casa Militar do Paraná</a></sub>
 
-![JSON](https://img.shields.io/badge/JSON-Cat%C3%A1logo-252525?style=for-the-badge&logo=json&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Contribua-1F2328?style=for-the-badge&logo=github) ![Paraná](https://img.shields.io/badge/Paran%C3%A1-Brasil-24794E?style=for-the-badge) ![Marcas](https://img.shields.io/badge/Marcas-50-C89B40?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-Cat%C3%A1logo-252525?style=for-the-badge&logo=json&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Contribua-1F2328?style=for-the-badge&logo=github) ![Paraná](https://img.shields.io/badge/Paran%C3%A1-Brasil-24794E?style=for-the-badge) ![Marcas](https://img.shields.io/badge/Marcas-56-C89B40?style=for-the-badge)
 
 **Catálogo brasileiro de marcas para sistemas financeiros, aplicações e interfaces.**
 
 [![Abrir galeria](https://img.shields.io/badge/Galeria-Consultar%20marcas-24794E?style=for-the-badge)](https://danielsartoreli.github.io/logos-parana/)
 
-**50 marcas · 43 referências diretas · 7 páginas de origem · 0 imagens de marcas distribuídas**
+**56 marcas · 45 referências diretas · 11 páginas de origem · 0 imagens de marcas distribuídas**
 
-[Consultar catálogo](#catálogo-inicial) · [Bandeiras](#bandeiras-do-brasil-e-do-paraná) · [Como utilizar](#como-utilizar) · [Direitos de marca](#direitos-de-marca)
+**39 bandeiras regionais · 27 UFs e 12 municípios do Paraná**
+
+[Consultar catálogo](#catálogo) · [Bandeiras](#bandeiras-do-brasil-e-do-paraná) · [Como utilizar](#como-utilizar) · [Direitos de marca](#direitos-de-marca)
 
 </div>
 
@@ -22,13 +24,14 @@
 
 ## Sobre o projeto
 
-O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.2.0** reúne **50 marcas em 8 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de instituições com atuação ou vínculo regional, não um ranking econômico nem 50 CNPJs distintos.
+O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.3.0** reúne **56 marcas em 9 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de instituições com atuação ou vínculo regional, não um ranking econômico nem uma lista de CNPJs distintos.
 
 ## Explore o catálogo
 
 | Categoria | Marcas | Exemplos |
 |:---|---:|:---|
-| 🔌 Serviços essenciais | **6** | Copel, Sanepar, Compagas |
+| 🔌 Serviços essenciais | **3** | Copel, Sanepar, Compagas |
+| 📱 Telefonia e internet | **9** | Claro, TIM, Vivo, Sercomtel, Ligga |
 | 🛒 Mercados e atacarejo | **10** | Super Muffato, Max Atacadista, Condor |
 | 💊 Farmácias | **5** | Nissei, Morifarma, CallFarma |
 | 🩺 Saúde | **7** | Unimed Curitiba, Nossa Saúde, Paraná Clínicas |
@@ -42,7 +45,7 @@ O **Logos Paraná** nasceu para facilitar a identificação de empresas e servi�
 Um catálogo independente das marcas comerciais para consultar símbolos regionais, com **27 UFs (26 estados e Distrito Federal) e 12 municípios do Paraná**, em arquivos SVG, PNG e JPG.
 
 - [Catálogo JSON](bandeiras-brasil.json) com códigos IBGE, referências institucionais, origem, autoria e condição de direitos de cada imagem.
-- [Galeria de bandeiras](https://danielsartoreli.github.io/logos-parana/bandeiras.html) (disponível quando esta versão for integrada ao Pages).
+- [Galeria de bandeiras](https://danielsartoreli.github.io/logos-parana/bandeiras.html).
 - [Documentação e exemplos de integração](docs/bandeiras.md).
 - [Arquivos de bandeiras](assets/bandeiras).
 
@@ -73,7 +76,7 @@ Cada registro informa marca, categoria, site, fonte, situação da identificaç�
 
 ## Identidade visual das empresas
 
-Os 50 sites foram acessados em 26/12/2026. Foram localizadas **43 referências diretas** candidatas e **7 páginas institucionais** com elementos de marca sem arquivo direto separado. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
+A pesquisa original foi realizada em 26/12/2026; a expansão de telefonia foi conferida em 28/12/2026. O catálogo reúne **45 referências diretas** candidatas e **11 páginas institucionais** sem arquivo direto separado confirmado. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
 
 | Marca | Material de identidade visual | Imagem no catálogo |
 |:---|:---|:---|
@@ -82,17 +85,30 @@ Os 50 sites foram acessados em 26/12/2026. Foram localizadas **43 referências d
 
 Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
 
-## Catálogo inicial
+## Catálogo
 
 <details>
-<summary>🔌 <strong>Serviços essenciais</strong> · 6 marcas</summary>
+<summary>🔌 <strong>Serviços essenciais</strong> · 3 marcas</summary>
 
 - [Copel](https://www.copel.com/site/)
 - [Sanepar](https://www.sanepar.com.br/)
 - [Compagas](https://www.compagas.com.br/)
-- [Ligga](https://liggavc.com.br/)
-- [Sercomtel](https://www.sercomtel.com.br/)
-- [Ampernet](https://site.ampernet.com.br/site/central)
+</details>
+
+<details>
+<summary>📱 <strong>Telefonia e internet</strong> · 9 marcas</summary>
+
+- [Claro](https://www.claro.com.br/mapa-de-cobertura)
+- [TIM](https://www.tim.com.br/para-voce/cobertura-e-roaming/mapa-de-cobertura)
+- [Vivo](https://vivo.com.br/para-voce/por-que-vivo/qualidade/cobertura)
+- [Sercomtel](https://www.sercomtel.com.br/) (telefonia móvel regional, além de outros serviços)
+- [Correios Celular](https://www.correioscelular.com.br/sobre-e-faq/)
+- [NuCel](https://nubank.com.br/nu/nucel)
+- [Inter Cel](https://inter.co/intercel)
+- [Ligga](https://liggavc.com.br/) (internet fixa)
+- [Ampernet](https://site.ampernet.com.br/site/central) (internet fixa)
+
+Claro, TIM e Vivo têm atuação móvel no Paraná; Sercomtel informa operação celular em Londrina, seus distritos e Tamarana. Correios Celular, NuCel e Inter Cel são ofertas móveis com cobertura nacional ou via redes parceiras, sujeita à disponibilidade local. Não se presume que todas tenham rede própria. Oi Móvel não é incluída como operadora ativa independente, pois seus acessos foram incorporados por Claro, TIM e Vivo ([Anatel](https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-estabelece-novos-valores-de-referencia-para-roaming)).
 
 </details>
 
@@ -184,10 +200,11 @@ Os arquivos de marca ainda não foram incorporados ao repositório. A identidade
 
 ## Roadmap
 
-- [x] Seleção editorial de 50 marcas.
+- [x] Seleção editorial inicial de 50 marcas.
+- [x] Expandir o catálogo com seis marcas de telefonia móvel e categoria própria de telefonia e internet.
 - [x] Catálogo JSON e identidade visual do projeto.
 - [ ] Validar CNPJs na Receita Federal, distinguindo marcas, grupos e filiais.
-- [x] Confirmar acesso direto aos sites das 50 marcas, inclusive Ligga e Cresol.
+- [x] Confirmar acesso direto aos sites das 50 marcas iniciais, inclusive Ligga e Cresol.
 - [x] Registrar as referências de marca e fontes institucionais para revisão.
 - [ ] Confirmar as permissões específicas de redistribuição com os titulares.
 - [ ] Incorporar apenas imagens com base jurídica adequada, sem alterações indevidas.
