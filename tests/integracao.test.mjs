@@ -35,3 +35,19 @@ test('catalog IDs cannot resolve inherited alias properties', () => {
   assert.equal(findTransactionBrand(catalog, 'Pagamento Empresa Demo')?.id, 'constructor');
   assert.equal(findTransactionBrand(catalog, 'Pagamento inválido'), null);
 });
+
+test('recognizes precise mobile bill and recharge descriptions', () => {
+  for (const [description,id] of [
+    ['Fatura Claro Móvel','claro'], ['Recarga TIM','tim'],
+    ['Pagamento Vivo Controle 12/2026','vivo'], ['Conta Sercomtel Celular','sercomtel'],
+    ['Recarga Correios Celular','correios-celular'], ['Mensalidade Nu Cel','nucel'],
+    ['Pagamento InterCel','inter-cel'], ['Fatura Ligga','ligga'], ['Conta Ampernet','ampernet']
+  ]) {
+    const brand = findTransactionBrand(catalog,description);
+    assert.equal(brand?.id,id,description);
+    assert.equal(approvedLogo(brand),null);
+  }
+  for (const description of ['Pagamento Nubank','Pagamento Inter','Recarga Correios','Compra de telefone','Fatura Vivo e TIM','recarga de celular']) {
+    assert.equal(findTransactionBrand(catalog,description),null,description);
+  }
+});

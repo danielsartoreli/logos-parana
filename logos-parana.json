@@ -1,8 +1,8 @@
 {
   "name": "Logos Paraná",
-  "version": "0.2.0",
-  "scope": "Seleção editorial de 50 marcas com atuação ou vínculo regional relevante para despesas cotidianas no Paraná. Não é ranking de faturamento nem lista de 50 CNPJs distintos.",
-  "note": "Catálogo referencial de marcas. Sites conferidos em 26/12/2026. Referências externas identificadas em páginas institucionais são candidatos para revisão, não uma autorização de exibição ou redistribuição. Nenhum arquivo de marca distribuído; CNPJs não validados.",
+  "version": "0.3.0",
+  "scope": "Seleção editorial de 56 marcas com atuação ou vínculo regional relevante para despesas cotidianas no Paraná. Não é ranking de faturamento nem lista de 56 CNPJs distintos.",
+  "note": "Catálogo referencial de marcas. Pesquisa original em 26/12/2026; expansão de telefonia em 28/12/2026. Referências externas são candidatas para revisão, não autorização de exibição ou redistribuição. Nenhum arquivo de marca distribuído; CNPJs não validados. A presença regional não garante cobertura em todos os endereços.",
   "brands": [
     {
       "id": "copel",
@@ -81,7 +81,7 @@
     {
       "id": "ligga",
       "name": "Ligga",
-      "category": "Serviços essenciais",
+      "category": "Telefonia e internet",
       "website": "https://liggavc.com.br/",
       "source": "https://liggavc.com.br/wp-content/uploads/2022/10/REGULAMENTO-DE-OFERTA-LIGGA-S-JULHO-INTERIOR-N-1-1.pdf",
       "website_status": "acesso_confirmado",
@@ -106,9 +106,9 @@
     {
       "id": "sercomtel",
       "name": "Sercomtel",
-      "category": "Serviços essenciais",
+      "category": "Telefonia e internet",
       "website": "https://www.sercomtel.com.br/",
-      "source": "https://www.sercomtel.com.br/",
+      "source": "https://www.sercomtel.com.br/institucional/a-sercomtel",
       "website_status": "acesso_confirmado",
       "cnpj": null,
       "brand_guide": null,
@@ -124,13 +124,13 @@
         "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
         "content_type": "image/png"
       },
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-28",
       "press_page": null
     },
     {
       "id": "ampernet",
       "name": "Ampernet",
-      "category": "Serviços essenciais",
+      "category": "Telefonia e internet",
       "website": "https://site.ampernet.com.br/site/central",
       "source": "https://site.ampernet.com.br/site/central",
       "website_status": "acesso_confirmado",
@@ -1195,6 +1195,156 @@
         "content_type": "image/png"
       },
       "checked_at": "2026-12-26",
+      "press_page": null
+    },
+    {
+      "id": "claro",
+      "name": "Claro",
+      "category": "Telefonia e internet",
+      "website": "https://www.claro.com.br/mapa-de-cobertura",
+      "source": "https://www.fazenda.pr.gov.br/Noticia/Parana-e-Claro-firmam-parceria-para-ampliar-cobertura-movel-em-areas-rurais-com-378-antenas",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://www.claro.com.br/files/104379/x/4e0cdf35df/claro.svg?sq=75",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.claro.com.br/mapa-de-cobertura",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Referência institucional candidata; permissão específica de redistribuição não confirmada."
+      },
+      "checked_at": "2026-12-28",
+      "press_page": null
+    },
+    {
+      "id": "tim",
+      "name": "TIM",
+      "category": "Telefonia e internet",
+      "website": "https://www.tim.com.br/para-voce/cobertura-e-roaming/mapa-de-cobertura",
+      "source": "https://www.parana.pr.gov.br/aen/Noticia/Acordo-inedito-do-Governo-com-operadoras-de-telefonia-movel-leva-conectividade-area",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://www.tim.com.br/themes/custom/timbrasil/logo.svg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.tim.com.br/para-voce/cobertura-e-roaming/mapa-de-cobertura",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml",
+        "permission_note": "Referência institucional candidata; permissão específica de redistribuição não confirmada."
+      },
+      "checked_at": "2026-12-28",
+      "press_page": null
+    },
+    {
+      "id": "vivo",
+      "name": "Vivo",
+      "category": "Telefonia e internet",
+      "website": "https://vivo.com.br/para-voce/por-que-vivo/qualidade/cobertura",
+      "source": "https://www.parana.pr.gov.br/aen/Noticia/Governador-recebe-presidente-da-Vivo-e-discute-ampliacao-de-conectividade-no-Parana",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://vivo.com.br/para-voce/por-que-vivo/qualidade/cobertura",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "pagina_institucional",
+        "reference_status": "pagina_oficial_identificada",
+        "content_type": null,
+        "permission_note": "Página institucional identificada; arquivo separado e permissão de redistribuição não confirmados."
+      },
+      "checked_at": "2026-12-28",
+      "press_page": null
+    },
+    {
+      "id": "correios-celular",
+      "name": "Correios Celular",
+      "category": "Telefonia e internet",
+      "website": "https://www.correioscelular.com.br/sobre-e-faq/",
+      "source": "https://saladeimprensa.correios.com.br/arquivos/5886",
+      "website_status": "pagina_institucional_identificada",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.correioscelular.com.br/sobre-e-faq/",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "pagina_institucional",
+        "reference_status": "pagina_oficial_identificada",
+        "content_type": null,
+        "permission_note": "Página institucional identificada; arquivo separado e permissão de redistribuição não confirmados."
+      },
+      "checked_at": "2026-12-28",
+      "press_page": null
+    },
+    {
+      "id": "nucel",
+      "name": "NuCel",
+      "category": "Telefonia e internet",
+      "website": "https://nubank.com.br/nu/nucel",
+      "source": "https://blog.nubank.com.br/portabilidade-celular-como-funciona/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://nubank.com.br/nu/nucel",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "pagina_institucional",
+        "reference_status": "pagina_oficial_identificada",
+        "content_type": null,
+        "permission_note": "Página institucional identificada; arquivo separado e permissão de redistribuição não confirmados."
+      },
+      "checked_at": "2026-12-28",
+      "press_page": null
+    },
+    {
+      "id": "inter-cel",
+      "name": "Inter Cel",
+      "category": "Telefonia e internet",
+      "website": "https://inter.co/intercel",
+      "source": "https://blog.inter.co/inter-cel-conquista-selo-ra1000-e-reforca-compromisso-com-a-excelencia-no-atendimento/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": null,
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://inter.co/intercel",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "pagina_institucional",
+        "reference_status": "pagina_oficial_identificada",
+        "content_type": null,
+        "permission_note": "Página institucional identificada; arquivo separado e permissão de redistribuição não confirmados."
+      },
+      "checked_at": "2026-12-28",
       "press_page": null
     }
   ]

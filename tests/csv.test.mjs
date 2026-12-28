@@ -13,6 +13,7 @@ test('exports the entire catalog in Excel-friendly UTF-8 semicolon CSV', () => {
   assert.match(rows[0], /^"id";"nome";"categoria"/);
   assert.match(csv, /"Ítalo Supermercados"/);
   assert.match(csv, /"Copel";"Serviços essenciais"/);
+  assert.match(csv, /"TIM";"Telefonia e internet"/);
   assert.match(csv, /"pendente_de_verificacao"/);
 });
 test('escapes semicolons, quotes, newlines, nulls and spreadsheet formulas', () => {
