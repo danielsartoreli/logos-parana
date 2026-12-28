@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bandeiras dos estados brasileiros e dos municípios do Paraná, fontes e arquivos para consulta.">
+  <meta name="theme-color" content="#103c2c">
+  <title>Bandeiras — Logos Paraná</title>
+  <link rel="stylesheet" href="./gallery.css">
+  <link rel="stylesheet" href="./bandeiras.css">
+  <script type="module" src="./bandeiras.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <nav class="wrap nav" aria-label="Navegação principal">
+      <a class="wordmark" href="./" aria-label="Logos Paraná, início"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Logos Paraná</a>
+      <div class="flag-nav"><a class="nav-link" href="./">Marcas</a><a class="nav-link" aria-current="page" href="./bandeiras.html">Bandeiras</a></div>
+    </nav>
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">SÍMBOLOS REGIONAIS · BRASIL E PARANÁ</p>
+        <h1>Bandeiras do Brasil.<br><span>Identidade que conecta.</span></h1>
+        <p class="intro">Explore as 27 unidades federativas e uma seleção de municípios paranaenses. Consulte as fontes, créditos e arquivos para seus projetos.</p>
+        <a class="download" href="./bandeiras-brasil.json" download>↓ Baixar catálogo JSON</a>
+      </div>
+      <aside class="flag-card"><img src="./assets/bandeira-parana.png" width="120" alt="Bandeira do Estado do Paraná"><div><strong>Paraná</strong><small>Projeto independente · Brasil</small></div><a href="https://www.casamilitar.pr.gov.br/Pagina/Bandeira-e-Hino-do-Parana">Fonte da bandeira ↗</a></aside>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="stats" aria-label="Resumo de bandeiras">
+      <div><strong id="total-uf">—</strong><span>estados e DF</span></div>
+      <div><strong id="total-municipios">—</strong><span>municípios do Paraná</span></div>
+      <div><strong id="total-svg">—</strong><span>arquivos SVG</span></div>
+    </section>
+    <section class="directory" aria-labelledby="flags-title">
+      <div class="section-heading"><div><p class="eyebrow">EXPLORAR</p><h2 id="flags-title">O catálogo de bandeiras</h2></div><p class="version" id="version">Carregando…</p></div>
+      <p class="notice">Reproduções de referência, não arquivos certificados pelos entes públicos. As fichas das imagens indicam domínio público; insígnias podem ter regras específicas de uso. Não confunda bandeiras com marcas comerciais ou identidades de governo.</p>
+      <div class="filters flag-filters" role="search">
+        <label for="search">Pesquisar<input id="search" type="search" placeholder="Ex.: Paraná, PR, Curitiba, 4106902…"></label>
+        <label for="tipo">Tipo<select id="tipo"><option value="">Todos</option><option value="uf">Estados e DF</option><option value="municipio">Municípios do PR</option></select></label>
+        <label for="formato">Formato<select id="formato"><option value="">Todos</option><option value="image/svg+xml">SVG</option><option value="image/png">PNG</option><option value="image/jpeg">JPG</option></select></label>
+        <button id="reset" type="button">Limpar</button>
+      </div>
+      <div class="results-line"><p id="results-count" role="status" aria-live="polite">Carregando…</p><a href="./bandeiras-brasil.json">Ver JSON ↗</a></div>
+      <div class="cards flag-grid" id="results" aria-label="Bandeiras encontradas"></div>
+      <p class="empty" id="empty" hidden>Nenhuma bandeira encontrada. Tente outro nome ou limpe os filtros.</p>
+      <p class="empty" id="error" role="alert" hidden>Não foi possível carregar as bandeiras. Consulte o <a href="./bandeiras-brasil.json">JSON</a> ou atualize a página.</p>
+      <noscript><p class="empty">Ative JavaScript ou consulte o <a href="./bandeiras-brasil.json">catálogo JSON</a>.</p></noscript>
+    </section>
+    <details class="legal"><summary>Fontes, créditos e uso responsável</summary><p>Códigos e nomes: IBGE. As imagens provêm de fichas individuais do Wikimedia Commons e são creditadas no JSON e nos cartões. A reprodução não constitui endosso oficial. Consulte a legislação e a referência do ente público para usos oficiais ou comerciais. Os arquivos de bandeiras são separados das marcas comerciais.</p><p><a href="./docs/bandeiras.md">Documentação e integração</a></p></details>
+  </main>
+  <footer class="wrap footer"><span>Logos Paraná · desenvolvido por <a href="https://github.com/danielsartoreli">Daniel Araya</a></span><a href="https://github.com/danielsartoreli/logos-parana/issues">Sugerir uma bandeira ↗</a></footer>
+</body>
+</html>

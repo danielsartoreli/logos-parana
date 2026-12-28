@@ -14,7 +14,9 @@
 
 **56 marcas · 45 referências diretas · 11 páginas de origem · 0 imagens de marcas distribuídas**
 
-[Consultar catálogo](#catálogo) · [Como utilizar](#como-utilizar) · [Direitos de marca](#direitos-de-marca)
+**39 bandeiras regionais · 27 UFs e 12 municípios do Paraná**
+
+[Consultar catálogo](#catálogo) · [Bandeiras](#bandeiras-do-brasil-e-do-paraná) · [Como utilizar](#como-utilizar) · [Direitos de marca](#direitos-de-marca)
 
 </div>
 
@@ -37,6 +39,17 @@ O **Logos Paraná** nasceu para facilitar a identificação de empresas e servi�
 | 🚌 Transporte e pedágio | **6** | URBS, Viação Garcia, EPR Litoral Pioneiro |
 | 🍔 Alimentação | **3** | Madero, Jeronimo Burger, Baggio Pizzeria |
 | 💳 Finanças e cooperativas | **4** | Cresol, Sisprime do Brasil, Banco Bari |
+
+## Bandeiras do Brasil e do Paraná
+
+Um catálogo independente das marcas comerciais para consultar símbolos regionais, com **27 UFs (26 estados e Distrito Federal) e 12 municípios do Paraná**, em arquivos SVG, PNG e JPG.
+
+- [Catálogo JSON](bandeiras-brasil.json) com códigos IBGE, referências institucionais, origem, autoria e condição de direitos de cada imagem.
+- [Galeria de bandeiras](https://danielsartoreli.github.io/logos-parana/bandeiras.html).
+- [Documentação e exemplos de integração](docs/bandeiras.md).
+- [Arquivos de bandeiras](assets/bandeiras).
+
+As imagens são reproduções de referência cujas fichas no Wikimedia Commons indicam domínio público. Consulte as regras específicas de uso de insígnias, créditos e as fontes oficiais; não é certificação ou endosso governamental. O catálogo de logotipos comerciais continua separado, com sua própria política de redistribuição.
 
 ## Como utilizar
 
