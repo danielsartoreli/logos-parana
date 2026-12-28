@@ -6,10 +6,11 @@
   <meta name="description" content="Explore marcas presentes no Paraná, consulte fontes oficiais e acompanhe a disponibilidade de logotipos.">
   <meta name="theme-color" content="#103c2c">
   <title>Logos Paraná — catálogo de marcas</title>
-  <link rel="stylesheet" href="./gallery.css?v=20261228-4">
+  <link rel="stylesheet" href="./gallery.css?v=20261228-5">
   <link rel="stylesheet" href="./csv.css">
   <script type="module" src="./gallery.js?v=20261228-2"></script>
   <script type="module" src="./csv-download.js"></script>
+  <script type="module" src="./analytics-page.mjs?v=1"></script>
 </head>
 <body>
   <header class="hero">
@@ -38,6 +39,10 @@
     </div>
   </header>
   <main class="wrap">
+    <aside class="analytics-notice" aria-label="Privacidade das estatísticas">
+      <label for="analytics-consent"><input type="checkbox" id="analytics-consent" disabled> Permitir estatísticas de visita</label>
+      <small>Opcional: o Umami gera métricas de acesso e localização aproximada a partir da conexão, sem cookies de rastreamento, pesquisas ou identificação informada. Você pode desativar aqui. <a href="https://umami.is/privacy-faq" target="_blank" rel="noopener noreferrer">Privacidade do provedor</a>.</small>
+    </aside>
     <section class="stats" aria-label="Resumo do catálogo">
       <div><strong id="total">—</strong><span>marcas catalogadas</span></div>
       <div><strong id="category-total">—</strong><span>categorias</span></div>

@@ -222,6 +222,10 @@ As cinco redes têm presença regional confirmada por páginas institucionais da
 
 Projeto independente, sem vínculo, endosso ou patrocínio das instituições listadas. Marcas pertencem aos respectivos titulares. Este repositório não concede direito de uso das marcas ou redistribuição de seus logotipos. Contribuições que adicionarem imagens devem indicar a origem e a comprovação da permissão de redistribuição. Consulte a [Lei nº 9.279/1996](https://www.planalto.gov.br/ccivil_03/leis/l9279.htm) e a [Lei nº 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm).
 
+## Estatísticas de acesso e privacidade
+
+As estatísticas da página pública são opcionais: a caixa **Permitir estatísticas de visita** vem desmarcada na primeira visita e pode ser desmarcada a qualquer momento. A preferência é salva localmente no navegador; Do Not Track e Global Privacy Control são respeitados. Com autorização, o navegador envia um único registro de visualização ao Umami Cloud (domínio e caminho público fixos, título da página, identificador público do site). O serviço estima localização a partir do IP da conexão e processa o agente de usuário; não enviamos pesquisas, parâmetros da URL, fragmentos, referências, dados de formulários, credenciais ou identificadores de pessoas. O painel de métricas é privado. O plano Hobby retém os dados por até seis meses; consulte a [política e informações de privacidade do Umami](https://umami.is/privacy-faq).
+
 ## Contribua
 
 Conhece uma marca relevante que ainda não está na lista? Abra uma issue com nome, categoria, site e fonte verificável. Sugestões são bem-vindas!
