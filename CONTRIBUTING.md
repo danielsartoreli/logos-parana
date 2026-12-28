@@ -15,7 +15,7 @@ Antes de abrir uma nova issue, consulte as existentes para evitar duplicidade.
 1. Faça um fork e crie uma branch descritiva.
 2. Edite `logos-parana.json` seguindo os campos explicados em [DATA.md](DATA.md). Preserve IDs existentes. Use valores nulos para informações não confirmadas.
 3. Registre a origem e a data de conferência. Mantenha a categoria coerente; novas categorias precisam de justificativa.
-4. Não adicione arquivos de terceiros nem defina redistribuição como autorizada sem evidência específica verificável. Não incorpore imagens remotas na galeria.
+4. Não adicione arquivos de terceiros nem defina redistribuição como autorizada sem evidência específica verificável. Apenas referências visuais HTTPS conferidas e registradas em `visual-references.json` podem ser consultadas por opção explícita do visitante; não inclua fontes com restrição de uso identificada nem copie arquivos para o repositório.
 5. Execute os testes da seção abaixo. Abra um pull request com uma descrição objetiva da melhoria.
 
 ## Testar a galeria localmente

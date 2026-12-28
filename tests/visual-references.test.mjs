@@ -1,0 +1,20 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { visualReference } from '../visual-references.js';
+import { isAvailable } from '../catalog.js';
+const {brands} = JSON.parse(await readFile(new URL('../logos-parana.json', import.meta.url)));
+const {previews} = JSON.parse(await readFile(new URL('../visual-references.json', import.meta.url)));
+test('every visual reference is tied to a known catalog brand and never implies file availability', ()=>{
+  const ids = brands.filter(b=>visualReference(b,previews)).map(b=>b.id);
+  assert.equal(ids.length,Object.keys(previews).length);
+  assert.ok(ids.length>=40);
+  for(const id of ['copel','sanepar','claro','tim']) assert.ok(ids.includes(id));
+  for(const id of ['ligga','tozetto','compagas']) assert.ok(!ids.includes(id));
+  assert.ok(brands.every(b=>!isAvailable(b)));
+});
+test('rejects references with unrelated URLs, invalid schemes, credentials and backgrounds', ()=>{
+  const b=brands.find(b=>b.id==='copel'); const ref=previews.copel;
+  for (const change of [{url:'http://example.com/logo.png'},{url:'javascript:alert(1)'},{url:'https://example.com/logo.png'},{source:'https://example.com'},{url:'https://user:pass@example.com/logo.svg'},{background:'bad'}])
+    assert.equal(visualReference(b,{copel:{...ref,...change}}),null);
+});

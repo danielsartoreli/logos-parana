@@ -39,7 +39,7 @@
     <section class="stats" aria-label="Resumo do catálogo">
       <div><strong id="total">—</strong><span>marcas catalogadas</span></div>
       <div><strong id="category-total">—</strong><span>categorias</span></div>
-      <div><strong id="approved-total">—</strong><span>logotipos disponíveis</span></div>
+      <div><strong id="approved-total">—</strong><span>arquivos autorizados</span></div>
     </section>
     <section class="reference-summary" aria-label="Referências externas encontradas">
       <p><strong id="direct-total">—</strong> <span>referências diretas</span></p>
@@ -51,7 +51,10 @@
         <div><p class="eyebrow">EXPLORAR</p><h2 id="directory-title">O catálogo</h2></div>
         <p id="version" class="version">Carregando…</p>
       </div>
-      <p class="notice">As iniciais são marcadores neutros, não logotipos oficiais. Imagens só aparecem quando a redistribuição está documentada. Links e fontes não concedem permissão de uso.</p>
+      <div class="preview-control">
+        <div><strong>Referências visuais</strong><p><span id="preview-total">—</span> imagens de origem conferidas. Ative para consultar as imagens diretamente nos sites de origem, sem copiá-las para este projeto. Os sites externos receberão requisições do seu navegador; a disponibilidade pode variar. Não são arquivos liberados para reutilização.</p></div>
+        <label class="preview-switch"><input id="preview-toggle" type="checkbox" disabled> Exibir logotipos de referência</label>
+      </div>
       <div class="filters" role="search">
         <label for="search">Pesquisar marca<input type="search" id="search" placeholder="Ex.: Copel, mercado, CNPJ…"></label>
         <label for="category">Categoria<select id="category"><option value="">Todas as categorias</option></select></label>

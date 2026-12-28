@@ -8,3 +8,16 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 
 .reference-summary{display:flex;flex-wrap:wrap;gap:9px 24px;align-items:baseline;padding:18px 4px 0;color:var(--muted)}.reference-summary p{margin:0;font-size:.87rem}.reference-summary strong{font-size:1.4rem;color:var(--green)}.reference-summary small{font-size:.77rem}.reference-tag{margin:0;color:#286246;font-size:.78rem;font-weight:700}.permission-note{margin:0;font-size:.78rem;color:var(--muted);line-height:1.45}.card-links a{white-space:normal;overflow-wrap:anywhere}
+
+/* Keep the authentic proportions and allow white versions to be legible without recoloring. */
+.preview-control{display:flex;gap:18px;align-items:center;justify-content:space-between;margin:16px 0 22px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.preview-control strong{font-size:1rem}.preview-control p{font-size:.82rem;color:var(--muted);margin:4px 0 0;max-width:740px}
+.preview-switch{flex:none;display:flex;gap:9px;align-items:center;font-size:.86rem;font-weight:750;color:var(--green);cursor:pointer}
+.preview-switch input{width:20px;height:20px;accent-color:var(--green-bright)}
+.card-top{display:grid;grid-template-columns:minmax(0,1fr);gap:11px}
+.card-logo{width:100%;height:100px;flex:none;background:#fff;border-radius:8px;letter-spacing:normal}
+.card-logo img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;padding:14px 22px;background:transparent}
+.card-logo.dark-logo{background:#283c35}
+.card-logo.placeholder{color:#73877d;background:#f3f6f3;display:flex;flex-direction:column;justify-content:center;gap:3px;font-weight:550}
+.placeholder-icon{font-size:1.7rem;line-height:1}.placeholder-label{font-size:.76rem}
+@media(max-width:590px){.preview-control{align-items:flex-start;flex-direction:column;gap:10px}.card-logo{height:112px}}

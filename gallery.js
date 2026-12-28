@@ -1,4 +1,6 @@
-import { categoriesOf, filterBrands, initials, isAvailable, localLogo, parseCatalog, safeExternalUrl, referenceType, referenceStats } from './catalog.js';
+import { categoriesOf, filterBrands, isAvailable, localLogo, parseCatalog, safeExternalUrl, referenceType, referenceStats } from './catalog.js';
+
+import { visualReference } from './visual-references.js';
 
 const byId = (id) => document.getElementById(id);
 const results = byId('results');
@@ -7,6 +9,9 @@ const category = byId('category');
 const status = byId('status');
 const reference = byId('reference');
 let brands = [];
+let previews = {};
+let showPreviews = false;
+const previewToggle = byId('preview-toggle');
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -28,26 +33,33 @@ function createCard(brand) {
   const upper = element('div','card-top');
   const logo = element('div','card-logo');
   const file = localLogo(brand.logo);
-  if (file) {
+  const external = visualReference(brand, previews);
+  const preview = !file && showPreviews && external;
+  function fallback(message) {
+    logo.className = 'card-logo placeholder';
+    logo.replaceChildren(element('span','placeholder-icon','◇'),element('span','placeholder-label',message));
+  }
+  if (file || preview) {
     const img = document.createElement('img');
-    img.src = './' + file;
-    img.alt = 'Logotipo de ' + brand.name;
+    img.alt = 'Logotipo de ' + brand.name + (preview ? ' (referência externa)' : '');
     img.loading = 'lazy';
+    img.decoding = 'async';
+    img.referrerPolicy = 'no-referrer';
+    logo.classList.add('visual-logo');
+    if (preview && external.background === 'dark') logo.classList.add('dark-logo');
     img.addEventListener('error', () => {
-      logo.textContent = initials(brand.name);
-      logo.setAttribute('aria-label','Marcador neutro para ' + brand.name);
-      badge.className = 'status';
-      badge.textContent = 'Arquivo não encontrado';
+      fallback('Imagem indisponível');
     }, { once: true });
+    img.src = file ? './' + file : external.url;
     logo.append(img);
   } else {
-    logo.textContent = initials(brand.name);
-    logo.setAttribute('aria-hidden','true');
+    fallback(external ? 'Prévia externa' : 'Sem prévia');
   }
   const heading = element('div');
   heading.append(element('h3','',brand.name),element('p','card-category',brand.category));
   upper.append(logo,heading);
   const badgeText = file ? 'Logotipo disponível' :
+    preview ? 'Referência visual · sem licença confirmada' :
     brand.logo?.redistribution === 'pendente_de_verificacao' ? 'Redistribuição pendente' : 'Logotipo não disponibilizado';
   const badge = element('span', file ? 'status available' : 'status', badgeText);
   const type = referenceType(brand.logo);
@@ -62,7 +74,7 @@ function createCard(brand) {
   appendLink(links,'Site oficial',brand.website);
   appendLink(links,'Fonte',brand.source);
   appendLink(links,'Manual da marca',brand.brand_guide);
-  if (type === 'direct') appendLink(links,'Imagem candidata',brand.logo.url);
+  if (type === 'direct') appendLink(links,'Abrir imagem na fonte',brand.logo.url);
   if (type === 'page') appendLink(links,'Página de origem',brand.logo.source);
   appendLink(links,'Imprensa',brand.press_page);
   if (type !== 'page' && brand.logo?.source && brand.logo.source !== brand.source) appendLink(links,'Origem da imagem',brand.logo.source);
@@ -82,6 +94,14 @@ async function init() {
     if (!response.ok) throw new Error('Falha HTTP');
     const data = await response.json();
     brands = parseCatalog(data);
+    try {
+      const visual = await fetch('./visual-references.json', { cache:'no-cache' });
+      if (visual.ok) previews = (await visual.json()).previews ?? {};
+    } catch { /* visual references are optional */ }
+    byId('preview-total').textContent = brands.filter(brand => visualReference(brand,previews)).length;
+    previewToggle.disabled = !brands.some(brand => visualReference(brand,previews));
+    try { showPreviews = !previewToggle.disabled && sessionStorage.getItem('logos-parana-preview') === '1'; } catch {}
+    previewToggle.checked = showPreviews;
     const categories = categoriesOf(brands);
     for (const name of categories) {
       const option = element('option','',name);
@@ -103,6 +123,11 @@ async function init() {
     search.disabled = category.disabled = status.disabled = reference.disabled = byId('reset').disabled = true;
   }
 }
+previewToggle.addEventListener('change', () => {
+  showPreviews = previewToggle.checked;
+  try { sessionStorage.setItem('logos-parana-preview', showPreviews ? '1' : '0'); } catch {}
+  render();
+});
 search.addEventListener('input', render);
 category.addEventListener('change', render);
 status.addEventListener('change', render);

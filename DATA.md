@@ -4,7 +4,7 @@ Versão **0.3.0** do catálogo: 56 marcas, 9 categorias, 45 referências diretas
 
 A categoria **Telefonia e internet** reúne operadoras móveis e internet fixa. Ligga, Sercomtel e Ampernet foram transferidas de Serviços essenciais sem alteração de IDs. Consumidores que filtram pela categoria antiga devem considerar a nova categoria. Consulte os links de origem de cada registro para evidência de atuação local, e os mapas oficiais para cobertura em um endereço específico.
 
-**Nenhum arquivo de marca de terceiros está incluído.** A presença de uma imagem no site, ainda que oficial, não comprova direito de republicação; as referências diretas não constituem garantia de disponibilidade, autenticidade visual ou licença. Não use `logo.url` como imagem por padrão e não trate a fonte como autorização. CNPJs permanecem nulos até confirmação.
+**Nenhum arquivo de marca de terceiros está incluído.** A presença de uma imagem no site, ainda que oficial, não comprova direito de republicação; as referências diretas não constituem garantia de disponibilidade, autenticidade visual ou licença. A galeria oferece consulta visual opcional e separada em `visual-references.json`, com fontes HTTPS previamente conferidas, sem alterar `logo.local_path` ou o estado de redistribuição. Não use `logo.url` como imagem por padrão e não trate a fonte como autorização. CNPJs permanecem nulos até confirmação.
 
 ## Campos
 
