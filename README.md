@@ -83,7 +83,7 @@ A pesquisa original foi realizada em 26/12/2026; a expansão de telefonia foi co
 | Copel | [Identidade visual oficial](https://www.copel.com/site/institucional/identidade-visual/) | Pendente de confirmação da redistribuição |
 | Sanepar | [Manual da marca oficial](https://www.sanepar.com.br/manual-de-marca-sanepar) | Pendente de confirmação da redistribuição |
 
-Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
+A galeria oferece uma opção **Exibir logotipos de referência** para consultar 42 imagens externas conferidas visualmente em 28/12/2026. O navegador consulta a fonte original somente quando a opção é ativada; a imagem pode deixar de responder. O modo não altera o estado de redistribuição, não incorpora os arquivos nem autoriza sua reutilização. As marcas sem prévia exibem um marcador neutro sem iniciais. Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
 
 ## Catálogo
 

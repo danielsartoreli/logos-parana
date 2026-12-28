@@ -1,0 +1,257 @@
+{
+  "note": "Referências visuais externas conferidas para consulta opcional; não são autorizações de redistribuição, cópias locais ou liberação comercial.",
+  "previews": {
+    "copel": {
+      "url": "https://www.copel.com/site/wp-content/uploads/2021/12/logo-copel-branco.png",
+      "source": "https://www.copel.com/site/",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "sanepar": {
+      "url": "https://www.sanepar.com.br/sites/default/files/header/logo.png",
+      "source": "https://www.sanepar.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "sercomtel": {
+      "url": "https://www.sercomtel.com.br/site/views/_assets/images/logo.png",
+      "source": "https://www.sercomtel.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "ampernet": {
+      "url": "https://site.ampernet.com.br/site/dev/img/logo/logo.png",
+      "source": "https://site.ampernet.com.br/site/central",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "super-muffato": {
+      "url": "https://muffatosupermercados.vtexassets.com/assets/vtex/assets-builder/muffatosupermercados.store-theme/0.0.211/images/header/logo-desktop___09b79027faa6a7802dfbbbdc27227c8e.svg",
+      "source": "https://www.supermuffato.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "max-atacadista": {
+      "url": "https://www.maxatacadista.com.br/assets/svg/logo-muffato-max-atacadista.svg",
+      "source": "https://www.maxatacadista.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "condor": {
+      "url": "https://edge.osuper.com.br/xnhU_BDtlmvHdaCo-VODuSiUNHo=/600x0/smart/https://osuper-ecommerce-condor.s3.sa-east-1.amazonaws.com/0128b0a3-logoredecondor.png",
+      "source": "https://www.condor.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "festval": {
+      "url": "https://superfestval.com.br/img/logo-curitiba.svg",
+      "source": "https://www.superfestval.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "jacomar": {
+      "url": "https://www.jacomar.com.br/imagens/header/logo.png",
+      "source": "https://www.jacomar.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "amigao-supermercados": {
+      "url": "https://amigao.vtexassets.com/assets/vtex.file-manager-graphql/images/34287470-f3ca-4038-91bd-7ceb844ddbc3___0abea6b1ee2a173047fb785f5508ff38.png",
+      "source": "https://www.amigao.com/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "rio-verde-supermercados": {
+      "url": "https://www.rederioverde.com.br/assets/logo-rio-verde.png",
+      "source": "https://www.rederioverde.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "agricer": {
+      "url": "https://static.wixstatic.com/media/c4bee6_ae025e813f0b42f5bb60a9faac78c272~mv2.png/v1/fill/w_129,h_92,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Agricer%20Supermercados%202.png",
+      "source": "https://www.agricer.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "italo-supermercados": {
+      "url": "https://cdn-media.big2be.com/media/italo/visual-identity/1792026729676_d37fda6d13f5d07e.png",
+      "source": "https://loja.superitalo.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "nissei": {
+      "url": "https://www.farmaciasnissei.com.br/media/logo/logo-nissei.webp",
+      "source": "https://www.farmaciasnissei.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "morifarma": {
+      "url": "https://io.convertiez.com.br/s/morifarma/img/logo.png",
+      "source": "https://www.morifarma.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "callfarma": {
+      "url": "https://www.callfarma.com.br/_next/image?url=%2Fcallfarma%2Flogo-2024.png&w=640&q=75",
+      "source": "https://www.callfarma.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "farmacias-vale-verde": {
+      "url": "https://cdn.bitrix24.com.br/b28796491/landing/354/354f979c13d42fdc17a484b5df3e13e6/valeverde_1x.png",
+      "source": "https://farmaciasvaleverde.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "farmacias-unipreco": {
+      "url": "https://io.convertiez.com.br/s/farmaciasunipreco/img/logo.svg?1cd2113e51e3",
+      "source": "https://www.farmaciasunipreco.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "parana-clinicas": {
+      "url": "https://www.paranaclinicas.com.br/wp-content/uploads/2017/07/logo.png",
+      "source": "https://www.paranaclinicas.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "frischmann-aisengart": {
+      "url": "https://assets-sites.dasa.com.br/strapilabfa/labfa_logo_svg_019067fbb0/labfa_logo_svg_019067fbb0.svg",
+      "source": "https://labfa.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "hospital-pequeno-principe": {
+      "url": "https://pequenoprincipe.org.br/wp-content/themes/hpp/assets/images/logo_100.png",
+      "source": "https://pequenoprincipe.org.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "hospital-sao-marcelino-champagnat": {
+      "url": "https://hospitalmarcelino.com.br/wp-content/uploads/2022/01/logo_horiz_color-1024x343.png",
+      "source": "https://hospitalmarcelino.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "hospital-santa-cruz": {
+      "url": "https://wp.rededorsaoluiz.com.br/wp-content/uploads/sites/73/2025/01/Logo-Santa-Cruz-2024.svg",
+      "source": "https://www.rededorsaoluiz.com.br/hospital/santa-cruz/o-hospital/sobre/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "o-boticario": {
+      "url": "https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/47/logo.svg",
+      "source": "https://www.boticario.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "eudora": {
+      "url": "https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/46/logo.svg",
+      "source": "https://www.eudora.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "quem-disse-berenice": {
+      "url": "https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/45/logo.svg",
+      "source": "https://www.quemdisseberenice.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "gazin": {
+      "url": "https://ecommerce30032022.blob.core.windows.net/e-commerce/midias/imagens/2024/05/2c05fbca-55c3-419c-9d01-f5c07cc7da38.png",
+      "source": "https://www.gazin.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "lojas-mm": {
+      "url": "https://lojamm.vtexassets.com/assets/vtex/assets-builder/lojamm.store-theme/10.5.83/icons/header-new-logo___cc29607809fee0d2fdc9fdae175d7b1d.svg",
+      "source": "https://www.lojasmm.com/portateis/d",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "daju": {
+      "url": "https://daju.fbitsstatic.net/sf/img/daju-logo-roxo.png?theme=main&v=202612221702&w=",
+      "source": "https://www.daju.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "nichele": {
+      "url": "https://tfbmsm.vtexassets.com/assets/vtex.file-manager-graphql/images/ed660b3f-db5c-49f4-87c8-084e20c2e6fd___0a59445b2b28ac6c3d1c035814c95350.svg",
+      "source": "https://www.nichele.com.br/institucional/sobre",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "madeiramadeira": {
+      "url": "https://www.datocms-assets.com/29255/1678284879-madeiramadeira.svg",
+      "source": "https://www.madeiramadeira.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "viacao-garcia": {
+      "url": "https://gbs-strapi.s3.us-east-1.amazonaws.com/LOGO_VG_f6bc6c2ad2.svg",
+      "source": "https://www.viacaogarcia.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "epr-litoral-pioneiro": {
+      "url": "https://eprlpioneiro.com.br/wp-content/uploads/2025/07/eprlitoral-logo1.png",
+      "source": "https://eprlpioneiro.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "princesa-dos-campos": {
+      "url": "https://gbs-strapi.s3.us-east-1.amazonaws.com/logo_princesa_dos_campos_32a76c23ff.svg",
+      "source": "https://www.princesadoscampos.com.br/passagem-de-onibus",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "viacao-graciosa": {
+      "url": "https://irp.cdn-website.com/3147a3f3/dms3rep/multi/opt/graciosa-logo-verde-384h.png",
+      "source": "https://www.viacaograciosa.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "expresso-nordeste": {
+      "url": "https://www.expnordeste.com.br/img/logo.png",
+      "source": "https://www.expnordeste.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "cresol": {
+      "url": "https://cresol.com.br/wp-content/uploads/2022/04/Logo-horizontal-branco.svg",
+      "source": "https://cresol.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "sisprime-do-brasil": {
+      "url": "https://www.sisprimedobrasil.com.br/wp-content/themes/skeleton/images/logo.svg",
+      "source": "https://www.sisprimedobrasil.com.br/a-sisprime/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "banco-bari": {
+      "url": "https://bancobari.com.br/logo-banco-bari.png",
+      "source": "https://bancobari.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "uniprime": {
+      "url": "https://uniprime.com.br/themes/oficial/images/logo-uniprime-white.png",
+      "source": "https://www.uniprime.com.br/",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "claro": {
+      "url": "https://www.claro.com.br/files/104379/x/4e0cdf35df/claro.svg?sq=75",
+      "source": "https://www.claro.com.br/mapa-de-cobertura",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    },
+    "tim": {
+      "url": "https://www.tim.com.br/themes/custom/timbrasil/logo.svg",
+      "source": "https://www.tim.com.br/para-voce/cobertura-e-roaming/mapa-de-cobertura",
+      "checked_at": "2026-12-28",
+      "background": "dark"
+    }
+  }
+}
