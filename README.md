@@ -30,15 +30,15 @@ O **Logos Paraná** nasceu para facilitar a identificação de empresas e servi�
 
 | Categoria | Marcas | Exemplos |
 |:---|---:|:---|
-| 🔌 Serviços essenciais | **3** | Copel, Sanepar, Compagas |
-| 📱 Telefonia e internet | **9** | Claro, TIM, Vivo, Sercomtel, Ligga |
-| 🛒 Mercados e atacarejo | **10** | Super Muffato, Max Atacadista, Condor |
-| 💊 Farmácias | **5** | Nissei, Morifarma, CallFarma |
-| 🩺 Saúde | **7** | Unimed Curitiba, Nossa Saúde, Paraná Clínicas |
-| 🏠 Comércio, beleza e casa | **9** | O Boticário, Eudora, Quem disse, Berenice? |
-| 🚌 Transporte e pedágio | **6** | URBS, Viação Garcia, EPR Litoral Pioneiro |
-| 🍔 Alimentação | **8** | Madero, McDonald’s, Burger King, Subway, KFC |
-| 💳 Finanças e cooperativas | **4** | Cresol, Sisprime do Brasil, Banco Bari |
+| <img src="assets/icons/servicos-essenciais.svg" width="20" height="20" alt="" /> Serviços essenciais | **3** | Copel, Sanepar, Compagas |
+| <img src="assets/icons/telefonia-internet.svg" width="20" height="20" alt="" /> Telefonia e internet | **9** | Claro, TIM, Vivo, Sercomtel, Ligga |
+| <img src="assets/icons/mercados-atacarejo.svg" width="20" height="20" alt="" /> Mercados e atacarejo | **10** | Super Muffato, Max Atacadista, Condor |
+| <img src="assets/icons/farmacias.svg" width="20" height="20" alt="" /> Farmácias | **5** | Nissei, Morifarma, CallFarma |
+| <img src="assets/icons/saude.svg" width="20" height="20" alt="" /> Saúde | **7** | Unimed Curitiba, Nossa Saúde, Paraná Clínicas |
+| <img src="assets/icons/comercio-beleza-casa.svg" width="20" height="20" alt="" /> Comércio, beleza e casa | **9** | O Boticário, Eudora, Quem disse, Berenice? |
+| <img src="assets/icons/transporte-pedagio.svg" width="20" height="20" alt="" /> Transporte e pedágio | **6** | URBS, Viação Garcia, EPR Litoral Pioneiro |
+| <img src="assets/icons/alimentacao.svg" width="20" height="20" alt="" /> Alimentação | **8** | Madero, McDonald’s, Burger King, Subway, KFC |
+| <img src="assets/icons/financas-cooperativas.svg" width="20" height="20" alt="" /> Finanças e cooperativas | **4** | Cresol, Sisprime do Brasil, Banco Bari |
 
 ## Bandeiras do Brasil e do Paraná
 
@@ -88,7 +88,7 @@ A galeria oferece uma opção **Exibir logotipos de referência** para consultar
 ## Catálogo
 
 <details>
-<summary>🔌 <strong>Serviços essenciais</strong> · 3 marcas</summary>
+<summary><img src="assets/icons/servicos-essenciais.svg" width="20" height="20" alt="" /> <strong>Serviços essenciais</strong> · 3 marcas</summary>
 
 - [Copel](https://www.copel.com/site/)
 - [Sanepar](https://www.sanepar.com.br/)
@@ -96,7 +96,7 @@ A galeria oferece uma opção **Exibir logotipos de referência** para consultar
 </details>
 
 <details>
-<summary>📱 <strong>Telefonia e internet</strong> · 9 marcas</summary>
+<summary><img src="assets/icons/telefonia-internet.svg" width="20" height="20" alt="" /> <strong>Telefonia e internet</strong> · 9 marcas</summary>
 
 - [Claro](https://www.claro.com.br/mapa-de-cobertura)
 - [TIM](https://www.tim.com.br/para-voce/cobertura-e-roaming/mapa-de-cobertura)
@@ -113,7 +113,7 @@ Claro, TIM e Vivo têm atuação móvel no Paraná; Sercomtel informa operação
 </details>
 
 <details>
-<summary>🛒 <strong>Mercados e atacarejo</strong> · 10 marcas</summary>
+<summary><img src="assets/icons/mercados-atacarejo.svg" width="20" height="20" alt="" /> <strong>Mercados e atacarejo</strong> · 10 marcas</summary>
 
 - [Super Muffato](https://www.supermuffato.com.br/)
 - [Max Atacadista](https://www.maxatacadista.com.br/)
@@ -129,7 +129,7 @@ Claro, TIM e Vivo têm atuação móvel no Paraná; Sercomtel informa operação
 </details>
 
 <details>
-<summary>💊 <strong>Farmácias</strong> · 5 marcas</summary>
+<summary><img src="assets/icons/farmacias.svg" width="20" height="20" alt="" /> <strong>Farmácias</strong> · 5 marcas</summary>
 
 - [Nissei](https://www.farmaciasnissei.com.br/)
 - [Morifarma](https://www.morifarma.com.br/)
@@ -140,7 +140,7 @@ Claro, TIM e Vivo têm atuação móvel no Paraná; Sercomtel informa operação
 </details>
 
 <details>
-<summary>🩺 <strong>Saúde</strong> · 7 marcas</summary>
+<summary><img src="assets/icons/saude.svg" width="20" height="20" alt="" /> <strong>Saúde</strong> · 7 marcas</summary>
 
 - [Unimed Curitiba](https://www.unimedcuritiba.com.br/unimed-curitiba)
 - [Nossa Saúde](https://www.nossasaude.com.br/)
@@ -153,7 +153,7 @@ Claro, TIM e Vivo têm atuação móvel no Paraná; Sercomtel informa operação
 </details>
 
 <details>
-<summary>🏠 <strong>Comércio, beleza e casa</strong> · 9 marcas</summary>
+<summary><img src="assets/icons/comercio-beleza-casa.svg" width="20" height="20" alt="" /> <strong>Comércio, beleza e casa</strong> · 9 marcas</summary>
 
 - [O Boticário](https://www.boticario.com.br/)
 - [Eudora](https://www.eudora.com.br/)
@@ -168,7 +168,7 @@ Claro, TIM e Vivo têm atuação móvel no Paraná; Sercomtel informa operação
 </details>
 
 <details>
-<summary>🚌 <strong>Transporte e pedágio</strong> · 6 marcas</summary>
+<summary><img src="assets/icons/transporte-pedagio.svg" width="20" height="20" alt="" /> <strong>Transporte e pedágio</strong> · 6 marcas</summary>
 
 - [URBS](https://www.urbs.curitiba.pr.gov.br/portal/)
 - [Viação Garcia](https://www.viacaogarcia.com.br/)
@@ -180,7 +180,7 @@ Claro, TIM e Vivo têm atuação móvel no Paraná; Sercomtel informa operação
 </details>
 
 <details>
-<summary>🍔 <strong>Alimentação</strong> · 8 marcas</summary>
+<summary><img src="assets/icons/alimentacao.svg" width="20" height="20" alt="" /> <strong>Alimentação</strong> · 8 marcas</summary>
 
 - [Madero](https://www.restaurantemadero.com.br/pt)
 - [Jeronimo Burger](https://www.jeronimoburger.com.br/home)
@@ -196,7 +196,7 @@ As cinco redes têm presença regional confirmada por páginas institucionais da
 </details>
 
 <details>
-<summary>💳 <strong>Finanças e cooperativas</strong> · 4 marcas</summary>
+<summary><img src="assets/icons/financas-cooperativas.svg" width="20" height="20" alt="" /> <strong>Finanças e cooperativas</strong> · 4 marcas</summary>
 
 - [Cresol](https://cresol.com.br/)
 - [Sisprime do Brasil](https://www.sisprimedobrasil.com.br/a-sisprime/)
