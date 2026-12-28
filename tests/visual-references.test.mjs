@@ -18,3 +18,13 @@ test('rejects references with unrelated URLs, invalid schemes, credentials and b
   for (const change of [{url:'http://example.com/logo.png'},{url:'javascript:alert(1)'},{url:'https://example.com/logo.png'},{source:'https://example.com'},{url:'https://user:pass@example.com/logo.svg'},{background:'bad'}])
     assert.equal(visualReference(b,{copel:{...ref,...change}}),null);
 });
+
+test('five food chains and recovered existing references are tied to identifiable images', ()=>{
+  for(const id of ['mcdonalds','burger-king','subway','kfc','pizza-hut','madero','jeronimo-burger','vivo','urbs']){
+    const b=brands.find(b=>b.id===id);
+    assert.ok(b,id);
+    assert.ok(visualReference(b,previews),id);
+    assert.equal(isAvailable(b),false,id);
+  }
+  assert.equal(brands.filter(b=>b.category==='Alimentação').length,8);
+});

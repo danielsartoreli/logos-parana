@@ -28,7 +28,7 @@ test('reference filters combine with other filters', () => {
 });
 
 test('mobile brand references never imply logo availability', () => {
-  for (const [id,type] of [['claro','direct'],['tim','direct'],['vivo','page'],['correios-celular','page'],['nucel','page'],['inter-cel','page']]) {
+  for (const [id,type] of [['claro','direct'],['tim','direct'],['vivo','direct'],['correios-celular','page'],['nucel','page'],['inter-cel','page']]) {
     const b = brands.find(b => b.id === id);
     assert.ok(b, id);
     assert.equal(referenceType(b.logo),type,id);

@@ -51,3 +51,10 @@ test('recognizes precise mobile bill and recharge descriptions', () => {
     assert.equal(findTransactionBrand(catalog,description),null,description);
   }
 });
+
+test('recognizes explicitly identified food purchases without guessing generic abbreviations',()=>{
+  for (const [description,id] of [["Compra McDonald's",'mcdonalds'],['Compra Burger King','burger-king'],['PIX Subway','subway'],['Pagamento KFC','kfc'],['Compra Pizza Hut','pizza-hut']]){
+    assert.equal(findTransactionBrand(catalog,description)?.id,id);
+  }
+  assert.equal(findTransactionBrand(catalog,'Pagamento BK'),null);
+});

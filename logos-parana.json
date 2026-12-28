@@ -1,8 +1,8 @@
 {
   "name": "Logos Paraná",
-  "version": "0.3.0",
-  "scope": "Seleção editorial de 56 marcas com atuação ou vínculo regional relevante para despesas cotidianas no Paraná. Não é ranking de faturamento nem lista de 56 CNPJs distintos.",
-  "note": "Catálogo referencial de marcas. Pesquisa original em 26/12/2026; expansão de telefonia em 28/12/2026. Referências externas são candidatas para revisão, não autorização de exibição ou redistribuição. Nenhum arquivo de marca distribuído; CNPJs não validados. A presença regional não garante cobertura em todos os endereços.",
+  "version": "0.4.0",
+  "scope": "Seleção editorial de 61 marcas com atuação ou vínculo regional relevante para despesas cotidianas no Paraná. Não é ranking de faturamento nem lista de 61 CNPJs distintos.",
+  "note": "Catálogo referencial de marcas. Pesquisa original em 26/12/2026; expansões de telefonia e alimentação em 28/12/2026. Referências externas são candidatas para revisão, não autorização de redistribuição ou reutilização. Nenhum arquivo de marca distribuído; CNPJs não validados. A presença regional não garante cobertura em todos os endereços.",
   "brands": [
     {
       "id": "copel",
@@ -896,17 +896,19 @@
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://www.urbs.curitiba.pr.gov.br/portal/wp-content/uploads/2024/03/logo-urbs-cinza.svg",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
         "rights_holder": "respectivo titular da marca",
         "source": "https://www.urbs.curitiba.pr.gov.br/portal/",
-        "checked_at": "2026-12-26",
+        "checked_at": "2026-12-28",
         "permission_source": null,
-        "kind": "elemento_de_marca_no_site",
-        "reference_status": "pagina_oficial_identificada"
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml",
+        "permission_note": "Referência visual: imagem identificada na página institucional da URBS. Redistribuição não confirmada; consulta opcional à fonte externa."
       },
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-28",
       "press_page": null
     },
     {
@@ -1043,17 +1045,19 @@
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://master.restaurantemadero.com.br/assets/site/images/app-logo.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
         "rights_holder": "respectivo titular da marca",
-        "source": "https://www.restaurantemadero.com.br/pt",
-        "checked_at": "2026-12-26",
+        "source": "https://www.restaurantemadero.com.br/pt/arquivo",
+        "checked_at": "2026-12-28",
         "permission_source": null,
-        "kind": "elemento_de_marca_no_site",
-        "reference_status": "pagina_oficial_identificada"
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Referência visual: imagem do aplicativo no site oficial Madero. Redistribuição não confirmada; consulta opcional à fonte externa."
       },
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-28",
       "press_page": null
     },
     {
@@ -1066,18 +1070,19 @@
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://shoppingmueller.com.br/wp-content/uploads/2021/10/Imagem-34.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
         "rights_holder": "respectivo titular da marca",
-        "source": "https://www.jeronimoburger.com.br/home",
-        "checked_at": "2026-12-26",
+        "source": "https://shoppingmueller.com.br/loja/jeronimo/",
+        "checked_at": "2026-12-28",
         "permission_source": "https://www.jeronimoburger.com.br/termos-de-uso",
-        "kind": "elemento_de_marca_no_site",
-        "reference_status": "pagina_oficial_identificada",
-        "permission_note": "Página de termos identificada; nenhuma autorização específica de redistribuição confirmada."
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Referência visual: versão de marca publicada na página da unidade no Shopping Mueller. Redistribuição não confirmada; consulta opcional à fonte externa."
       },
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-28",
       "press_page": "https://www.jeronimoburger.com.br/imprensa"
     },
     {
@@ -1257,17 +1262,17 @@
       "cnpj": null,
       "brand_guide": null,
       "logo": {
-        "url": null,
+        "url": "https://shoppingmueller.com.br/wp-content/uploads/2021/11/vivo-1.png",
         "local_path": null,
         "redistribution": "pendente_de_verificacao",
         "rights_holder": "respectivo titular da marca",
-        "source": "https://vivo.com.br/para-voce/por-que-vivo/qualidade/cobertura",
+        "source": "https://shoppingmueller.com.br/loja/vivo/",
         "checked_at": "2026-12-28",
         "permission_source": null,
-        "kind": "pagina_institucional",
-        "reference_status": "pagina_oficial_identificada",
-        "content_type": null,
-        "permission_note": "Página institucional identificada; arquivo separado e permissão de redistribuição não confirmados."
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Referência visual: versão monocromática publicada na página da loja no Shopping Mueller. Redistribuição não confirmada; consulta opcional à fonte externa."
       },
       "checked_at": "2026-12-28",
       "press_page": null
@@ -1343,6 +1348,131 @@
         "reference_status": "pagina_oficial_identificada",
         "content_type": null,
         "permission_note": "Página institucional identificada; arquivo separado e permissão de redistribuição não confirmados."
+      },
+      "checked_at": "2026-12-28",
+      "press_page": null
+    },
+    {
+      "id": "mcdonalds",
+      "name": "McDonald's",
+      "category": "Alimentação",
+      "website": "https://www.mcdonalds.com.br/",
+      "source": "https://www.mcdonalds.com.br/restaurantes/curitiba/curitiba-downtown-drive-cwb-cwb",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://mcd-landings-q-static.appmcdonalds.com/uploads-quality/48px_86952f326f.svg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.mcdonalds.com.br/restaurantes/curitiba/curitiba-downtown-drive-cwb-cwb",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml",
+        "permission_note": "Referência visual: confirmado na página oficial. Redistribuição não confirmada; consulta opcional à fonte externa."
+      },
+      "checked_at": "2026-12-28",
+      "press_page": null
+    },
+    {
+      "id": "burger-king",
+      "name": "Burger King",
+      "category": "Alimentação",
+      "website": "https://www.burgerking.com.br/",
+      "source": "https://jockeyplaza.com.br/gastronomia/burger-king/",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://jockeyplaza.com.br/wp-content/uploads/2022/01/BURGUER-KING.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://jockeyplaza.com.br/gastronomia/burger-king/",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Referência visual: presença confirmada na página da unidade do Jockey Plaza; versão visual publicada pelo shopping, não certificação da versão vigente. Redistribuição não confirmada; consulta opcional à fonte externa."
+      },
+      "checked_at": "2026-12-28",
+      "press_page": null
+    },
+    {
+      "id": "subway",
+      "name": "Subway",
+      "category": "Alimentação",
+      "website": "https://www.subway.com/pt-br",
+      "source": "https://shoppingmueller.com.br/loja/subway/",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://newsroom.subway.com/image/Subway+Hi-Res+Logo_asset_thumbnail.png",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://newsroom.subway.com/Logos",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Referência visual: presença confirmada no Shopping Mueller; imagem referenciada da sala de imprensa Subway. Redistribuição não confirmada; consulta opcional à fonte externa."
+      },
+      "checked_at": "2026-12-28",
+      "press_page": "https://newsroom.subway.com/Logos"
+    },
+    {
+      "id": "kfc",
+      "name": "KFC",
+      "category": "Alimentação",
+      "website": "https://kfcbrasil.com.br/",
+      "source": "https://shoppingmueller.com.br/loja/kfc/",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://shoppingmueller.com.br/wp-content/uploads/2021/11/KFC.png",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://shoppingmueller.com.br/loja/kfc/",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Referência visual: presença confirmada no Shopping Mueller; versão monocromática publicada pela unidade. Redistribuição não confirmada; consulta opcional à fonte externa."
+      },
+      "checked_at": "2026-12-28",
+      "press_page": null
+    },
+    {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "category": "Alimentação",
+      "website": "https://www.pizzahut.com.br/",
+      "source": "https://shoppingestacao.com.br/gastronomia/pizza-hut/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://www.pizzahut.com.br/assets/images/new-brand/logo-pizzahut.png",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://www.pizzahut.com.br/guest",
+        "checked_at": "2026-12-28",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Referência visual: presença confirmada no Shopping Estação; imagem referenciada do site da marca. Redistribuição não confirmada; consulta opcional à fonte externa."
       },
       "checked_at": "2026-12-28",
       "press_page": null
