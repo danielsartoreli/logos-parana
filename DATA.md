@@ -1,6 +1,8 @@
 # Dados e integração
 
-Versão **0.2.0** do catálogo: 50 marcas, 8 categorias, 43 referências diretas a possíveis arquivos de marca e 7 páginas institucionais contendo elementos de marca incorporados ou sem arquivo separado identificado. Pesquisa realizada em 26/12/2026 com leitura dos sites institucionais, metadados e navegação em navegador. Os 50 sites foram acessados; o endereço do Ítalo foi corrigido para sua loja oficial.
+Versão **0.3.0** do catálogo: 56 marcas, 9 categorias, 45 referências diretas a possíveis arquivos de marca e 11 páginas institucionais sem arquivo separado confirmado. A pesquisa original ocorreu em 26/12/2026; seis marcas de telefonia móvel foram adicionadas em 28/12/2026. As novas referências foram obtidas em fontes institucionais oficiais; os links diretos de Claro e TIM responderam com tipos de imagem por consulta HEAD, sem redistribuir arquivos. O endereço do Ítalo continua apontando para sua loja oficial.
+
+A categoria **Telefonia e internet** reúne operadoras móveis e internet fixa. Ligga, Sercomtel e Ampernet foram transferidas de Serviços essenciais sem alteração de IDs. Consumidores que filtram pela categoria antiga devem considerar a nova categoria. Consulte os links de origem de cada registro para evidência de atuação local, e os mapas oficiais para cobertura em um endereço específico.
 
 **Nenhum arquivo de marca de terceiros está incluído.** A presença de uma imagem no site, ainda que oficial, não comprova direito de republicação; as referências diretas não constituem garantia de disponibilidade, autenticidade visual ou licença. Não use `logo.url` como imagem por padrão e não trate a fonte como autorização. CNPJs permanecem nulos até confirmação.
 
@@ -37,7 +39,7 @@ A URL pública do JSON é [logos-parana.json](https://raw.githubusercontent.com/
 1. Confirme o titular e a versão atual do logotipo por uma fonte institucional.
 2. Verifique autorização ou base jurídica específica para redistribuição pública no formato pretendido; não presuma que o arquivo disponível na internet seja livre.
 3. Registre fonte, escopo da licença, restrições de marca, data e atribuição. Inclua o arquivo apenas se a permissão contemplar o uso.
-4. Abra um PR com evidência verificável e execute `node scripts/validate-catalog.mjs` (teste de snapshot desta versão).
+4. Abra um PR com evidência verificável e execute `node scripts/validate-catalog.mjs` (validação dos registros).
 5. Se não houver confirmação, mantenha o caminho local nulo e a redistribuição pendente.
 
 Projeto independente, sem vínculo com titulares ou órgãos públicos. Referências legais: [Lei 9.279/1996](https://www.planalto.gov.br/ccivil_03/leis/l9279.htm), [Lei 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm).

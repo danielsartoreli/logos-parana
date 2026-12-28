@@ -20,8 +20,15 @@ const transactionAliases = Object.freeze({
   copel: ['copel distribuicao'],
   sanepar: ['companhia de saneamento do parana'],
   'o-boticario': ['boticario'],
+  claro: ['claro movel', 'claro controle', 'claro pre', 'claro pos'],
+  tim: ['tim controle', 'tim pre', 'tim black'],
+  vivo: ['vivo movel', 'vivo controle', 'vivo pre', 'vivo pos'],
+  sercomtel: ['sercomtel movel', 'sercomtel celular'],
+  'correios-celular': ['celular correios'],
+  nucel: ['nu cel'],
+  'inter-cel': ['intercel'],
 });
-const transactionPrefix = /^(?:fatura|pagamento|pix|debito|compra|boleto|conta|mensalidade|tarifa)(?: (?:de|da|do|para))? /;
+const transactionPrefix = /^(?:fatura|pagamento|pix|debito|compra|boleto|conta|mensalidade|tarifa|recarga)(?: (?:de|da|do|para))? /;
 const numericSuffix = /(?: (?:0?[1-9]|1[0-2]) (?:19|20)\d{2}| (?:19|20)\d{2} (?:0?[1-9]|1[0-2]))$/;
 
 export function findTransactionBrand(catalog, value) {
