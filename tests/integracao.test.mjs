@@ -76,3 +76,24 @@ test('recognizes new financial institutions without confusing mobile brands', ()
     assert.equal(findTransactionBrand(catalog,text),null,text);
   }
 });
+
+test('recognizes streaming and AI expenses while preserving distinctions between related products', () => {
+  for(const [description,id] of [
+    ['Assinatura Netflix','netflix'], ['Assinatura Disney Plus','disney-plus'],
+    ['Pagamento Amazon Prime','prime-video'], ['Assinatura Amazon Music Unlimited','amazon-music'],
+    ['Mensalidade Apple TV+','apple-tv'], ['Pagamento Apple Music','apple-music'],
+    ['Assinatura YouTube Premium','youtube-premium'], ['Assinatura YouTube Music','youtube-music'],
+    ['Pagamento Claro tv+','claro-tv-plus'], ['Fatura Claro','claro'],
+    ['Assinatura ChatGPT Plus','chatgpt'], ['Assinatura Codex','codex'], ['Mensalidade Claude Code','claude-code'],
+    ['Pagamento Gemini Advanced','gemini'], ['Assinatura Antigravity','antigravity'],
+    ['Assinatura GitHub Copilot','github-copilot'], ['Assinatura Microsoft Copilot','microsoft-copilot'],
+    ['Pagamento Perplexity Pro','perplexity'], ['Assinatura Canva Pro','canva']
+  ]) {
+    const brand=findTransactionBrand(catalog,description);
+    assert.equal(brand?.id,id,description);
+    assert.equal(approvedLogo(brand),null);
+  }
+  for(const value of ['Assinatura Apple','Pagamento Google','Pagamento Amazon','Fatura OpenAI','Copilot','Max','Pagamento Netflix e Spotify','Assinatura GitHub','Pluto TV','Assinatura Pluto TV']) {
+    assert.equal(findTransactionBrand(catalog,value),null,value);
+  }
+});

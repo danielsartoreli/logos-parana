@@ -66,3 +66,15 @@ test('a pending brand may have no logo kind but must have source and checked dat
   assert.ok(validateCatalog(data).some(e => e.includes('logo.source')));
   assert.ok(validateCatalog(data).some(e => e.includes('logo.checked_at')));
 });
+
+test('digital services require paid-offer evidence', () => {
+  const data=fixture();
+  data.brands[0].category='Streaming';
+  assert.ok(validateCatalog(data).some(e=>e.includes('billing.mode')));
+  data.brands[0].billing={mode:'gratuito',source:'https://example.com/',checked_at:'2026-12-29'};
+  assert.ok(validateCatalog(data).some(e=>e.includes('billing.mode')));
+  data.brands[0].billing.mode='assinatura';
+  assert.deepEqual(validateCatalog(data),[]);
+  data.brands[0].billing.source=null;
+  assert.ok(validateCatalog(data).some(e=>e.includes('billing.source')));
+});

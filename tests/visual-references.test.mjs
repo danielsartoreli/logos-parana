@@ -41,3 +41,15 @@ test('finance expansion has 19 new brands and 19 reviewed external references', 
     assert.equal(Boolean(visualReference(b,previews)),true,id);
   }
 });
+
+test('streaming and AI groups have validated external references but no redistributable files', () => {
+  for(const [cat,n] of [['Streaming',21],['Inteligência artificial',31]]) {
+    const group=brands.filter(b=>b.category===cat);
+    assert.equal(group.length,n);
+    for(const b of group){
+      assert.ok(visualReference(b,previews),b.id);
+      assert.equal(b.logo.local_path,null);
+      assert.equal(isAvailable(b),false);
+    }
+  }
+});

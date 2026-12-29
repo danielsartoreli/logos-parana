@@ -6,13 +6,13 @@
 
 <sub>Paraná, Brasil · <a href="https://www.casamilitar.pr.gov.br/Pagina/Bandeira-e-Hino-do-Parana">Fonte da bandeira: Casa Militar do Paraná</a></sub>
 
-![JSON](https://img.shields.io/badge/JSON-Cat%C3%A1logo-252525?style=for-the-badge&logo=json&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Contribua-1F2328?style=for-the-badge&logo=github) ![Paraná](https://img.shields.io/badge/Paran%C3%A1-Brasil-24794E?style=for-the-badge) ![Marcas](https://img.shields.io/badge/Marcas-80-C89B40?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-Cat%C3%A1logo-252525?style=for-the-badge&logo=json&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Contribua-1F2328?style=for-the-badge&logo=github) ![Paraná](https://img.shields.io/badge/Paran%C3%A1-Brasil-24794E?style=for-the-badge) ![Marcas](https://img.shields.io/badge/Marcas-132-C89B40?style=for-the-badge)
 
 **Catálogo brasileiro de marcas para sistemas financeiros, aplicações e interfaces.**
 
 [![Abrir galeria](https://img.shields.io/badge/Galeria-Consultar%20marcas-24794E?style=for-the-badge)](https://danielsartoreli.github.io/logos-parana/)
 
-**80 marcas · 73 referências diretas · 7 páginas de origem · 0 imagens de marcas distribuídas**
+**132 marcas · 125 referências diretas · 7 páginas de origem · 0 imagens de marcas distribuídas**
 
 **39 bandeiras regionais · 27 UFs e 12 municípios do Paraná**
 
@@ -24,7 +24,7 @@
 
 ## Sobre o projeto
 
-O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.5.0** reúne **80 marcas em 9 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de instituições com atuação ou vínculo regional, não um ranking econômico nem uma lista de CNPJs distintos.
+O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.6.0** reúne **132 marcas em 11 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de marcas úteis para despesas cotidianas na região, incluindo serviços digitais; não é um ranking econômico nem uma lista de CNPJs distintos.
 
 ## Explore o catálogo
 
@@ -76,14 +76,14 @@ Cada registro informa marca, categoria, site, fonte, situação da identificaç�
 
 ## Identidade visual das empresas
 
-A pesquisa original foi realizada em 26/12/2026; as expansões de telefonia e alimentação foram conferidas em 28/12/2026 e a de finanças em 29/12/2026. O catálogo reúne **73 referências diretas** candidatas e **7 páginas institucionais** sem arquivo direto separado confirmado. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
+A pesquisa original foi realizada em 26/12/2026; as expansões de telefonia e alimentação foram conferidas em 28/12/2026 e as de finanças, streaming e inteligência artificial em 29/12/2026. O catálogo reúne **125 referências diretas** candidatas e **7 páginas institucionais** sem arquivo direto separado confirmado. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
 
 | Marca | Material de identidade visual | Imagem no catálogo |
 |:---|:---|:---|
 | Copel | [Identidade visual oficial](https://www.copel.com/site/institucional/identidade-visual/) | Pendente de confirmação da redistribuição |
 | Sanepar | [Manual da marca oficial](https://www.sanepar.com.br/manual-de-marca-sanepar) | Pendente de confirmação da redistribuição |
 
-A galeria oferece uma opção **Exibir logotipos de referência** para consultar 70 referências de imagem externas (51 de 28/12/2026 e 19 de 29/12/2026). O navegador consulta a fonte original somente quando a opção é ativada; a imagem pode deixar de responder. O modo não altera o estado de redistribuição, não incorpora os arquivos nem autoriza sua reutilização. As marcas sem prévia exibem um marcador neutro sem iniciais. Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
+A galeria oferece uma opção **Exibir logotipos de referência** para consultar 122 referências de imagem externas (51 de 28/12/2026 e 71 de 29/12/2026). O navegador consulta a fonte original somente quando a opção é ativada; a imagem pode deixar de responder. O modo não altera o estado de redistribuição, não incorpora os arquivos nem autoriza sua reutilização. As marcas sem prévia exibem um marcador neutro sem iniciais. Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
 
 ## Catálogo
 
@@ -227,11 +227,78 @@ As 19 novas marcas incluem os 15 conglomerados/instituições do grupo Top 15 po
 
 </details>
 
+<details>
+<summary><img src="assets/icons/streaming.svg" width="20" height="20" alt="" /> <strong>Streaming</strong> · 21 marcas</summary>
+
+- [Netflix](https://www.netflix.com/br/)
+- [Prime Video](https://www.primevideo.com/)
+- [Disney+](https://www.disneyplus.com/pt-br)
+- [HBO Max](https://www.hbomax.com/br/pt)
+- [Globoplay](https://globoplay.globo.com/)
+- [Apple TV](https://www.apple.com/br/apple-tv/)
+- [Paramount+](https://www.paramountplus.com/br/)
+- [Crunchyroll](https://www.crunchyroll.com/pt-br/)
+- [YouTube Premium](https://www.youtube.com/premium)
+- [YouTube Music](https://music.youtube.com/)
+- [Spotify](https://www.spotify.com/br/)
+- [Deezer](https://www.deezer.com/br/)
+- [Amazon Music](https://music.amazon.com.br/)
+- [Apple Music](https://www.apple.com/br/apple-music/)
+- [TIDAL](https://tidal.com/)
+- [Twitch Turbo](https://www.twitch.tv/turbo)
+- [MUBI](https://mubi.com/pt/br)
+- [Premiere](https://premiere.globo.com/)
+- [Claro tv+](https://www.clarotvmais.com.br/)
+- [SKY+](https://www.sky.com.br/skymais)
+- [Telecine](https://globoplay.globo.com/telecine/)
+
+</details>
+
+<details>
+<summary><img src="assets/icons/inteligencia-artificial.svg" width="20" height="20" alt="" /> <strong>Inteligência artificial</strong> · 31 marcas</summary>
+
+- [ChatGPT](https://chatgpt.com/)
+- [Codex](https://openai.com/pt-BR/codex/)
+- [Claude](https://claude.ai/)
+- [Claude Code](https://www.anthropic.com/claude-code)
+- [Google Gemini](https://gemini.google.com/)
+- [Google Antigravity](https://antigravity.google/)
+- [GitHub Copilot](https://github.com/features/copilot)
+- [Microsoft Copilot](https://copilot.microsoft.com/)
+- [DeepSeek](https://chat.deepseek.com/)
+- [Perplexity](https://www.perplexity.ai/)
+- [Grok](https://grok.com/)
+- [Mistral Le Chat](https://chat.mistral.ai/)
+- [Qwen](https://chat.qwen.ai/)
+- [Poe](https://poe.com/)
+- [Cursor](https://cursor.com/)
+- [Windsurf](https://windsurf.com/)
+- [Groq](https://groq.com/)
+- [Midjourney](https://www.midjourney.com/)
+- [ElevenLabs](https://elevenlabs.io/)
+- [Suno](https://suno.com/)
+- [Udio](https://www.udio.com/)
+- [Adobe Firefly](https://firefly.adobe.com/)
+- [Manus](https://manus.im/)
+- [Lovable](https://lovable.dev/)
+- [Canva](https://www.canva.com/pt_br/)
+- [Runway](https://runwayml.com/)
+- [Replit](https://replit.com/)
+- [Hugging Face](https://huggingface.co/)
+- [NVIDIA NIM](https://build.nvidia.com/)
+- [OpenRouter](https://openrouter.ai/)
+- [Gemini Notebook (NotebookLM)](https://notebooklm.google.com/)
+
+</details>
+
+A expansão de streaming e IA contempla serviços com assinatura paga, cobrança por uso ou licença/pacote pago, ferramentas web e produtos incluídos em planos compartilhados. Consulte a [documentação e as fontes](docs/servicos-digitais.md) para critérios, ícones e limitações.
+
 ## Roadmap
 
 - [x] Seleção editorial inicial de 50 marcas.
 - [x] Expandir o catálogo com seis marcas de telefonia móvel e categoria própria de telefonia e internet.
 - [x] Incluir 19 marcas financeiras nacionais e referências para integração de lançamentos.
+- [x] Adicionar 21 serviços de streaming e 31 ferramentas de inteligência artificial.
 - [x] Catálogo JSON e identidade visual do projeto.
 - [ ] Validar CNPJs na Receita Federal, distinguindo marcas, grupos e filiais.
 - [x] Confirmar acesso direto aos sites das 50 marcas iniciais, inclusive Ligga e Cresol.

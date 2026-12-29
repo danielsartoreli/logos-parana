@@ -72,6 +72,7 @@ function createCard(brand) {
   const meta = element('p', 'card-meta', brand.cnpj ? 'CNPJ: ' + brand.cnpj : 'CNPJ não verificado');
   const links = element('div','card-links');
   appendLink(links,'Site oficial',brand.website);
+  if (brand.billing) appendLink(links,'Planos e cobrança',brand.billing.source);
   appendLink(links,'Fonte',brand.source);
   appendLink(links,'Manual da marca',brand.brand_guide);
   if (type === 'direct') appendLink(links,'Abrir imagem na fonte',brand.logo.url);

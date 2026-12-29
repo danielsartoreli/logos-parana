@@ -420,6 +420,318 @@
       "source": "https://99app.com/imprensa/",
       "checked_at": "2026-12-29",
       "background": "light"
+    },
+    "netflix": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ae/ba/e0aebafc-ce8d-c03a-24e2-4170b869db28/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/netflix/id363590051",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "prime-video": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/0a/6d/590a6d18-0257-618a-2ef8-cf4e30ae57fc/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/amazon-prime-video/id545519333",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "disney-plus": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/82/9c/0f829cae-8083-b346-c954-33ccde053237/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/disney/id1446075923",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "hbo-max": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/06/36/9f0636f9-2a00-d362-c93b-7bd6429f32d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/hbo-max-programas-e-filmes/id1666653815",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "globoplay": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/cc/72/15cc7279-b5a2-9500-c00e-cfdc89644082/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/globoplay-s%C3%A9ries-novelas-e/id536321738",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "apple-tv": {
+      "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/apple-tv-plus.png",
+      "source": "https://github.com/homarr-labs/dashboard-icons/blob/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/apple-tv-plus.png",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "paramount-plus": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/d4/da/e5d4daf9-14b1-2bbb-7e94-d59f9290bbad/P_U002bINTLAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/paramount/id1340650234",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "crunchyroll": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/1a/2c/8c1a2c0c-e2d3-b1f4-125d-9130f284825c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/crunchyroll/id329913454",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "youtube-premium": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/youtube/id544007664",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "youtube-music": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/7f/94067f8a-66ba-d58a-607b-9a7deb1e5532/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/youtube-music/id1017492454",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "spotify": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/spotify-m%C3%BAsicas-e-podcasts/id324684580",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "deezer": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/43/7d/fe437df6-f392-40c6-9fcf-9776bb1da799/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/deezer-ouvir-m%C3%BAsica-e-podcast/id292738169",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "amazon-music": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/28/31/9b2831d5-36cd-f50d-9059-ebc8d746347f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/amazon-music-m%C3%BAsica-podcast/id510855668",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "apple-music": {
+      "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/apple-music.png",
+      "source": "https://github.com/homarr-labs/dashboard-icons/blob/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/apple-music.png",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "tidal": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/7a/16/ae7a16f3-7a22-bcf5-f93a-440a31369d34/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/tidal-%C3%A1udio-hifi/id913943275",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "twitch": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/40/86/e240866a-fb12-4db6-770e-eb401d107294/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/twitch-transmiss%C3%A3o-ao-vivo/id460177396",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "mubi": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/a5/41/38a54104-03c7-2fd5-153c-d9244933d71c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/mubi-assista-a-grandes-filmes/id626148774",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "premiere": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/ef/80/f5ef80fc-fcb4-f55d-6315-aebbbb440ac7/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/premiere-jogos-ao-vivo/id468481865",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "claro-tv-plus": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/98/09/c9980963-f191-211a-1b8e-4a2ee056e72e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/claro-tv/id862576254",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "sky-plus": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/c7/00/91c7002a-d4ae-79fd-a50e-82e1ec1d48b2/AppIcon-SKY-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/sky-tv-streaming-num-s%C3%B3-app/id6467130144",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "telecine": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Logo-footer-Telecine.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo-footer-Telecine.svg",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "chatgpt": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/d5/73/79d57389-3bdc-2667-60a5-bdbfe128f6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/chatgpt/id6448311069",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "codex": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/codex-color.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/codex-color.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "claude": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/b3/d4/c0b3d4bb-9a5d-5eac-e53d-a957dfa9e49f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/claude-by-anthropic/id6473753684",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "claude-code": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/claudecode-color.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/claudecode-color.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "gemini": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/0f/0c/6b0f0cc0-8996-e680-a9f7-f6dc48ff9f4a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/google-gemini/id6477489729",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "antigravity": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/d3/14/fdd31434-e5f3-08fa-eb59-f39ab460125c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/google-antigravity/id6825611661",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "github-copilot": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/githubcopilot.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/githubcopilot.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "microsoft-copilot": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/54/62/9b546240-d94f-f6e6-e79e-033179604e99/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/microsoft-copilot/id541164041",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "deepseek": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/6d/84/466d84f3-078e-847c-5334-0df7c9844442/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/deepseek-assistente-de-ia/id6737597349",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "perplexity": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/86/09/fa860938-23b7-bed5-670b-f0136908f7a4/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/perplexity-basta-perguntar/id1668000334",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "grok": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/grok.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/grok.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "mistral": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/mistral-color.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/mistral-color.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "qwen": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/qwen-color.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/qwen-color.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "poe": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/poe-fast-ai-chat/id1640745955",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "cursor": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/cursor.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/cursor.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "windsurf": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/windsurf.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/windsurf.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "groq": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/groq.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/groq.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "midjourney": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/midjourney.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/midjourney.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "elevenlabs": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/elevenlabs.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/elevenlabs.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "suno": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/89/7e/b6897ed5-4b87-23c4-d7b1-9f88c0646db2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/suno-criar-m%C3%BAsica-can%C3%A7%C3%A3o-ia/id6480136315",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "udio": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/udio-color.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/udio-color.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "adobe-firefly": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/17/cb/5617cbb8-e1b0-00c7-906e-79044c70f969/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/adobe-firefly-ai-generator/id6742595426",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "manus": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/fd/d6/e8fdd60c-8ad5-c12a-fa43-7481afc04206/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/manus-ai/id6740909540",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "lovable": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/lovable-color.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/lovable-color.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "canva": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/0e/67/a20e67d1-f489-26da-9adf-dc6aafae93df/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/canva-editor-de-fotos-e-v%C3%ADdeo/id897446215",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "runway": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/06/94/1f0694a0-f391-a681-2714-e72c66767737/runway-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/runway-gerador-de-v%C3%ADdeo-ia/id1665024375",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "replit": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/ac/19/7bac19b4-9eb6-e1a3-cf05-19272762fe25/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/replit-ai-for-work/id1614022293",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "hugging-face": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/huggingface-color.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/huggingface-color.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "nvidia-nim": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/nvidia-color.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/nvidia-color.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "openrouter": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/openrouter-color.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/openrouter-color.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "notebooklm": {
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/notebooklm.webp",
+      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/notebooklm.webp",
+      "checked_at": "2026-12-29",
+      "background": "light"
     }
   }
 }

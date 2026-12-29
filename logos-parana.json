@@ -1,8 +1,8 @@
 {
   "name": "Logos Paraná",
-  "version": "0.5.0",
-  "scope": "Seleção editorial de 80 marcas com atuação ou vínculo regional relevante para despesas cotidianas no Paraná, incluindo instituições financeiras nacionais. Não é ranking de faturamento nem lista de 80 CNPJs distintos.",
-  "note": "Catálogo referencial de marcas. Pesquisa original em 26/12/2026; expansões de telefonia e alimentação em 28/12/2026 e de instituições financeiras em 29/12/2026. Referências externas são candidatas para revisão, não autorização de redistribuição ou reutilização. Nenhum arquivo de marca distribuído; CNPJs não validados. A presença regional não garante cobertura em todos os endereços.",
+  "version": "0.6.0",
+  "scope": "Seleção editorial de 132 marcas úteis para despesas cotidianas no Paraná, incluindo serviços nacionais e digitais (finanças, streaming e inteligência artificial). Não é ranking econômico, lista de CNPJs distintos ou inventário de todos os serviços disponíveis.",
+  "note": "Catálogo referencial de marcas. Pesquisa original em 26/12/2026; expansões de telefonia e alimentação em 28/12/2026; finanças, streaming e inteligência artificial em 29/12/2026. Referências externas não constituem autorização de redistribuição ou reutilização. Nenhum arquivo de marca distribuído; CNPJs não validados. As categorias digitais incluem apenas produtos com oferta paga identificada (assinatura, cobrança por uso ou licença/pacote pago); versões gratuitas podem coexistir, mas serviços exclusivamente gratuitos não entram. Produtos podem compartilhar assinaturas ou não estar disponíveis a todos os usuários.",
   "brands": [
     {
       "id": "copel",
@@ -1951,6 +1951,1566 @@
       },
       "checked_at": "2026-12-29",
       "press_page": null
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "category": "Streaming",
+      "website": "https://www.netflix.com/br/",
+      "source": "https://apps.apple.com/br/app/netflix/id363590051",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ae/ba/e0aebafc-ce8d-c03a-24e2-4170b869db28/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/netflix/id363590051",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Netflix Entretenimento Brasil, Ltda.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://help.netflix.com/pt/node/24926",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "prime-video",
+      "name": "Prime Video",
+      "category": "Streaming",
+      "website": "https://www.primevideo.com/",
+      "source": "https://apps.apple.com/br/app/amazon-prime-video/id545519333",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/0a/6d/590a6d18-0257-618a-2ef8-cf4e30ae57fc/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/amazon-prime-video/id545519333",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: AMZN Mobile LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.primevideo.com/-/pt/help?nodeId=TtmpPpt4SHTjHQsAEX",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "disney-plus",
+      "name": "Disney+",
+      "category": "Streaming",
+      "website": "https://www.disneyplus.com/pt-br",
+      "source": "https://apps.apple.com/br/app/disney/id1446075923",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/82/9c/0f829cae-8083-b346-c954-33ccde053237/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/disney/id1446075923",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Disney Electronic Content, Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.disneyplus.com/pt-br",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "hbo-max",
+      "name": "HBO Max",
+      "category": "Streaming",
+      "website": "https://www.hbomax.com/br/pt",
+      "source": "https://apps.apple.com/br/app/hbo-max-programas-e-filmes/id1666653815",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/06/36/9f0636f9-2a00-d362-c93b-7bd6429f32d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/hbo-max-programas-e-filmes/id1666653815",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: WarnerMedia Global Digital Services, LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://help.hbomax.com/br-pt/Answer/Detail/000002547",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "globoplay",
+      "name": "Globoplay",
+      "category": "Streaming",
+      "website": "https://globoplay.globo.com/",
+      "source": "https://apps.apple.com/br/app/globoplay-s%C3%A9ries-novelas-e/id536321738",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/cc/72/15cc7279-b5a2-9500-c00e-cfdc89644082/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/globoplay-s%C3%A9ries-novelas-e/id536321738",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: GLOBO COM. E PART. S/A. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://globoplay.globo.com/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "apple-tv",
+      "name": "Apple TV",
+      "category": "Streaming",
+      "website": "https://www.apple.com/br/apple-tv/",
+      "source": "https://www.apple.com/br/apple-tv/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/apple-tv-plus.png",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/homarr-labs/dashboard-icons/blob/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/apple-tv-plus.png",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Identidade anterior Apple TV+; o serviço agora se chama Apple TV. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.apple.com/br/apple-tv/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "paramount-plus",
+      "name": "Paramount+",
+      "category": "Streaming",
+      "website": "https://www.paramountplus.com/br/",
+      "source": "https://apps.apple.com/br/app/paramount/id1340650234",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/d4/da/e5d4daf9-14b1-2bbb-7e94-d59f9290bbad/P_U002bINTLAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/paramount/id1340650234",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Paramount Global Streaming International LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.paramountplus.com/br/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "crunchyroll",
+      "name": "Crunchyroll",
+      "category": "Streaming",
+      "website": "https://www.crunchyroll.com/pt-br/",
+      "source": "https://apps.apple.com/br/app/crunchyroll/id329913454",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/1a/2c/8c1a2c0c-e2d3-b1f4-125d-9130f284825c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/crunchyroll/id329913454",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Crunchyroll, LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.crunchyroll.com/pt-br/premium",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "youtube-premium",
+      "name": "YouTube Premium",
+      "category": "Streaming",
+      "website": "https://www.youtube.com/premium",
+      "source": "https://apps.apple.com/br/app/youtube/id544007664",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/youtube/id544007664",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Google LLC. Ícone compartilhado com o YouTube, não um selo do plano Premium. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.youtube.com/premium",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "youtube-music",
+      "name": "YouTube Music",
+      "category": "Streaming",
+      "website": "https://music.youtube.com/",
+      "source": "https://apps.apple.com/br/app/youtube-music/id1017492454",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/7f/94067f8a-66ba-d58a-607b-9a7deb1e5532/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/youtube-music/id1017492454",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Google LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.youtube.com/musicpremium",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "category": "Streaming",
+      "website": "https://www.spotify.com/br/",
+      "source": "https://apps.apple.com/br/app/spotify-m%C3%BAsicas-e-podcasts/id324684580",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/spotify-m%C3%BAsicas-e-podcasts/id324684580",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Spotify. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.spotify.com/br/premium/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "deezer",
+      "name": "Deezer",
+      "category": "Streaming",
+      "website": "https://www.deezer.com/br/",
+      "source": "https://apps.apple.com/br/app/deezer-ouvir-m%C3%BAsica-e-podcast/id292738169",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/43/7d/fe437df6-f392-40c6-9fcf-9776bb1da799/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/deezer-ouvir-m%C3%BAsica-e-podcast/id292738169",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: DEEZER SA. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.deezer.com/br/offers",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "amazon-music",
+      "name": "Amazon Music",
+      "category": "Streaming",
+      "website": "https://music.amazon.com.br/",
+      "source": "https://apps.apple.com/br/app/amazon-music-m%C3%BAsica-podcast/id510855668",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/28/31/9b2831d5-36cd-f50d-9059-ebc8d746347f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/amazon-music-m%C3%BAsica-podcast/id510855668",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: AMZN Mobile LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://music.amazon.com.br/lp/freemusic/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "apple-music",
+      "name": "Apple Music",
+      "category": "Streaming",
+      "website": "https://www.apple.com/br/apple-music/",
+      "source": "https://www.apple.com/br/apple-music/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/apple-music.png",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/homarr-labs/dashboard-icons/blob/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/apple-music.png",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/png",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.apple.com/br/apple-music/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "tidal",
+      "name": "TIDAL",
+      "category": "Streaming",
+      "website": "https://tidal.com/",
+      "source": "https://apps.apple.com/br/app/tidal-%C3%A1udio-hifi/id913943275",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/7a/16/ae7a16f3-7a22-bcf5-f93a-440a31369d34/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/tidal-%C3%A1udio-hifi/id913943275",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: TIDAL Music AS. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://tidal.com/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch Turbo",
+      "category": "Streaming",
+      "website": "https://www.twitch.tv/turbo",
+      "source": "https://apps.apple.com/br/app/twitch-transmiss%C3%A3o-ao-vivo/id460177396",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/40/86/e240866a-fb12-4db6-770e-eb401d107294/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/twitch-transmiss%C3%A3o-ao-vivo/id460177396",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Twitch Interactive, Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local. Ícone compartilhado com Twitch; a assinatura identificada é Turbo."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://help.twitch.tv/s/article/turbo-pricing-by-country?language=en_US",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "mubi",
+      "name": "MUBI",
+      "category": "Streaming",
+      "website": "https://mubi.com/pt/br",
+      "source": "https://apps.apple.com/br/app/mubi-assista-a-grandes-filmes/id626148774",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/a5/41/38a54104-03c7-2fd5-153c-d9244933d71c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/mubi-assista-a-grandes-filmes/id626148774",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: MUBI, Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://mubi.com/pt/br",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "premiere",
+      "name": "Premiere",
+      "category": "Streaming",
+      "website": "https://premiere.globo.com/",
+      "source": "https://apps.apple.com/br/app/premiere-jogos-ao-vivo/id468481865",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/ef/80/f5ef80fc-fcb4-f55d-6315-aebbbb440ac7/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/premiere-jogos-ao-vivo/id468481865",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: GLOBO COM. E PART. S/A. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.claro.com.br/faq/tv/informacoes-sobre-app-claro-tv-mais",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "claro-tv-plus",
+      "name": "Claro tv+",
+      "category": "Streaming",
+      "website": "https://www.claro.com.br/claro-tv-mais/app",
+      "source": "https://apps.apple.com/br/app/claro-tv/id862576254",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/98/09/c9980963-f191-211a-1b8e-4a2ee056e72e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/claro-tv/id862576254",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Claro S A. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.claro.com.br/claro-tv-mais/app",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "sky-plus",
+      "name": "SKY+",
+      "category": "Streaming",
+      "website": "https://campanhas.sky.com.br/planos-de-tv-e-streaming/",
+      "source": "https://apps.apple.com/br/app/sky-tv-streaming-num-s%C3%B3-app/id6467130144",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/c7/00/91c7002a-d4ae-79fd-a50e-82e1ec1d48b2/AppIcon-SKY-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/sky-tv-streaming-num-s%C3%B3-app/id6467130144",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Sky Brasil Servicos LTDA. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://campanhas.sky.com.br/planos-de-tv-e-streaming/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "telecine",
+      "name": "Telecine",
+      "category": "Streaming",
+      "website": "https://globoplay.globo.com/telecine/",
+      "source": "https://globoplay.globo.com/telecine/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Logo-footer-Telecine.svg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://commons.wikimedia.org/wiki/File:Logo-footer-Telecine.svg",
+        "checked_at": "2026-12-29",
+        "permission_source": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/svg+xml",
+        "permission_note": "Referência do logotipo Telecine registrada em 2019 no Wikimedia Commons; pode representar identidade anterior. Crédito: Fabiosanches1984, CC BY-SA 4.0 (imagem sem alterações). Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.claro.com.br/faq/tv/informacoes-sobre-app-claro-tv-mais",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "category": "Inteligência artificial",
+      "website": "https://chatgpt.com/",
+      "source": "https://apps.apple.com/br/app/chatgpt/id6448311069",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/d5/73/79d57389-3bdc-2667-60a5-bdbfe128f6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/chatgpt/id6448311069",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: OpenAI OpCo, LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://chatgpt.com/pricing/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "category": "Inteligência artificial",
+      "website": "https://openai.com/pt-BR/codex/",
+      "source": "https://openai.com/pt-BR/codex/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/codex-color.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/codex-color.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. A inclusão no catálogo não implica assinatura separada do ChatGPT. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "plano_compartilhado_ou_uso",
+        "source": "https://openai.com/pt-BR/codex/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "Inteligência artificial",
+      "website": "https://claude.ai/",
+      "source": "https://apps.apple.com/br/app/claude-by-anthropic/id6473753684",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/b3/d4/c0b3d4bb-9a5d-5eac-e53d-a957dfa9e49f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/claude-by-anthropic/id6473753684",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Anthropic PBC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://claude.com/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "category": "Inteligência artificial",
+      "website": "https://www.anthropic.com/claude-code",
+      "source": "https://www.anthropic.com/claude-code",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/claudecode-color.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/claudecode-color.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Ícone do agente de programação; não representa cobrança independente. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "plano_compartilhado_ou_uso",
+        "source": "https://www.anthropic.com/news/claude-code-on-team-and-enterprise",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "category": "Inteligência artificial",
+      "website": "https://gemini.google.com/",
+      "source": "https://apps.apple.com/br/app/google-gemini/id6477489729",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/0f/0c/6b0f0cc0-8996-e680-a9f7-f6dc48ff9f4a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/google-gemini/id6477489729",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Google LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://one.google.com/intl/pt_br/about/google-ai-plans/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "antigravity",
+      "name": "Google Antigravity",
+      "category": "Inteligência artificial",
+      "website": "https://antigravity.google/",
+      "source": "https://apps.apple.com/br/app/google-antigravity/id6825611661",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/d3/14/fdd31434-e5f3-08fa-eb59-f39ab460125c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/google-antigravity/id6825611661",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Google LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "plano_compartilhado_ou_uso",
+        "source": "https://antigravity.google/pricing/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "category": "Inteligência artificial",
+      "website": "https://github.com/features/copilot",
+      "source": "https://github.com/features/copilot",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/githubcopilot.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/githubcopilot.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://github.com/features/copilot/plans",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "microsoft-copilot",
+      "name": "Microsoft Copilot",
+      "category": "Inteligência artificial",
+      "website": "https://copilot.microsoft.com/",
+      "source": "https://apps.apple.com/br/app/microsoft-copilot/id541164041",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/54/62/9b546240-d94f-f6e6-e79e-033179604e99/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/microsoft-copilot/id541164041",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Microsoft Corporation. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "plano_compartilhado_ou_uso",
+        "source": "https://support.microsoft.com/pt-br/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "category": "Inteligência artificial",
+      "website": "https://chat.deepseek.com/",
+      "source": "https://apps.apple.com/br/app/deepseek-assistente-de-ia/id6737597349",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/6d/84/466d84f3-078e-847c-5334-0df7c9844442/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/deepseek-assistente-de-ia/id6737597349",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Hangzhou DeepSeek Artificial Intelligence Co., Ltd. Redistribuição não confirmada; consulta opcional, sem arquivo local. Catalogado pela cobrança da API, não pelo chat gratuito."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "uso",
+        "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "category": "Inteligência artificial",
+      "website": "https://www.perplexity.ai/",
+      "source": "https://apps.apple.com/br/app/perplexity-basta-perguntar/id1668000334",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/86/09/fa860938-23b7-bed5-670b-f0136908f7a4/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/perplexity-basta-perguntar/id1668000334",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Perplexity AI Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "category": "Inteligência artificial",
+      "website": "https://grok.com/",
+      "source": "https://grok.com/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/grok.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/grok.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://docs.x.ai/x-subscription/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral Le Chat",
+      "category": "Inteligência artificial",
+      "website": "https://chat.mistral.ai/",
+      "source": "https://chat.mistral.ai/",
+      "website_status": "pagina_institucional_identificada",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/mistral-color.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/mistral-color.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://mistral.ai/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "category": "Inteligência artificial",
+      "website": "https://chat.qwen.ai/",
+      "source": "https://chat.qwen.ai/",
+      "website_status": "pagina_institucional_identificada",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/qwen-color.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/qwen-color.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local. Catalogado pela cobrança de inferência via API Alibaba Cloud, não pelo chat gratuito."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "uso",
+        "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "poe",
+      "name": "Poe",
+      "category": "Inteligência artificial",
+      "website": "https://poe.com/",
+      "source": "https://apps.apple.com/br/app/poe-fast-ai-chat/id1640745955",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/ac/1e/ecac1e89-b38c-4fff-aa44-429e9b40de7b/AppIcon_Poe-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/poe-fast-ai-chat/id1640745955",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Quora, Inc. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://poe.com/subscription_plans",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "Inteligência artificial",
+      "website": "https://cursor.com/",
+      "source": "https://cursor.com/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/cursor.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/cursor.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://cursor.com/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "category": "Inteligência artificial",
+      "website": "https://windsurf.com/",
+      "source": "https://windsurf.com/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/windsurf.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/windsurf.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://docs.windsurf.com/pt-BR/windsurf/accounts/usage",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "category": "Inteligência artificial",
+      "website": "https://groq.com/",
+      "source": "https://groq.com/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/groq.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/groq.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "uso",
+        "source": "https://console.groq.com/docs/billing-faqs",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "category": "Inteligência artificial",
+      "website": "https://www.midjourney.com/",
+      "source": "https://www.midjourney.com/",
+      "website_status": "pagina_institucional_identificada",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/midjourney.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/midjourney.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://docs.midjourney.com/hc/en-us/articles/31974654274573-How-to-Subscribe",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "Inteligência artificial",
+      "website": "https://elevenlabs.io/",
+      "source": "https://elevenlabs.io/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/elevenlabs.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/elevenlabs.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://elevenlabs.io/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "category": "Inteligência artificial",
+      "website": "https://suno.com/",
+      "source": "https://apps.apple.com/br/app/suno-criar-m%C3%BAsica-can%C3%A7%C3%A3o-ia/id6480136315",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/89/7e/b6897ed5-4b87-23c4-d7b1-9f88c0646db2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/suno-criar-m%C3%BAsica-can%C3%A7%C3%A3o-ia/id6480136315",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Suno Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://suno.com/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "udio",
+      "name": "Udio",
+      "category": "Inteligência artificial",
+      "website": "https://www.udio.com/",
+      "source": "https://www.udio.com/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/udio-color.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/udio-color.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://help.udio.com/en/articles/10739199-changing-or-canceling-your-subscription",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "adobe-firefly",
+      "name": "Adobe Firefly",
+      "category": "Inteligência artificial",
+      "website": "https://firefly.adobe.com/",
+      "source": "https://apps.apple.com/br/app/adobe-firefly-ai-generator/id6742595426",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/17/cb/5617cbb8-e1b0-00c7-906e-79044c70f969/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/adobe-firefly-ai-generator/id6742595426",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: ADOBE SYSTEMS SOFTWARE IRELAND LIMITED. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.adobe.com/br/products/firefly/plans.html",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "manus",
+      "name": "Manus",
+      "category": "Inteligência artificial",
+      "website": "https://manus.im/",
+      "source": "https://apps.apple.com/br/app/manus-ai/id6740909540",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/fd/d6/e8fdd60c-8ad5-c12a-fa43-7481afc04206/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/manus-ai/id6740909540",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: BUTTERFLY EFFECT PTE. LTD.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "category": "Inteligência artificial",
+      "website": "https://lovable.dev/",
+      "source": "https://lovable.dev/",
+      "website_status": "pagina_institucional_identificada",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/lovable-color.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/lovable-color.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://lovable.dev/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "Inteligência artificial",
+      "website": "https://www.canva.com/pt_br/",
+      "source": "https://apps.apple.com/br/app/canva-editor-de-fotos-e-v%C3%ADdeo/id897446215",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/0e/67/a20e67d1-f489-26da-9adf-dc6aafae93df/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/canva-editor-de-fotos-e-v%C3%ADdeo/id897446215",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Canva Pty Ltd. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.canva.com/pt_br/precos/",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "category": "Inteligência artificial",
+      "website": "https://runwayml.com/",
+      "source": "https://apps.apple.com/br/app/runway-gerador-de-v%C3%ADdeo-ia/id1665024375",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/06/94/1f0694a0-f391-a681-2714-e72c66767737/runway-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/runway-gerador-de-v%C3%ADdeo-ia/id1665024375",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Runway AI, Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://runwayml.com/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "category": "Inteligência artificial",
+      "website": "https://replit.com/",
+      "source": "https://apps.apple.com/br/app/replit-ai-for-work/id1614022293",
+      "website_status": "presenca_confirmada_em_fonte_institucional",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/ac/19/7bac19b4-9eb6-e1a3-cf05-19272762fe25/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://apps.apple.com/br/app/replit-ai-for-work/id1614022293",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/jpeg",
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Replit, Inc. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura_ou_uso",
+        "source": "https://docs.replit.com/billing/ai-billing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "category": "Inteligência artificial",
+      "website": "https://huggingface.co/",
+      "source": "https://huggingface.co/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/huggingface-color.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/huggingface-color.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura_ou_uso",
+        "source": "https://huggingface.co/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "category": "Inteligência artificial",
+      "website": "https://build.nvidia.com/",
+      "source": "https://build.nvidia.com/",
+      "website_status": "pagina_institucional_identificada",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/nvidia-color.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/nvidia-color.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Símbolo institucional da NVIDIA, não específico do serviço NIM. Redistribuição não confirmada; consulta opcional, sem arquivo local. Catalogado pela licença empresarial paga; prototipagem gratuita não gera cobrança por si só."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "licenca_empresarial",
+        "source": "https://docs.api.nvidia.com/nim/docs/product",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "category": "Inteligência artificial",
+      "website": "https://openrouter.ai/",
+      "source": "https://openrouter.ai/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/openrouter-color.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/openrouter-color.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "uso",
+        "source": "https://openrouter.ai/pricing",
+        "checked_at": "2026-12-29"
+      }
+    },
+    {
+      "id": "notebooklm",
+      "name": "Gemini Notebook (NotebookLM)",
+      "category": "Inteligência artificial",
+      "website": "https://notebooklm.google.com/",
+      "source": "https://notebooklm.google.com/",
+      "website_status": "acesso_confirmado",
+      "cnpj": null,
+      "brand_guide": null,
+      "logo": {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/notebooklm.webp",
+        "local_path": null,
+        "redistribution": "pendente_de_verificacao",
+        "rights_holder": "respectivo titular da marca",
+        "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/notebooklm.webp",
+        "checked_at": "2026-12-29",
+        "permission_source": null,
+        "kind": "img_logo",
+        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
+        "content_type": "image/webp",
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local. Símbolo de NotebookLM; o serviço é tratado como Gemini Notebook na ajuda atual do Google."
+      },
+      "checked_at": "2026-12-29",
+      "press_page": null,
+      "billing": {
+        "mode": "plano_compartilhado",
+        "source": "https://support.google.com/gemininotebook/answer/16213268?hl=pt-br",
+        "checked_at": "2026-12-29"
+      }
     }
   ]
 }
