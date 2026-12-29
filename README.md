@@ -6,13 +6,13 @@
 
 <sub>Paraná, Brasil · <a href="https://www.casamilitar.pr.gov.br/Pagina/Bandeira-e-Hino-do-Parana">Fonte da bandeira: Casa Militar do Paraná</a></sub>
 
-![JSON](https://img.shields.io/badge/JSON-Cat%C3%A1logo-252525?style=for-the-badge&logo=json&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Contribua-1F2328?style=for-the-badge&logo=github) ![Paraná](https://img.shields.io/badge/Paran%C3%A1-Brasil-24794E?style=for-the-badge) ![Marcas](https://img.shields.io/badge/Marcas-61-C89B40?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-Cat%C3%A1logo-252525?style=for-the-badge&logo=json&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Contribua-1F2328?style=for-the-badge&logo=github) ![Paraná](https://img.shields.io/badge/Paran%C3%A1-Brasil-24794E?style=for-the-badge) ![Marcas](https://img.shields.io/badge/Marcas-80-C89B40?style=for-the-badge)
 
 **Catálogo brasileiro de marcas para sistemas financeiros, aplicações e interfaces.**
 
 [![Abrir galeria](https://img.shields.io/badge/Galeria-Consultar%20marcas-24794E?style=for-the-badge)](https://danielsartoreli.github.io/logos-parana/)
 
-**61 marcas · 54 referências diretas · 7 páginas de origem · 0 imagens de marcas distribuídas**
+**80 marcas · 73 referências diretas · 7 páginas de origem · 0 imagens de marcas distribuídas**
 
 **39 bandeiras regionais · 27 UFs e 12 municípios do Paraná**
 
@@ -24,7 +24,7 @@
 
 ## Sobre o projeto
 
-O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.4.0** reúne **61 marcas em 9 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de instituições com atuação ou vínculo regional, não um ranking econômico nem uma lista de CNPJs distintos.
+O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.5.0** reúne **80 marcas em 9 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de instituições com atuação ou vínculo regional, não um ranking econômico nem uma lista de CNPJs distintos.
 
 ## Explore o catálogo
 
@@ -38,7 +38,7 @@ O **Logos Paraná** nasceu para facilitar a identificação de empresas e servi�
 | <img src="assets/icons/comercio-beleza-casa.svg" width="20" height="20" alt="" /> Comércio, beleza e casa | **9** | O Boticário, Eudora, Quem disse, Berenice? |
 | <img src="assets/icons/transporte-pedagio.svg" width="20" height="20" alt="" /> Transporte e pedágio | **6** | URBS, Viação Garcia, EPR Litoral Pioneiro |
 | <img src="assets/icons/alimentacao.svg" width="20" height="20" alt="" /> Alimentação | **8** | Madero, McDonald’s, Burger King, Subway, KFC |
-| <img src="assets/icons/financas-cooperativas.svg" width="20" height="20" alt="" /> Finanças e cooperativas | **4** | Cresol, Sisprime do Brasil, Banco Bari |
+| <img src="assets/icons/financas-cooperativas.svg" width="20" height="20" alt="" /> Finanças e cooperativas | **23** | Nubank, C6 Bank, Itaú, Caixa, Sicredi, Cresol |
 
 ## Bandeiras do Brasil e do Paraná
 
@@ -76,14 +76,14 @@ Cada registro informa marca, categoria, site, fonte, situação da identificaç�
 
 ## Identidade visual das empresas
 
-A pesquisa original foi realizada em 26/12/2026; as expansões de telefonia e alimentação foram conferidas em 28/12/2026. O catálogo reúne **54 referências diretas** candidatas e **7 páginas institucionais** sem arquivo direto separado confirmado. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
+A pesquisa original foi realizada em 26/12/2026; as expansões de telefonia e alimentação foram conferidas em 28/12/2026 e a de finanças em 29/12/2026. O catálogo reúne **73 referências diretas** candidatas e **7 páginas institucionais** sem arquivo direto separado confirmado. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
 
 | Marca | Material de identidade visual | Imagem no catálogo |
 |:---|:---|:---|
 | Copel | [Identidade visual oficial](https://www.copel.com/site/institucional/identidade-visual/) | Pendente de confirmação da redistribuição |
 | Sanepar | [Manual da marca oficial](https://www.sanepar.com.br/manual-de-marca-sanepar) | Pendente de confirmação da redistribuição |
 
-A galeria oferece uma opção **Exibir logotipos de referência** para consultar 51 imagens externas conferidas visualmente em 28/12/2026. O navegador consulta a fonte original somente quando a opção é ativada; a imagem pode deixar de responder. O modo não altera o estado de redistribuição, não incorpora os arquivos nem autoriza sua reutilização. As marcas sem prévia exibem um marcador neutro sem iniciais. Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
+A galeria oferece uma opção **Exibir logotipos de referência** para consultar 70 referências de imagem externas (51 de 28/12/2026 e 19 de 29/12/2026). O navegador consulta a fonte original somente quando a opção é ativada; a imagem pode deixar de responder. O modo não altera o estado de redistribuição, não incorpora os arquivos nem autoriza sua reutilização. As marcas sem prévia exibem um marcador neutro sem iniciais. Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
 
 ## Catálogo
 
@@ -196,12 +196,34 @@ As cinco redes têm presença regional confirmada por páginas institucionais da
 </details>
 
 <details>
-<summary><img src="assets/icons/financas-cooperativas.svg" width="20" height="20" alt="" /> <strong>Finanças e cooperativas</strong> · 4 marcas</summary>
+<summary><img src="assets/icons/financas-cooperativas.svg" width="20" height="20" alt="" /> <strong>Finanças e cooperativas</strong> · 23 marcas</summary>
 
 - [Cresol](https://cresol.com.br/)
 - [Sisprime do Brasil](https://www.sisprimedobrasil.com.br/a-sisprime/)
 - [Banco Bari](https://bancobari.com.br/)
 - [Uniprime](https://www.uniprime.com.br/)
+
+- [Bradesco](https://banco.bradesco/)
+- [C6 Bank](https://www.c6bank.com.br/)
+- [Itaú](https://www.itau.com.br/)
+- [BTG Pactual](https://www.btgpactual.com/)
+- [Banco PAN](https://www.bancopan.com.br/)
+- [PicPay](https://picpay.com/pt-br/pf)
+- [Mercado Pago](https://www.mercadopago.com.br/)
+- [Banco do Brasil](https://www.bb.com.br/)
+- [Santander](https://www.santander.com.br/)
+- [PagBank](https://pagbank.com.br/)
+- [Banco Inter](https://inter.co/)
+- [Neon](https://neon.com.br/)
+- [Caixa Econômica Federal](https://www.caixa.gov.br/)
+- [Nubank](https://nubank.com.br/)
+- [InfinitePay](https://www.infinitepay.io/)
+- [99Pay](https://99app.com/99pay/)
+- [Sicoob](https://www.sicoob.com.br/)
+- [Sicredi](https://www.sicredi.com.br/home/)
+- [Banco Safra](https://www.safra.com.br/)
+
+As 19 novas marcas incluem os 15 conglomerados/instituições do grupo Top 15 por número de clientes do [Banco Central, 3º trimestre de 2026](https://www3.bcb.gov.br/ranking/) (BTG Pactual e Banco PAN como marcas distintas; InfinitePay como marca da CloudWalk), além de Sicoob, Sicredi e Safra. O grupo inclui instituições de pagamento, não só bancos. A ordem da página do BC é por reclamações, não por popularidade. Veja a [metodologia do recorte](docs/bancos-brasileiros.md).
 
 </details>
 
@@ -209,6 +231,7 @@ As cinco redes têm presença regional confirmada por páginas institucionais da
 
 - [x] Seleção editorial inicial de 50 marcas.
 - [x] Expandir o catálogo com seis marcas de telefonia móvel e categoria própria de telefonia e internet.
+- [x] Incluir 19 marcas financeiras nacionais e referências para integração de lançamentos.
 - [x] Catálogo JSON e identidade visual do projeto.
 - [ ] Validar CNPJs na Receita Federal, distinguindo marcas, grupos e filiais.
 - [x] Confirmar acesso direto aos sites das 50 marcas iniciais, inclusive Ligga e Cresol.
