@@ -28,3 +28,16 @@ test('five food chains and recovered existing references are tied to identifiabl
   }
   assert.equal(brands.filter(b=>b.category==='Alimentação').length,8);
 });
+
+test('finance expansion has 19 new brands and 19 reviewed external references', () => {
+  const ids=['bradesco','c6-bank','itau','btg-pactual','banco-pan','picpay','mercado-pago','banco-do-brasil','santander','pagbank','banco-inter','neon','caixa','nubank','infinitepay','99pay','sicoob','sicredi','safra'];
+  const finance=brands.filter(b=>b.category==='Finanças e cooperativas');
+  assert.equal(finance.length,23);
+  for(const id of ids){
+    const b=finance.find(b=>b.id===id);
+    assert.ok(b,id);
+    assert.equal(b.logo.local_path,null);
+    assert.equal(isAvailable(b),false);
+    assert.equal(Boolean(visualReference(b,previews)),true,id);
+  }
+});

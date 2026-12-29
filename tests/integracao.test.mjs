@@ -47,7 +47,7 @@ test('recognizes precise mobile bill and recharge descriptions', () => {
     assert.equal(brand?.id,id,description);
     assert.equal(approvedLogo(brand),null);
   }
-  for (const description of ['Pagamento Nubank','Pagamento Inter','Recarga Correios','Compra de telefone','Fatura Vivo e TIM','recarga de celular']) {
+  for (const description of ['Recarga Correios','Compra de telefone','Fatura Vivo e TIM','recarga de celular']) {
     assert.equal(findTransactionBrand(catalog,description),null,description);
   }
 });
@@ -57,4 +57,22 @@ test('recognizes explicitly identified food purchases without guessing generic a
     assert.equal(findTransactionBrand(catalog,description)?.id,id);
   }
   assert.equal(findTransactionBrand(catalog,'Pagamento BK'),null);
+});
+
+test('recognizes new financial institutions without confusing mobile brands', () => {
+  for(const [description,id] of [
+    ['C6 Bank','c6-bank'], ['Cartão C6','c6-bank'], ['Fatura Banco C6 12/2026','c6-bank'],
+    ['Pagamento Nubank','nubank'], ['Fatura Itaúcard','itau'], ['Boleto Caixa Econômica Federal','caixa'],
+    ['Pagamento Banco do Brasil','banco-do-brasil'], ['Pix Mercado Pago','mercado-pago'],
+    ['Fatura Banco Inter','banco-inter'], ['Pagamento Inter','banco-inter'], ['Pagamento InterCel','inter-cel'],
+    ['Mensalidade Nu Cel','nucel'], ['Pagamento PagSeguro','pagbank'], ['Pix 99Pay','99pay'],
+    ['Fatura Banco Safra','safra'], ['Cartão BTG','btg-pactual'], ['Recarga PicPay','picpay']
+  ]) {
+    const brand=findTransactionBrand(catalog,description);
+    assert.equal(brand?.id,id,description);
+    assert.equal(approvedLogo(brand),null);
+  }
+  for(const text of ['Fatura C6 e Nubank','99','Pagamento de cartão de terceiros','Inter desconto','Pix para fornecedor do C6']) {
+    assert.equal(findTransactionBrand(catalog,text),null,text);
+  }
 });

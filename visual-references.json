@@ -1,5 +1,5 @@
 {
-  "note": "Referências visuais externas conferidas para consulta opcional; não são autorizações de redistribuição, cópias locais ou liberação comercial.",
+  "note": "Referências visuais externas conferidas para consulta opcional, incluindo fontes institucionais e coleções públicas identificadas; não são autorizações de redistribuição, cópias locais ou liberação comercial.",
   "previews": {
     "copel": {
       "url": "https://www.copel.com/site/wp-content/uploads/2021/12/logo-copel-branco.png",
@@ -305,6 +305,120 @@
       "url": "https://www.urbs.curitiba.pr.gov.br/portal/wp-content/uploads/2024/03/logo-urbs-cinza.svg",
       "source": "https://www.urbs.curitiba.pr.gov.br/portal/",
       "checked_at": "2026-12-28",
+      "background": "light"
+    },
+    "bradesco": {
+      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BBDC.png",
+      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BBDC.png",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "c6-bank": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Logo_C6_Bank.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_C6_Bank.svg",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "itau": {
+      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/ITUB.png",
+      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/ITUB.png",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "btg-pactual": {
+      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BPAC.png",
+      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BPAC.png",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "banco-pan": {
+      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BPAN.png",
+      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BPAN.png",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "picpay": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Logotipo_do_PicPay.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logotipo_do_PicPay.svg",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "mercado-pago": {
+      "url": "https://http2.mlstatic.com/frontend-assets/dx-template-lib/assets/logo-mercadopago.svg",
+      "source": "https://dnsgurus.com/url-inspect/labs.mercadopago.com",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "banco-do-brasil": {
+      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BBAS.png",
+      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BBAS.png",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "santander": {
+      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/SANB.png",
+      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/SANB.png",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "pagbank": {
+      "url": "https://acq-static-pages.pagseguro.com.br/static-pages/website/website-home-pages/_next/static/media/logo-pagbank-negative-filled-20.4c996066.svg",
+      "source": "https://pagbank.com.br/",
+      "checked_at": "2026-12-29",
+      "background": "dark"
+    },
+    "banco-inter": {
+      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BIDI.png",
+      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BIDI.png",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "neon": {
+      "url": "https://neon.com.br/apple-icon.png?apple-icon.430by4c8blitb.png",
+      "source": "https://neon.com.br/",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "caixa": {
+      "url": "https://raw.githubusercontent.com/matheuscuba/icones-bancos-brasileiros/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/caixa.svg",
+      "source": "https://github.com/matheuscuba/icones-bancos-brasileiros/blob/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/caixa.svg",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "nubank": {
+      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/NUBR.png",
+      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/NUBR.png",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "infinitepay": {
+      "url": "https://cdn.prod.website-files.com/65c1399ac999a342139b5069/65c1399ac999a342139b5434_logo_brlc_preto.svg",
+      "source": "https://www.infinitepay.io/",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "sicoob": {
+      "url": "https://www.sicoob.com.br/o/sicoob-theme/images/favicon/android-icon-192x192.png",
+      "source": "https://www.sicoob.com.br/",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "sicredi": {
+      "url": "https://raw.githubusercontent.com/matheuscuba/icones-bancos-brasileiros/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/sicredi.svg",
+      "source": "https://github.com/matheuscuba/icones-bancos-brasileiros/blob/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/sicredi.svg",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "safra": {
+      "url": "https://raw.githubusercontent.com/matheuscuba/icones-bancos-brasileiros/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/safra.svg",
+      "source": "https://github.com/matheuscuba/icones-bancos-brasileiros/blob/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/safra.svg",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "99pay": {
+      "url": "https://images.ctfassets.net/x9sul3ikm35w/5RxYvduD66mlnDwKVzdQ3Z/09e068d7ba9a75661263aa1fb68d3be8/Placeholder__14_.png",
+      "source": "https://99app.com/imprensa/",
+      "checked_at": "2026-12-29",
       "background": "light"
     }
   }

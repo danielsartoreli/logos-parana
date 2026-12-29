@@ -29,8 +29,25 @@ const transactionAliases = Object.freeze({
   'inter-cel': ['intercel'],
   mcdonalds: ['mc donalds', 'mc donald s'],
   'burger-king': ['burguer king'],
+  'c6-bank': ['c6', 'banco c6'],
+  itau: ['itaucard', 'itau unibanco', 'banco itau'],
+  'btg-pactual': ['btg', 'btg banking'],
+  'banco-pan': ['pan', 'banco pan'],
+  bradesco: ['banco bradesco'],
+  'banco-do-brasil': ['bb'],
+  santander: ['banco santander'],
+  'banco-inter': ['inter', 'inter bank'],
+  caixa: ['caixa', 'caixa economica', 'caixa tem', 'cef'],
+  nubank: ['nu bank', 'nu pagamentos'],
+  pagbank: ['pagseguro', 'pag seguro', 'pag bank'],
+  picpay: ['pic pay'],
+  'mercado-pago': ['mercadopago'],
+  neon: ['neon pagamentos'],
+  infinitepay: ['infinite pay', 'cloudwalk'],
+  '99pay': ['99 pay'],
+  safra: ['safra'],
 });
-const transactionPrefix = /^(?:fatura|pagamento|pix|debito|compra|boleto|conta|mensalidade|tarifa|recarga)(?: (?:de|da|do|para))? /;
+const transactionPrefix = /^(?:fatura|pagamento|pix|debito|compra|boleto|conta|mensalidade|tarifa|recarga|cartao)(?: (?:de|da|do|para))? /;
 const numericSuffix = /(?: (?:0?[1-9]|1[0-2]) (?:19|20)\d{2}| (?:19|20)\d{2} (?:0?[1-9]|1[0-2]))$/;
 
 export function findTransactionBrand(catalog, value) {
