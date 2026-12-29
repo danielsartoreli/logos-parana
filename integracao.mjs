@@ -46,8 +46,37 @@ const transactionAliases = Object.freeze({
   infinitepay: ['infinite pay', 'cloudwalk'],
   '99pay': ['99 pay'],
   safra: ['safra'],
+  'prime-video': ['amazon prime video','amazon prime','primevideo'],
+  'disney-plus': ['disney plus'],
+  'hbo-max': ['hbo','max streaming'],
+  globoplay: ['globo play'],
+  'apple-tv': ['apple tv plus'],
+  'paramount-plus': ['paramount plus'],
+  'youtube-premium': ['youtube','yt premium'],
+  'youtube-music': ['yt music'],
+  spotify: ['spotify premium'],
+  'amazon-music': ['amazon music unlimited'],
+  'apple-music': ['apple music individual','apple music familiar'],
+  'claro-tv-plus': ['claro tv plus'],
+  'sky-plus': ['sky plus','sky mais'],
+  chatgpt: ['chat gpt','chatgpt plus','chatgpt pro','chatgpt business','chatgpt team'],
+  codex: ['openai codex'],
+  claude: ['claude pro','claude max'],
+  'claude-code': ['anthropic claude code'],
+  gemini: ['gemini','gemini advanced','gemini pro'],
+  antigravity: ['antigravity','antgravty'],
+  'github-copilot': ['github copilot pro'],
+  'microsoft-copilot': ['microsoft copilot pro'],
+  perplexity: ['perplexity pro'],
+  grok: ['supergrok'],
+  mistral: ['mistral','le chat','mistral ai'],
+  'adobe-firefly': ['firefly'],
+  canva: ['canva pro'],
+  'hugging-face': ['huggingface'],
+  'nvidia-nim': ['nvidia nim api'],
+  openrouter: ['open router'],
 });
-const transactionPrefix = /^(?:fatura|pagamento|pix|debito|compra|boleto|conta|mensalidade|tarifa|recarga|cartao)(?: (?:de|da|do|para))? /;
+const transactionPrefix = /^(?:fatura|pagamento|pix|debito|compra|boleto|conta|mensalidade|tarifa|recarga|cartao|assinatura)(?: (?:de|da|do|para))? /;
 const numericSuffix = /(?: (?:0?[1-9]|1[0-2]) (?:19|20)\d{2}| (?:19|20)\d{2} (?:0?[1-9]|1[0-2]))$/;
 
 export function findTransactionBrand(catalog, value) {
