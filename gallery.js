@@ -1,6 +1,6 @@
 import { categoriesOf, filterBrands, isAvailable, localLogo, parseCatalog, safeExternalUrl, referenceType, referenceStats } from './catalog.js';
 
-import { visualReference } from './visual-references.js';
+import { visualReference } from './visual-references.js?v=20261229-1';
 
 const byId = (id) => document.getElementById(id);
 const results = byId('results');
@@ -50,6 +50,7 @@ function createCard(brand) {
       img.referrerPolicy = 'no-referrer';
       logo.className = 'card-logo visual-logo';
       if (preview && external.background === 'dark') logo.classList.add('dark-logo');
+      if (preview && external.background === 'copel-orange') logo.classList.add('copel-orange-logo');
       img.addEventListener('error', () => {
         fallback('Imagem indisponível');
         const retry = element('button','preview-retry','Tentar novamente');
