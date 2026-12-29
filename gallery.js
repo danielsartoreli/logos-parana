@@ -35,23 +35,33 @@ function createCard(brand) {
   const file = localLogo(brand.logo);
   const external = visualReference(brand, previews);
   const preview = !file && showPreviews && external;
+  const sharedReference = brand.logo?.kind === 'shared_brand_reference';
   function fallback(message) {
     logo.className = 'card-logo placeholder';
     logo.replaceChildren(element('span','placeholder-icon','◇'),element('span','placeholder-label',message));
   }
   if (file || preview) {
-    const img = document.createElement('img');
-    img.alt = 'Logotipo de ' + brand.name + (preview ? ' (referência externa)' : '');
-    img.loading = 'lazy';
-    img.decoding = 'async';
-    img.referrerPolicy = 'no-referrer';
-    logo.classList.add('visual-logo');
-    if (preview && external.background === 'dark') logo.classList.add('dark-logo');
-    img.addEventListener('error', () => {
-      fallback('Imagem indisponível');
-    }, { once: true });
-    img.src = file ? './' + file : external.url;
-    logo.append(img);
+    const source = file ? './' + file : external.url;
+    function loadImage() {
+      const img = document.createElement('img');
+      img.alt = (preview && sharedReference ? 'Referência compartilhada para ' : 'Logotipo de ') + brand.name + (preview ? ' (referência externa)' : '');
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.referrerPolicy = 'no-referrer';
+      logo.className = 'card-logo visual-logo';
+      if (preview && external.background === 'dark') logo.classList.add('dark-logo');
+      img.addEventListener('error', () => {
+        fallback('Imagem indisponível');
+        const retry = element('button','preview-retry','Tentar novamente');
+        retry.type = 'button';
+        retry.setAttribute('aria-label','Tentar carregar logotipo de ' + brand.name);
+        retry.addEventListener('click',loadImage,{ once:true });
+        logo.append(retry);
+      }, { once:true });
+      img.src = source;
+      logo.replaceChildren(img);
+    }
+    loadImage();
   } else {
     fallback(external ? 'Prévia externa' : 'Sem prévia');
   }
@@ -59,7 +69,7 @@ function createCard(brand) {
   heading.append(element('h3','',brand.name),element('p','card-category',brand.category));
   upper.append(logo,heading);
   const badgeText = file ? 'Logotipo disponível' :
-    preview ? 'Referência visual · sem licença confirmada' :
+    preview ? (sharedReference ? 'Marca compartilhada · sem licença confirmada' : 'Referência visual · sem licença confirmada') :
     brand.logo?.redistribution === 'pendente_de_verificacao' ? 'Redistribuição pendente' : 'Logotipo não disponibilizado';
   const badge = element('span', file ? 'status available' : 'status', badgeText);
   const type = referenceType(brand.logo);

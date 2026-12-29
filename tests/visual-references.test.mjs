@@ -8,9 +8,9 @@ const {previews} = JSON.parse(await readFile(new URL('../visual-references.json'
 test('every visual reference is tied to a known catalog brand and never implies file availability', ()=>{
   const ids = brands.filter(b=>visualReference(b,previews)).map(b=>b.id);
   assert.equal(ids.length,Object.keys(previews).length);
-  assert.ok(ids.length>=40);
+  assert.equal(ids.length, brands.length);
   for(const id of ['copel','sanepar','claro','tim']) assert.ok(ids.includes(id));
-  for(const id of ['ligga','tozetto','compagas']) assert.ok(!ids.includes(id));
+  for(const id of ['ligga','tozetto','compagas']) assert.ok(ids.includes(id));
   assert.ok(brands.every(b=>!isAvailable(b)));
 });
 test('rejects references with unrelated URLs, invalid schemes, credentials and backgrounds', ()=>{
@@ -51,5 +51,18 @@ test('streaming and AI groups have validated external references but no redistri
       assert.equal(b.logo.local_path,null);
       assert.equal(isAvailable(b),false);
     }
+  }
+});
+
+test('updated identities and shared mobile references are explicit', () => {
+  const get=id=>brands.find(b=>b.id===id);
+  assert.equal(get('caixa').brand_guide,'https://marca.caixa.gov.br/caixa/marca');
+  assert.match(get('caixa').logo.url,/marca-tagline-positiva\.svg$/);
+  assert.match(get('caixa').logo.permission_note,/azul e laranja/);
+  assert.equal(get('nucel').logo.url,get('nubank').logo.url);
+  assert.equal(get('inter-cel').logo.url,get('banco-inter').logo.url);
+  for(const id of ['nucel','inter-cel']) {
+    assert.equal(get(id).logo.kind,'shared_brand_reference');
+    assert.match(get(id).logo.permission_note,/não é logotipo exclusivo|não um logotipo exclusivo/);
   }
 });

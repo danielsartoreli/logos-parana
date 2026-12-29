@@ -1,315 +1,315 @@
 {
-  "note": "Referências visuais externas conferidas para consulta opcional, incluindo fontes institucionais e coleções públicas identificadas; não são autorizações de redistribuição, cópias locais ou liberação comercial.",
+  "note": "Referências visuais externas verificadas em 29/12/2026 para consulta opcional; imagens institucionais, ícones de aplicativos e referências compartilhadas identificadas. Não são autorização de redistribuição.",
   "previews": {
     "copel": {
       "url": "https://www.copel.com/site/wp-content/uploads/2021/12/logo-copel-branco.png",
       "source": "https://www.copel.com/site/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "dark"
     },
     "sanepar": {
       "url": "https://www.sanepar.com.br/sites/default/files/header/logo.png",
       "source": "https://www.sanepar.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "sercomtel": {
       "url": "https://www.sercomtel.com.br/site/views/_assets/images/logo.png",
       "source": "https://www.sercomtel.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "ampernet": {
       "url": "https://site.ampernet.com.br/site/dev/img/logo/logo.png",
       "source": "https://site.ampernet.com.br/site/central",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "super-muffato": {
       "url": "https://muffatosupermercados.vtexassets.com/assets/vtex/assets-builder/muffatosupermercados.store-theme/0.0.211/images/header/logo-desktop___09b79027faa6a7802dfbbbdc27227c8e.svg",
       "source": "https://www.supermuffato.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "max-atacadista": {
-      "url": "https://www.maxatacadista.com.br/assets/svg/logo-muffato-max-atacadista.svg",
-      "source": "https://www.maxatacadista.com.br/",
-      "checked_at": "2026-12-28",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/65/ac/ba65ac96-8f01-7222-b913-2124ec90c3c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/max-atacadista/id1503207064?uo=4",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "condor": {
-      "url": "https://edge.osuper.com.br/xnhU_BDtlmvHdaCo-VODuSiUNHo=/600x0/smart/https://osuper-ecommerce-condor.s3.sa-east-1.amazonaws.com/0128b0a3-logoredecondor.png",
-      "source": "https://www.condor.com.br/",
-      "checked_at": "2026-12-28",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/e5/af/8de5af6f-8d81-5345-e929-4fd5a0331b7b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/app-clube-condor/id6446367529?uo=4",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "festval": {
       "url": "https://superfestval.com.br/img/logo-curitiba.svg",
       "source": "https://www.superfestval.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "dark"
     },
     "jacomar": {
       "url": "https://www.jacomar.com.br/imagens/header/logo.png",
       "source": "https://www.jacomar.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "amigao-supermercados": {
       "url": "https://amigao.vtexassets.com/assets/vtex.file-manager-graphql/images/34287470-f3ca-4038-91bd-7ceb844ddbc3___0abea6b1ee2a173047fb785f5508ff38.png",
       "source": "https://www.amigao.com/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "rio-verde-supermercados": {
       "url": "https://www.rederioverde.com.br/assets/logo-rio-verde.png",
       "source": "https://www.rederioverde.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "agricer": {
       "url": "https://static.wixstatic.com/media/c4bee6_ae025e813f0b42f5bb60a9faac78c272~mv2.png/v1/fill/w_129,h_92,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Agricer%20Supermercados%202.png",
       "source": "https://www.agricer.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "italo-supermercados": {
       "url": "https://cdn-media.big2be.com/media/italo/visual-identity/1792026729676_d37fda6d13f5d07e.png",
       "source": "https://loja.superitalo.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "dark"
     },
     "nissei": {
       "url": "https://www.farmaciasnissei.com.br/media/logo/logo-nissei.webp",
       "source": "https://www.farmaciasnissei.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "morifarma": {
       "url": "https://io.convertiez.com.br/s/morifarma/img/logo.png",
       "source": "https://www.morifarma.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "callfarma": {
       "url": "https://www.callfarma.com.br/_next/image?url=%2Fcallfarma%2Flogo-2024.png&w=640&q=75",
       "source": "https://www.callfarma.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "farmacias-vale-verde": {
       "url": "https://cdn.bitrix24.com.br/b28796491/landing/354/354f979c13d42fdc17a484b5df3e13e6/valeverde_1x.png",
       "source": "https://farmaciasvaleverde.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "farmacias-unipreco": {
       "url": "https://io.convertiez.com.br/s/farmaciasunipreco/img/logo.svg?1cd2113e51e3",
       "source": "https://www.farmaciasunipreco.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "parana-clinicas": {
       "url": "https://www.paranaclinicas.com.br/wp-content/uploads/2017/07/logo.png",
       "source": "https://www.paranaclinicas.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "frischmann-aisengart": {
       "url": "https://assets-sites.dasa.com.br/strapilabfa/labfa_logo_svg_019067fbb0/labfa_logo_svg_019067fbb0.svg",
       "source": "https://labfa.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "hospital-pequeno-principe": {
-      "url": "https://pequenoprincipe.org.br/wp-content/themes/hpp/assets/images/logo_100.png",
-      "source": "https://pequenoprincipe.org.br/",
-      "checked_at": "2026-12-28",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/f0/e8/52f0e879-3999-7b42-ec20-51dd937e11ad/AppIcon-0-0-1x_U007emarketing-0-11-0-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/hospital-pequeno-pr%C3%ADncipe/id6499266841?uo=4",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "hospital-sao-marcelino-champagnat": {
       "url": "https://hospitalmarcelino.com.br/wp-content/uploads/2022/01/logo_horiz_color-1024x343.png",
       "source": "https://hospitalmarcelino.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "hospital-santa-cruz": {
       "url": "https://wp.rededorsaoluiz.com.br/wp-content/uploads/sites/73/2025/01/Logo-Santa-Cruz-2024.svg",
       "source": "https://www.rededorsaoluiz.com.br/hospital/santa-cruz/o-hospital/sobre/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "o-boticario": {
       "url": "https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/47/logo.svg",
       "source": "https://www.boticario.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "eudora": {
       "url": "https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/46/logo.svg",
       "source": "https://www.eudora.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "quem-disse-berenice": {
       "url": "https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/45/logo.svg",
       "source": "https://www.quemdisseberenice.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "gazin": {
       "url": "https://ecommerce30032022.blob.core.windows.net/e-commerce/midias/imagens/2024/05/2c05fbca-55c3-419c-9d01-f5c07cc7da38.png",
       "source": "https://www.gazin.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "lojas-mm": {
       "url": "https://lojamm.vtexassets.com/assets/vtex/assets-builder/lojamm.store-theme/10.5.83/icons/header-new-logo___cc29607809fee0d2fdc9fdae175d7b1d.svg",
       "source": "https://www.lojasmm.com/portateis/d",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "dark"
     },
     "daju": {
       "url": "https://daju.fbitsstatic.net/sf/img/daju-logo-roxo.png?theme=main&v=202612221702&w=",
       "source": "https://www.daju.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "nichele": {
       "url": "https://tfbmsm.vtexassets.com/assets/vtex.file-manager-graphql/images/ed660b3f-db5c-49f4-87c8-084e20c2e6fd___0a59445b2b28ac6c3d1c035814c95350.svg",
       "source": "https://www.nichele.com.br/institucional/sobre",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "madeiramadeira": {
       "url": "https://www.datocms-assets.com/29255/1678284879-madeiramadeira.svg",
       "source": "https://www.madeiramadeira.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "viacao-garcia": {
-      "url": "https://gbs-strapi.s3.us-east-1.amazonaws.com/LOGO_VG_f6bc6c2ad2.svg",
+      "url": "https://gbs-strapi.s3.us-east-1.amazonaws.com/LOGO_VG_1_a2abd936fa.png",
       "source": "https://www.viacaogarcia.com.br/",
-      "checked_at": "2026-12-28",
-      "background": "dark"
+      "checked_at": "2026-12-29",
+      "background": "light"
     },
     "epr-litoral-pioneiro": {
       "url": "https://eprlpioneiro.com.br/wp-content/uploads/2025/07/eprlitoral-logo1.png",
       "source": "https://eprlpioneiro.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "princesa-dos-campos": {
       "url": "https://gbs-strapi.s3.us-east-1.amazonaws.com/logo_princesa_dos_campos_32a76c23ff.svg",
       "source": "https://www.princesadoscampos.com.br/passagem-de-onibus",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "dark"
     },
     "viacao-graciosa": {
       "url": "https://irp.cdn-website.com/3147a3f3/dms3rep/multi/opt/graciosa-logo-verde-384h.png",
       "source": "https://www.viacaograciosa.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "expresso-nordeste": {
       "url": "https://www.expnordeste.com.br/img/logo.png",
       "source": "https://www.expnordeste.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "dark"
     },
     "cresol": {
-      "url": "https://cresol.com.br/wp-content/uploads/2022/04/Logo-horizontal-branco.svg",
-      "source": "https://cresol.com.br/",
-      "checked_at": "2026-12-28",
-      "background": "dark"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/ce/a7/c8cea7e3-43e9-5ac2-c3d9-856f21c7e2cb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/cresol/id1090517754?uo=4",
+      "checked_at": "2026-12-29",
+      "background": "light"
     },
     "sisprime-do-brasil": {
-      "url": "https://www.sisprimedobrasil.com.br/wp-content/themes/skeleton/images/logo.svg",
-      "source": "https://www.sisprimedobrasil.com.br/a-sisprime/",
-      "checked_at": "2026-12-28",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/13/27/921327f9-a84d-c2b9-4bb0-88d533cf092d/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/sisprime-do-brasil/id1058365566?uo=4",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "banco-bari": {
       "url": "https://bancobari.com.br/logo-banco-bari.png",
       "source": "https://bancobari.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "uniprime": {
       "url": "https://uniprime.com.br/themes/oficial/images/logo-uniprime-white.png",
       "source": "https://www.uniprime.com.br/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "dark"
     },
     "claro": {
       "url": "https://www.claro.com.br/files/104379/x/4e0cdf35df/claro.svg?sq=75",
       "source": "https://www.claro.com.br/mapa-de-cobertura",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "dark"
     },
     "tim": {
       "url": "https://www.tim.com.br/themes/custom/timbrasil/logo.svg",
       "source": "https://www.tim.com.br/para-voce/cobertura-e-roaming/mapa-de-cobertura",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "dark"
     },
     "mcdonalds": {
       "url": "https://mcd-landings-q-static.appmcdonalds.com/uploads-quality/48px_86952f326f.svg",
       "source": "https://www.mcdonalds.com.br/restaurantes/curitiba/curitiba-downtown-drive-cwb-cwb",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "burger-king": {
-      "url": "https://jockeyplaza.com.br/wp-content/uploads/2022/01/BURGUER-KING.jpg",
-      "source": "https://jockeyplaza.com.br/gastronomia/burger-king/",
-      "checked_at": "2026-12-28",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/1e/3a/481e3a17-d83a-99f2-951c-3d3a2c675596/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/burger-king-brasil/id1295116265?uo=4",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "subway": {
       "url": "https://newsroom.subway.com/image/Subway+Hi-Res+Logo_asset_thumbnail.png",
       "source": "https://newsroom.subway.com/Logos",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "kfc": {
       "url": "https://shoppingmueller.com.br/wp-content/uploads/2021/11/KFC.png",
       "source": "https://shoppingmueller.com.br/loja/kfc/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "pizza-hut": {
       "url": "https://www.pizzahut.com.br/assets/images/new-brand/logo-pizzahut.png",
       "source": "https://www.pizzahut.com.br/guest",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "dark"
     },
     "madero": {
       "url": "https://master.restaurantemadero.com.br/assets/site/images/app-logo.png",
       "source": "https://www.restaurantemadero.com.br/pt/arquivo",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "jeronimo-burger": {
       "url": "https://shoppingmueller.com.br/wp-content/uploads/2021/10/Imagem-34.png",
       "source": "https://shoppingmueller.com.br/loja/jeronimo/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "vivo": {
-      "url": "https://shoppingmueller.com.br/wp-content/uploads/2021/11/vivo-1.png",
-      "source": "https://shoppingmueller.com.br/loja/vivo/",
-      "checked_at": "2026-12-28",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/74/c4/5774c458-c355-27cf-12ba-441900781702/VivoMovelBR-AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/vivo-fatura-suporte-e-mais/id475915064?uo=4",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "urbs": {
       "url": "https://www.urbs.curitiba.pr.gov.br/portal/wp-content/uploads/2024/03/logo-urbs-cinza.svg",
       "source": "https://www.urbs.curitiba.pr.gov.br/portal/",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "background": "light"
     },
     "bradesco": {
-      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BBDC.png",
-      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BBDC.png",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/ec/6a/2fec6a9a-5d58-a029-cb19-bb95750f0da8/AppIcon-0-0-1x_U007ephone-0-11-0-sRGB-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/banco-bradesco/id336954985?uo=4",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -320,20 +320,20 @@
       "background": "light"
     },
     "itau": {
-      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/ITUB.png",
-      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/ITUB.png",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/04/27/28042738-3ba7-980a-e3dd-e2741c39157e/Varejo-AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/banco-ita%C3%BA-conta-cart%C3%A3o-e/id474505665?uo=4",
       "checked_at": "2026-12-29",
       "background": "light"
     },
     "btg-pactual": {
-      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BPAC.png",
-      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BPAC.png",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/4c/c1/bf4cc183-9a77-0270-fbfa-d82adba5c5a1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/btg-pactual-banking/id1467956990?uo=4",
       "checked_at": "2026-12-29",
       "background": "light"
     },
     "banco-pan": {
-      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BPAN.png",
-      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BPAN.png",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/4e/dc/2c4edcdb-5c75-b1af-4525-f48a9dac69dc/AppIcon_Banco_PAN-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/banco-pan-conta-cart%C3%A3o-e/id1410400504?uo=4",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -350,8 +350,8 @@
       "background": "light"
     },
     "banco-do-brasil": {
-      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BBAS.png",
-      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BBAS.png",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/cf/58/19cf584e-8edf-4892-84b7-79e94c840d63/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/bb-banco-cart%C3%A3o-cr%C3%A9dito/id330984271?uo=4",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -368,8 +368,8 @@
       "background": "dark"
     },
     "banco-inter": {
-      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BIDI.png",
-      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/BIDI.png",
+      "url": "https://static.bancointer.com.br/blog/images/0234e7aa235244759b77f4f5c444fdbd_inter-logo.jpg",
+      "source": "https://blog.inter.co/novo-logo-inter-muda-marca-e-se-consolida-como-super-app-financeiro/",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -380,14 +380,14 @@
       "background": "light"
     },
     "caixa": {
-      "url": "https://raw.githubusercontent.com/matheuscuba/icones-bancos-brasileiros/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/caixa.svg",
-      "source": "https://github.com/matheuscuba/icones-bancos-brasileiros/blob/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/caixa.svg",
+      "url": "https://cdn.prod.website-files.com/6aa15d02b43e4dbf9ba45592/6ac58aee11a82931c942ddf7_marca-tagline-positiva.svg",
+      "source": "https://marca.caixa.gov.br/caixa/marca",
       "checked_at": "2026-12-29",
       "background": "light"
     },
     "nubank": {
-      "url": "https://raw.githubusercontent.com/thefintz/icones-b3/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/NUBR.png",
-      "source": "https://github.com/thefintz/icones-b3/blob/7dec1103464811f6bd6782aa5f3ff50abbfbc08e/icones/NUBR.png",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/33/53/1f3353c9-ebc1-8246-ea27-555aa485ddac/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/nubank-conta-cart%C3%A3o-e-mais/id814456780?uo=4",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -404,14 +404,14 @@
       "background": "light"
     },
     "sicredi": {
-      "url": "https://raw.githubusercontent.com/matheuscuba/icones-bancos-brasileiros/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/sicredi.svg",
-      "source": "https://github.com/matheuscuba/icones-bancos-brasileiros/blob/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/sicredi.svg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/a8/42/98a842fe-7444-876c-c5c8-6dde477c058b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/sicredi-para-smartphone/id1041468908?uo=4",
       "checked_at": "2026-12-29",
       "background": "light"
     },
     "safra": {
-      "url": "https://raw.githubusercontent.com/matheuscuba/icones-bancos-brasileiros/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/safra.svg",
-      "source": "https://github.com/matheuscuba/icones-bancos-brasileiros/blob/f3e5b18efc30d351edc1cca9d3e58cb862235270/src/512/safra.svg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/32/ed/9432ed7a-7944-6291-f624-d4621739012c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/safra-investimentos-e-conta/id422705275?uo=4",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -452,8 +452,8 @@
       "background": "light"
     },
     "apple-tv": {
-      "url": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/apple-tv-plus.png",
-      "source": "https://github.com/homarr-labs/dashboard-icons/blob/a3b1928ca23eb004d33577c7473474aeb0d58bef/png/apple-tv-plus.png",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/74/61/a274610a-1537-0429-df1b-afacfad5a478/tvCalistoga-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/apple-tv/id1174078549?uo=4",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -608,8 +608,8 @@
       "background": "light"
     },
     "grok": {
-      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/grok.webp",
-      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/grok.webp",
+      "url": "https://grok.com/images/apple-touch-icon.png",
+      "source": "https://grok.com/",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -632,8 +632,8 @@
       "background": "light"
     },
     "cursor": {
-      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/cursor.webp",
-      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/cursor.webp",
+      "url": "https://cursor.com/marketing-static/apple-touch-icon-light.png",
+      "source": "https://cursor.com/",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -644,8 +644,8 @@
       "background": "light"
     },
     "groq": {
-      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/groq.webp",
-      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/groq.webp",
+      "url": "https://groq.com/apple-touch-icon.png",
+      "source": "https://groq.com/",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -710,8 +710,8 @@
       "background": "light"
     },
     "hugging-face": {
-      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/huggingface-color.webp",
-      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/huggingface-color.webp",
+      "url": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      "source": "https://huggingface.co/",
       "checked_at": "2026-12-29",
       "background": "light"
     },
@@ -722,14 +722,74 @@
       "background": "light"
     },
     "openrouter": {
-      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/openrouter-color.webp",
-      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/openrouter-color.webp",
+      "url": "https://openrouter.ai/favicon/glyph.png",
+      "source": "https://openrouter.ai/",
       "checked_at": "2026-12-29",
       "background": "light"
     },
     "notebooklm": {
-      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/notebooklm.webp",
-      "source": "https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/notebooklm.webp",
+      "url": "https://www.gstatic.com/tailwind/_/static/branding/v6/light_mode/favicon/favicon-32x32.png",
+      "source": "https://notebook.google.com/",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "compagas": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/1f/23/331f2318-b0cc-3ea0-56f2-f712270b4597/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/compagas-virtual/id6511159828?uo=4",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "ligga": {
+      "url": "https://wp.liggavc.com.br/wp-content/uploads/2026/09/logo-ligga-laranja.svg",
+      "source": "https://liggavc.com.br/",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "tozetto": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/c4/b4/b5c4b4c0-ea7e-2991-5993-2ba71629fa9f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/supermercados-tozetto/id1529101314?uo=4",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "unimed-curitiba": {
+      "url": "https://www.unimedcuritiba.com.br/sites/default/files/public/inline-images/unimed-curitiba_box-pinheiro-920px_logo.png",
+      "source": "https://www.unimedcuritiba.com.br/logotipo-unimed-curitiba-2023",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "nossa-saude": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/e6/1e/52e61e66-81c7-f499-4e69-fdd7c619ee33/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/nossa-sa%C3%BAde/id1434690602?uo=4",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "balaroti": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/ba/75/52ba7557-0605-760c-662d-17be0dfe2ea3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/balaroti-app/id6444110620?uo=4",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "baggio-pizzeria": {
+      "url": "https://www.pizzariabaggio.com.br/storage/favicon/favicon-10-29-04.webp",
+      "source": "https://pizzariabaggio.com.br/",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "correios-celular": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/cc/bd/a4ccbd9c-c349-c3cd-d691-89e66f40f98f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/correios-celular/id1339687909?uo=4",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "nucel": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/33/53/1f3353c9-ebc1-8246-ea27-555aa485ddac/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "source": "https://apps.apple.com/br/app/nubank-conta-cart%C3%A3o-e-mais/id814456780?uo=4",
+      "checked_at": "2026-12-29",
+      "background": "light"
+    },
+    "inter-cel": {
+      "url": "https://static.bancointer.com.br/blog/images/0234e7aa235244759b77f4f5c444fdbd_inter-logo.jpg",
+      "source": "https://blog.inter.co/novo-logo-inter-muda-marca-e-se-consolida-como-super-app-financeiro/",
       "checked_at": "2026-12-29",
       "background": "light"
     }

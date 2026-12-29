@@ -9,7 +9,7 @@ test('counts verified references by type instead of treating them as available l
   const counts = referenceStats(brands);
   assert.equal(counts.direct + counts.page + counts.unknown, brands.length);
   assert.equal(referenceType(brands.find(b => b.id === 'copel').logo), 'direct');
-  assert.equal(referenceType(brands.find(b => b.id === 'unimed-curitiba').logo), 'page');
+  assert.equal(referenceType(brands.find(b => b.id === 'unimed-curitiba').logo), 'direct');
   assert.equal(brands.filter(isAvailable).length,0);
   assert.equal(isAvailable(fixture),false);
 });
@@ -23,12 +23,12 @@ test('requires safe, matching URLs to count direct and page references', () => {
 test('reference filters combine with other filters', () => {
   assert.equal(filterBrands(brands,{reference:'direct'}).length,referenceStats(brands).direct);
   assert.equal(filterBrands(brands,{reference:'page'}).length,referenceStats(brands).page);
-  assert.equal(filterBrands(brands,{reference:'page',query:'unimed',status:'pending'}).length,1);
+  assert.equal(filterBrands(brands,{reference:'direct',query:'unimed',status:'pending'}).length,1);
   assert.deepEqual(filterBrands(brands,{reference:'page',status:'available'}),[]);
 });
 
 test('mobile brand references never imply logo availability', () => {
-  for (const [id,type] of [['claro','direct'],['tim','direct'],['vivo','direct'],['correios-celular','page'],['nucel','page'],['inter-cel','page']]) {
+  for (const [id,type] of [['claro','direct'],['tim','direct'],['vivo','direct'],['correios-celular','direct'],['nucel','direct'],['inter-cel','direct']]) {
     const b = brands.find(b => b.id === id);
     assert.ok(b, id);
     assert.equal(referenceType(b.logo),type,id);
