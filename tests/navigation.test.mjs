@@ -13,7 +13,7 @@ test('both galleries have prominent consistent links for brands, flags and repos
     assert.ok(nav.includes(`href="${other}"`));
     assert.ok(nav.includes('href="https://github.com/danielsartoreli/logos-parana"'));
     assert.ok(page.includes('id="'+anchor.slice(1)+'"'));
-    assert.ok(page.includes('gallery.css?v=20261228-5'));
+    assert.ok(page.includes('gallery.css?v=20261229-1'));
     assert.ok(page.indexOf(nav)<page.indexOf('<h1>'));
   }
 });

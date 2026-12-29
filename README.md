@@ -12,7 +12,7 @@
 
 [![Abrir galeria](https://img.shields.io/badge/Galeria-Consultar%20marcas-24794E?style=for-the-badge)](https://danielsartoreli.github.io/logos-parana/)
 
-**132 marcas · 125 referências diretas · 7 páginas de origem · 0 imagens de marcas distribuídas**
+**132 marcas · 132 referências diretas · 0 imagens de marcas distribuídas**
 
 **39 bandeiras regionais · 27 UFs e 12 municípios do Paraná**
 
@@ -24,7 +24,7 @@
 
 ## Sobre o projeto
 
-O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.6.0** reúne **132 marcas em 11 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de marcas úteis para despesas cotidianas na região, incluindo serviços digitais; não é um ranking econômico nem uma lista de CNPJs distintos.
+O **Logos Paraná** nasceu para facilitar a identificação de empresas e serviços em aplicativos financeiros e sistemas de gestão. A versão **0.6.1** reúne **132 marcas em 11 categorias**, com informações de origem e links institucionais. A [galeria pesquisável](https://danielsartoreli.github.io/logos-parana/) permite localizar instituições por nome, categoria e disponibilidade de imagem. É uma seleção editorial de marcas úteis para despesas cotidianas na região, incluindo serviços digitais; não é um ranking econômico nem uma lista de CNPJs distintos.
 
 ## Explore o catálogo
 
@@ -76,14 +76,16 @@ Cada registro informa marca, categoria, site, fonte, situação da identificaç�
 
 ## Identidade visual das empresas
 
-A pesquisa original foi realizada em 26/12/2026; as expansões de telefonia e alimentação foram conferidas em 28/12/2026 e as de finanças, streaming e inteligência artificial em 29/12/2026. O catálogo reúne **125 referências diretas** candidatas e **7 páginas institucionais** sem arquivo direto separado confirmado. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
+A pesquisa original foi realizada em 26/12/2026; as expansões de telefonia e alimentação foram conferidas em 28/12/2026 e as de finanças, streaming e inteligência artificial em 29/12/2026. O catálogo reúne **132 referências diretas** para consulta, incluindo ícones de aplicativos e duas referências compartilhadas. Links externos são somente referências, não licenças de uso. Os primeiros manuais oficiais identificados são:
 
 | Marca | Material de identidade visual | Imagem no catálogo |
 |:---|:---|:---|
+| Caixa | [Manual oficial da identidade de 2026](https://marca.caixa.gov.br/caixa/marca) | Pendente de confirmação da redistribuição |
+| Sicredi | [Manual oficial da marca](https://marca.sicredi.com.br/logo/) | Pendente de confirmação da redistribuição |
 | Copel | [Identidade visual oficial](https://www.copel.com/site/institucional/identidade-visual/) | Pendente de confirmação da redistribuição |
 | Sanepar | [Manual da marca oficial](https://www.sanepar.com.br/manual-de-marca-sanepar) | Pendente de confirmação da redistribuição |
 
-A galeria oferece uma opção **Exibir logotipos de referência** para consultar 122 referências de imagem externas (51 de 28/12/2026 e 71 de 29/12/2026). O navegador consulta a fonte original somente quando a opção é ativada; a imagem pode deixar de responder. O modo não altera o estado de redistribuição, não incorpora os arquivos nem autoriza sua reutilização. As marcas sem prévia exibem um marcador neutro sem iniciais. Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
+A galeria oferece uma opção **Exibir logotipos de referência** para consultar 132 referências de imagem externas revisadas em 29/12/2026. O navegador consulta a fonte original somente quando a opção é ativada; a imagem pode deixar de responder. O modo não altera o estado de redistribuição, não incorpora os arquivos nem autoriza sua reutilização. Quando a fonte não responde, a galeria informa a indisponibilidade. Veja a [revisão visual de todas as marcas](docs/revisao-visual.md). A revisão não certifica a versão mais recente de cada identidade. Os arquivos de marca ainda não foram incorporados ao repositório. A identidade visual original no cabeçalho representa apenas o projeto.
 
 ## Catálogo
 
