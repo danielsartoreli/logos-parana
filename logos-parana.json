@@ -1,8 +1,8 @@
 {
   "name": "Logos Paraná",
   "version": "0.6.0",
-  "scope": "Seleção editorial de 133 marcas úteis para despesas cotidianas no Paraná, incluindo serviços nacionais e digitais (finanças, streaming e inteligência artificial). Não é ranking econômico, lista de CNPJs distintos ou inventário de todos os serviços disponíveis.",
-  "note": "Catálogo referencial de marcas. Pesquisa original em 26/12/2026; expansões de telefonia e alimentação em 28/12/2026; finanças, streaming e inteligência artificial em 29/12/2026. Referências externas não constituem autorização de redistribuição ou reutilização. Nenhum arquivo de marca distribuído; CNPJs não validados. Produtos podem compartilhar assinaturas, ter planos gratuitos ou não estar disponíveis a todos os usuários.",
+  "scope": "Seleção editorial de 132 marcas úteis para despesas cotidianas no Paraná, incluindo serviços nacionais e digitais (finanças, streaming e inteligência artificial). Não é ranking econômico, lista de CNPJs distintos ou inventário de todos os serviços disponíveis.",
+  "note": "Catálogo referencial de marcas. Pesquisa original em 26/12/2026; expansões de telefonia e alimentação em 28/12/2026; finanças, streaming e inteligência artificial em 29/12/2026. Referências externas não constituem autorização de redistribuição ou reutilização. Nenhum arquivo de marca distribuído; CNPJs não validados. As categorias digitais incluem apenas produtos com oferta paga identificada (assinatura, cobrança por uso ou licença/pacote pago); versões gratuitas podem coexistir, mas serviços exclusivamente gratuitos não entram. Produtos podem compartilhar assinaturas ou não estar disponíveis a todos os usuários.",
   "brands": [
     {
       "id": "copel",
@@ -1975,7 +1975,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Netflix Entretenimento Brasil, Ltda.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://help.netflix.com/pt/node/24926",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "prime-video",
@@ -2000,7 +2005,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: AMZN Mobile LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.primevideo.com/-/pt/help?nodeId=TtmpPpt4SHTjHQsAEX",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "disney-plus",
@@ -2025,7 +2035,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Disney Electronic Content, Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.disneyplus.com/pt-br",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "hbo-max",
@@ -2050,7 +2065,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: WarnerMedia Global Digital Services, LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://help.hbomax.com/br-pt/Answer/Detail/000002547",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "globoplay",
@@ -2075,7 +2095,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: GLOBO COM. E PART. S/A. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://globoplay.globo.com/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "apple-tv",
@@ -2100,7 +2125,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Identidade anterior Apple TV+; o serviço agora se chama Apple TV. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.apple.com/br/apple-tv/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "paramount-plus",
@@ -2125,7 +2155,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Paramount Global Streaming International LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.paramountplus.com/br/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "crunchyroll",
@@ -2150,7 +2185,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Crunchyroll, LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.crunchyroll.com/pt-br/premium",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "youtube-premium",
@@ -2175,7 +2215,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Google LLC. Ícone compartilhado com o YouTube, não um selo do plano Premium. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.youtube.com/premium",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "youtube-music",
@@ -2200,7 +2245,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Google LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.youtube.com/musicpremium",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "spotify",
@@ -2225,7 +2275,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Spotify. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.spotify.com/br/premium/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "deezer",
@@ -2250,7 +2305,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: DEEZER SA. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.deezer.com/br/offers",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "amazon-music",
@@ -2275,7 +2335,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: AMZN Mobile LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://music.amazon.com.br/lp/freemusic/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "apple-music",
@@ -2300,7 +2365,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.apple.com/br/apple-music/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "tidal",
@@ -2325,13 +2395,18 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: TIDAL Music AS. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://tidal.com/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "twitch",
-      "name": "Twitch",
+      "name": "Twitch Turbo",
       "category": "Streaming",
-      "website": "https://www.twitch.tv/",
+      "website": "https://www.twitch.tv/turbo",
       "source": "https://apps.apple.com/br/app/twitch-transmiss%C3%A3o-ao-vivo/id460177396",
       "website_status": "presenca_confirmada_em_fonte_institucional",
       "cnpj": null,
@@ -2347,10 +2422,15 @@
         "kind": "img_logo",
         "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
         "content_type": "image/jpeg",
-        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Twitch Interactive, Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Twitch Interactive, Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local. Ícone compartilhado com Twitch; a assinatura identificada é Turbo."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://help.twitch.tv/s/article/turbo-pricing-by-country?language=en_US",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "mubi",
@@ -2375,32 +2455,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: MUBI, Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
-    },
-    {
-      "id": "pluto-tv",
-      "name": "Pluto TV",
-      "category": "Streaming",
-      "website": "https://pluto.tv/br/",
-      "source": "https://apps.apple.com/br/app/pluto-tv-tv-ao-vivo-e-filmes/id751712884",
-      "website_status": "acesso_confirmado",
-      "cnpj": null,
-      "brand_guide": null,
-      "logo": {
-        "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/4b/a1/084ba1c0-ea32-20e1-f8d0-df882107b8e4/PTVAppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-        "local_path": null,
-        "redistribution": "pendente_de_verificacao",
-        "rights_holder": "respectivo titular da marca",
-        "source": "https://apps.apple.com/br/app/pluto-tv-tv-ao-vivo-e-filmes/id751712884",
-        "checked_at": "2026-12-29",
-        "permission_source": null,
-        "kind": "img_logo",
-        "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
-        "content_type": "image/jpeg",
-        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Pluto, Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
-      },
-      "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://mubi.com/pt/br",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "premiere",
@@ -2425,13 +2485,18 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: GLOBO COM. E PART. S/A. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.claro.com.br/faq/tv/informacoes-sobre-app-claro-tv-mais",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "claro-tv-plus",
       "name": "Claro tv+",
       "category": "Streaming",
-      "website": "https://www.clarotvmais.com.br/",
+      "website": "https://www.claro.com.br/claro-tv-mais/app",
       "source": "https://apps.apple.com/br/app/claro-tv/id862576254",
       "website_status": "acesso_confirmado",
       "cnpj": null,
@@ -2450,13 +2515,18 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Claro S A. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.claro.com.br/claro-tv-mais/app",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "sky-plus",
       "name": "SKY+",
       "category": "Streaming",
-      "website": "https://www.sky.com.br/skymais",
+      "website": "https://campanhas.sky.com.br/planos-de-tv-e-streaming/",
       "source": "https://apps.apple.com/br/app/sky-tv-streaming-num-s%C3%B3-app/id6467130144",
       "website_status": "acesso_confirmado",
       "cnpj": null,
@@ -2475,7 +2545,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Sky Brasil Servicos LTDA. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://campanhas.sky.com.br/planos-de-tv-e-streaming/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "telecine",
@@ -2500,7 +2575,12 @@
         "permission_note": "Referência do logotipo Telecine registrada em 2019 no Wikimedia Commons; pode representar identidade anterior. Crédito: Fabiosanches1984, CC BY-SA 4.0 (imagem sem alterações). Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.claro.com.br/faq/tv/informacoes-sobre-app-claro-tv-mais",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "chatgpt",
@@ -2525,7 +2605,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: OpenAI OpCo, LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://chatgpt.com/pricing/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "codex",
@@ -2550,7 +2635,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. A inclusão no catálogo não implica assinatura separada do ChatGPT. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "plano_compartilhado_ou_uso",
+        "source": "https://openai.com/pt-BR/codex/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "claude",
@@ -2575,7 +2665,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Anthropic PBC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://claude.com/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "claude-code",
@@ -2600,7 +2695,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Ícone do agente de programação; não representa cobrança independente. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "plano_compartilhado_ou_uso",
+        "source": "https://www.anthropic.com/news/claude-code-on-team-and-enterprise",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "gemini",
@@ -2625,7 +2725,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Google LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://one.google.com/intl/pt_br/about/google-ai-plans/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "antigravity",
@@ -2650,7 +2755,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Google LLC. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "plano_compartilhado_ou_uso",
+        "source": "https://antigravity.google/pricing/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "github-copilot",
@@ -2675,7 +2785,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://github.com/features/copilot/plans",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "microsoft-copilot",
@@ -2700,7 +2815,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Microsoft Corporation. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "plano_compartilhado_ou_uso",
+        "source": "https://support.microsoft.com/pt-br/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "deepseek",
@@ -2722,10 +2842,15 @@
         "kind": "img_logo",
         "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
         "content_type": "image/jpeg",
-        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Hangzhou DeepSeek Artificial Intelligence Co., Ltd. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+        "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Hangzhou DeepSeek Artificial Intelligence Co., Ltd. Redistribuição não confirmada; consulta opcional, sem arquivo local. Catalogado pela cobrança da API, não pelo chat gratuito."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "uso",
+        "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "perplexity",
@@ -2750,7 +2875,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Perplexity AI Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "grok",
@@ -2775,7 +2905,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://docs.x.ai/x-subscription/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "mistral",
@@ -2800,7 +2935,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://mistral.ai/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "qwen",
@@ -2822,10 +2962,15 @@
         "kind": "img_logo",
         "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
         "content_type": "image/webp",
-        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local. Catalogado pela cobrança de inferência via API Alibaba Cloud, não pelo chat gratuito."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "uso",
+        "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "poe",
@@ -2850,7 +2995,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Quora, Inc. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://poe.com/subscription_plans",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "cursor",
@@ -2875,7 +3025,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://cursor.com/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "windsurf",
@@ -2900,7 +3055,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://docs.windsurf.com/pt-BR/windsurf/accounts/usage",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "groq",
@@ -2925,7 +3085,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "uso",
+        "source": "https://console.groq.com/docs/billing-faqs",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "midjourney",
@@ -2950,7 +3115,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://docs.midjourney.com/hc/en-us/articles/31974654274573-How-to-Subscribe",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "elevenlabs",
@@ -2975,7 +3145,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://elevenlabs.io/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "suno",
@@ -3000,7 +3175,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Suno Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://suno.com/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "udio",
@@ -3025,7 +3205,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://help.udio.com/en/articles/10739199-changing-or-canceling-your-subscription",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "adobe-firefly",
@@ -3050,7 +3235,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: ADOBE SYSTEMS SOFTWARE IRELAND LIMITED. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.adobe.com/br/products/firefly/plans.html",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "manus",
@@ -3075,7 +3265,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: BUTTERFLY EFFECT PTE. LTD.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "lovable",
@@ -3100,7 +3295,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://lovable.dev/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "canva",
@@ -3125,7 +3325,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Canva Pty Ltd. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://www.canva.com/pt_br/precos/",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "runway",
@@ -3150,7 +3355,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Runway AI, Inc.. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura",
+        "source": "https://runwayml.com/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "replit",
@@ -3175,7 +3385,12 @@
         "permission_note": "Ícone do aplicativo publicado na App Store brasileira pelo desenvolvedor identificado: Replit, Inc. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura_ou_uso",
+        "source": "https://docs.replit.com/billing/ai-billing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "hugging-face",
@@ -3200,7 +3415,12 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "assinatura_ou_uso",
+        "source": "https://huggingface.co/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "nvidia-nim",
@@ -3222,10 +3442,15 @@
         "kind": "img_logo",
         "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
         "content_type": "image/webp",
-        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Símbolo institucional da NVIDIA, não específico do serviço NIM. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Símbolo institucional da NVIDIA, não específico do serviço NIM. Redistribuição não confirmada; consulta opcional, sem arquivo local. Catalogado pela licença empresarial paga; prototipagem gratuita não gera cobrança por si só."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "licenca_empresarial",
+        "source": "https://docs.api.nvidia.com/nim/docs/product",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "openrouter",
@@ -3250,11 +3475,16 @@
         "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "uso",
+        "source": "https://openrouter.ai/pricing",
+        "checked_at": "2026-12-29"
+      }
     },
     {
       "id": "notebooklm",
-      "name": "NotebookLM",
+      "name": "Gemini Notebook (NotebookLM)",
       "category": "Inteligência artificial",
       "website": "https://notebooklm.google.com/",
       "source": "https://notebooklm.google.com/",
@@ -3272,10 +3502,15 @@
         "kind": "img_logo",
         "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
         "content_type": "image/webp",
-        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local."
+        "permission_note": "Símbolo externo de coleção pública de marcas; pode ser versão monocromática ou anterior. Redistribuição não confirmada; consulta opcional, sem arquivo local. Símbolo de NotebookLM; o serviço é tratado como Gemini Notebook na ajuda atual do Google."
       },
       "checked_at": "2026-12-29",
-      "press_page": null
+      "press_page": null,
+      "billing": {
+        "mode": "plano_compartilhado",
+        "source": "https://support.google.com/gemininotebook/answer/16213268?hl=pt-br",
+        "checked_at": "2026-12-29"
+      }
     }
   ]
 }

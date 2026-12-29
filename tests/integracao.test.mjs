@@ -93,7 +93,7 @@ test('recognizes streaming and AI expenses while preserving distinctions between
     assert.equal(brand?.id,id,description);
     assert.equal(approvedLogo(brand),null);
   }
-  for(const value of ['Assinatura Apple','Pagamento Google','Pagamento Amazon','Fatura OpenAI','Copilot','Max','Pagamento Netflix e Spotify','Assinatura GitHub']) {
+  for(const value of ['Assinatura Apple','Pagamento Google','Pagamento Amazon','Fatura OpenAI','Copilot','Max','Pagamento Netflix e Spotify','Assinatura GitHub','Pluto TV','Assinatura Pluto TV']) {
     assert.equal(findTransactionBrand(catalog,value),null,value);
   }
 });

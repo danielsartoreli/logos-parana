@@ -43,7 +43,7 @@ test('finance expansion has 19 new brands and 19 reviewed external references', 
 });
 
 test('streaming and AI groups have validated external references but no redistributable files', () => {
-  for(const [cat,n] of [['Streaming',22],['Inteligência artificial',31]]) {
+  for(const [cat,n] of [['Streaming',21],['Inteligência artificial',31]]) {
     const group=brands.filter(b=>b.category===cat);
     assert.equal(group.length,n);
     for(const b of group){

@@ -59,6 +59,8 @@ const transactionAliases = Object.freeze({
   'apple-music': ['apple music individual','apple music familiar'],
   'claro-tv-plus': ['claro tv plus'],
   'sky-plus': ['sky plus','sky mais'],
+  twitch: ['twitch','twitch turbo'],
+  notebooklm: ['notebooklm','gemini notebook'],
   chatgpt: ['chat gpt','chatgpt plus','chatgpt pro','chatgpt business','chatgpt team'],
   codex: ['openai codex'],
   claude: ['claude pro','claude max'],

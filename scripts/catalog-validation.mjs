@@ -32,6 +32,12 @@ export function validateCatalog(payload) {
     for (const field of ['brand_guide', 'press_page']) check(brand[field] === null || isHttpsUrl(brand[field]), field, 'URL HTTPS ou null');
     check(brand.cnpj === null || (typeof brand.cnpj === 'string' && CNPJ.test(brand.cnpj)), 'cnpj', 'CNPJ em formato válido ou null');
     check(isDate(brand.checked_at), 'checked_at', 'data ISO válida obrigatória');
+    if (['Streaming', 'Inteligência artificial'].includes(brand.category)) {
+      const billing=brand.billing;
+      check(Boolean(billing) && ['assinatura','uso','plano_compartilhado','plano_compartilhado_ou_uso','assinatura_ou_uso','licenca_empresarial'].includes(billing.mode), 'billing.mode', 'serviço digital exige modalidade paga');
+      check(isHttpsUrl(billing?.source), 'billing.source', 'fonte de cobrança HTTPS exigida');
+      check(isDate(billing?.checked_at), 'billing.checked_at', 'data de revisão obrigatória');
+    }
     const logo = brand.logo;
     if (!logo || typeof logo !== 'object') { check(false, 'logo', 'objeto obrigatório'); continue; }
     for (const field of ['rights_holder', 'reference_status']) check(isText(logo[field]), 'logo.' + field, 'texto obrigatório');
