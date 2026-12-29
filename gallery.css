@@ -59,3 +59,5 @@
 .analytics-notice small{font-size:.78rem;line-height:1.45}
 
 .preview-retry{font:inherit;font-size:.72rem;background:transparent;color:var(--green);border:1px solid #b8c7bd;border-radius:5px;padding:4px 8px;cursor:pointer}.preview-retry:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+
+.card-logo.copel-orange-logo{background:#F5821E}

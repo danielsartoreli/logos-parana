@@ -6,7 +6,7 @@ A data de verificação comprova a inspeção, não assegura que toda versão se
 
 | Marca | Resultado da revisão | Fonte da prévia |
 | --- | --- | --- |
-| Copel | Mantida: imagem renderizada; versão não certificada | [Origem](https://www.copel.com/site/) |
+| Copel | Versão branca oficial sobre fundo laranja institucional (#F5821E) | [Origem](https://www.copel.com/site/) |
 | Sanepar | Mantida: imagem renderizada; versão não certificada | [Origem](https://www.sanepar.com.br/) |
 | Compagas | Atualizada: ícone do aplicativo | [Origem](https://apps.apple.com/br/app/compagas-virtual/id6511159828?uo=4) |
 | Ligga | Atualizada: fonte institucional | [Origem](https://liggavc.com.br/) |
@@ -138,3 +138,7 @@ A data de verificação comprova a inspeção, não assegura que toda versão se
 | NVIDIA NIM | Mantida: imagem renderizada; versão não certificada | [Origem](https://github.com/lobehub/lobe-icons/blob/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-webp/light/nvidia-color.webp) |
 | OpenRouter | Atualizada: fonte institucional | [Origem](https://openrouter.ai/) |
 | Gemini Notebook (NotebookLM) | Atualizada: fonte institucional | [Origem](https://notebook.google.com/) |
+
+## Ajuste de apresentação da Copel (v0.6.2)
+
+O fundo verde-escuro genérico foi substituído pelo laranja institucional #F5821E, confirmado no CSS público da [página de identidade visual](https://www.copel.com/site/institucional/identidade-visual/). O arquivo de imagem original continua inalterado e externo.

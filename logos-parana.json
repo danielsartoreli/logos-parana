@@ -1,6 +1,6 @@
 {
   "name": "Logos Paraná",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "scope": "Seleção editorial de 132 marcas úteis para despesas cotidianas no Paraná, incluindo serviços nacionais e digitais (finanças, streaming e inteligência artificial). Não é ranking econômico, lista de CNPJs distintos ou inventário de todos os serviços disponíveis.",
   "note": "Catálogo referencial de marcas. Pesquisa original em 26/12/2026; expansões de telefonia e alimentação em 28/12/2026; finanças, streaming e inteligência artificial em 29/12/2026. Referências externas não constituem autorização de redistribuição ou reutilização. Nenhum arquivo de marca distribuído; CNPJs não validados. As categorias digitais incluem apenas produtos com oferta paga identificada (assinatura, cobrança por uso ou licença/pacote pago); versões gratuitas podem coexistir, mas serviços exclusivamente gratuitos não entram. Produtos podem compartilhar assinaturas ou não estar disponíveis a todos os usuários. Revisão das prévias em 29/12/2026: referências verificadas por resposta de imagem e inspeção visual; identidade mais recente priorizada em fontes institucionais. Nem toda marca tem versão exclusiva ou manual confirmado.",
   "brands": [
@@ -24,7 +24,7 @@
         "kind": "img_logo",
         "reference_status": "referencia_direta_respondeu_com_tipo_imagem",
         "content_type": "image/png",
-        "permission_note": "Manual identificado; permissões de redistribuição para bibliotecas públicas não confirmadas."
+        "permission_note": "Versão branca publicada no site oficial, exibida sobre o laranja institucional (#F5821E) da identidade Copel. Manual oficial identificado; permissões de redistribuição para bibliotecas públicas não confirmadas."
       },
       "checked_at": "2026-12-26",
       "press_page": null

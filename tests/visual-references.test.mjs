@@ -66,3 +66,9 @@ test('updated identities and shared mobile references are explicit', () => {
     assert.match(get(id).logo.permission_note,/não é logotipo exclusivo|não um logotipo exclusivo/);
   }
 });
+
+test('Copel uses the official orange background only for its own white logo', () => {
+  const get=id=>brands.find(b=>b.id===id);
+  assert.equal(visualReference(get('copel'),previews).background,'copel-orange');
+  assert.equal(visualReference(get('sanepar'),{sanepar:{...previews.sanepar,background:'copel-orange'}}),null);
+});
